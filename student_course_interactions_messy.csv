@@ -1,0 +1,1651 @@
+student_id,student_interest,current_level,course_id,course_name,category,difficulty,enrollment_date,completion_status,grade,study_hours,course_rating
+S0062,"Networking, Tools",Advanced,C014,Network Fundamentals,Networking,Beginner,4/14/2026,Completed,45,8.6,4
+S0005,"Cloud, Programming",Beginner,C012,Statistics for Data Science,AI & Data,INTERMEDIATE,4/13/2026,droped,20,13,5
+S0185,"Web, Database",Beginner,C006,React Development,Web,Intermediate,11/11/2025,Completed,78,25.9,5
+S0011,"Security, AI & Data",Beginner,C019,Software Testing,Programming,Intermediate,5/6/2025,In Progress,,0.6,3
+S0090,"Database, Networking",Beginner,C014,Network Fundamentals,Networking,Beginner,1/17/2026,In Progress,,17.2,
+S0221,"Programming, Cloud",Advanced,C010,Deep Learning,AI & Data,Advanced,7/15/2026,Completed,63,28.3,4
+S0118,"Cloud, Security",Beginner,C015,Cloud Computing,Cloud,Intermediate,5/14/2026,,,25.9,5
+S0125,"AI & Data, Programming",Intermediate,C002,Data Structures,Programming,Intermediate,3/13/2026,Completed,81,20.4,3
+S0082,"Design, Web",Beginner,C004,HTML and CSS,Web,Beginner,2/8/2025,Completed,79,8.3,3
+S0024,"Security, Web",Advanced,C020,Backend Development with Node.js,Programming,Advanced,6/15/2025,Completed,61,27.6,4
+S0115,"Networking, Database",Advanced,C001,Python Programming,Programming,Beginner,3/15/2025,In Progress,,16.7,
+S0142,"Web, Networking",Beginner,C013,Cybersecurity Essentials,Security,Beginner,11/27/2025,Completed,86,18.3,
+S0080,"Cloud, AI & Data",Intermediate,C010,Deep Learning,AI & Data,Advanced,7/18/2026,In Progress,,37.4,4
+S0280,"AI & Data, Networking",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,7/30/2026,Completed,59,11.4,5
+S0290,"Programming, Database",Intermediate,C017,Graphic Design,Design,Beginner,10/12/2026,Dropped,25.3,27.3,
+S0183,"Security, Database",,C008,SQL for Data Analysis,Database,Intermediate,1/3/2026,completed,89,24.6,
+S0165,,Beginner,C014,Network Fundamentals,Networking,Beginner,9/23/2026,Completed,83,32.3,5
+S0138,"Database, Design",Intermediate,C014,Network Fundamentals,Networking,Beginner,7/7/2026,Completed,65,15.8,4
+S0058,"Design, AI & Data",Intermediate,C017,Graphic Design,Design,Beginner,10/3/2026,Completed,,,3
+S0300,"Networking, Web",Intermediate,C004,HTML and CSS,Web,Beginner,10/7/2026,Completed,eighty,,3
+S0190,"Programming, Security",Intermediate,C001,Python Programming,Programming,Beginner,5/11/2025,In Progress,,3.5,3
+S0111,"Web, Database",Intermediate,C008,SQL for Data Analysis,Database,INTERMEDIATE,11/22/2025,Completed,,25.5,5
+S0044,,Advanced,C001,Python Programming,Programming,Beginner,8/10/2026,Completed,84,26.6,5
+S0186,"Database, Design",Advanced,C020,Backend Development with Node.js,Programming,Advanced,10/8/2025,In Progress,,33.5,2
+S0250,"Database, Tools",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,6/30/2026,In Progress,150,18.6,
+S0214,"Security, Cloud",Beginner,C007,Database Fundamentals,Database,Beginner,7/7/2026,Completed,76,15.6,4
+S0284,"Security, Design",Intermediate,C010,Deep Learning,,Advanced,4/2/2025,In Progress,31.2,29.5,4
+S0212,"Design, Web",Advanced,C003,Web Development,Web,Beginner,1/1/2026,In Progress,,34,4
+S0087,"Cloud, Programming",Intermediate,C003,Web Development,Web,Beginner,10/3/2025,Completed,68,18.5,
+S0201,"Cloud, AI & Data",Intermediate,C010,Deep Learning,AI & Data,Advanced,4/29/2026,In Progress,,45.2,
+S0053,"Web, Cloud",Intermediate,C014,Network Fundamentals,Networking,Beginner,1/10/2025,Completed,64,14.5,5
+S0155 ,"AI & Data, Security",Intermediate,C015,Cloud Computing,Cloud,Intermediate,5/28/2026,Dropped,,34.4,3
+S0184,"Networking, Cloud",Advanced,C014,Network Fundamentals,Networking,Beginner,10/8/2026,In Progress,,10.8,
+S0147,"Database, Networking",Beginner,C002,Data Structures,Programming,Intermediate,8/14/2026,In Progress,,15.3,5
+S0050,"Networking, AI & Data",Advanced,C002,Data Structures,Programming,Intermediate,5/18/2025,Dropped,33.1,14.8,4
+S0036 ,"Cloud, Design",Intermediate,C002,Data Structures,Programming,Intermediate,5/25/2026,Completed,75,18.6,
+S0106,"Networking, Web",Beginner,C017,Graphic Design,Design,Beginner,12/16/2025,In Progress,eighty,5.3,3
+S0207,"Programming, Web",Intermediate,C001,Python Programming,Programming,beginner,2/22/2026,Completed,99,20.9,4
+S0207,"Programming, Web",Intermediate,C003,Web Development,Web,Beginner,4/20/2025,Completed,,26.4,5
+S0084,"Database, AI & Data",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,12/22/2025,Completed,55,27,2
+S0172,"Database, AI & Data",Advanced,C007,Database Fundamentals,Database,Beginner,1/24/2026,In Progress,64.6,8.7,5
+S0049,"Security, Database",Beginner,C014,Network Fundamentals,,Beginner,3/4/2025,Completed,93,15.5,4
+S0056,"Design, Web",Advanced,C015,Cloud Computing,Cloud,Intermediate,9/26/2026,Dropped,26.6,16.4,
+S0031,"Networking, Database",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,9/26/2025,Completed,,43.2,5
+S0097,"Database, Programming",Advanced,C019,Software Testing,Programming,Intermediate,4/8/2026,Completed,86,7.5,2
+S0183,"Security, Database",Intermediate,C001,Python Programming,Programming,Beginner,1/4/2025,Completed,82,22.3,4
+S0036,"Cloud, Design",Intermediate,C017,Graphic Design,Design,Beginner,8/21/2026,Completed,82,8,3
+S0009,"Design, Security",Beginner,C016,UI/UX Design,Design,Beginner,3/6/2025,completed,95,14.4,5
+S0114,"Security, Database",Advanced,C016,UI/UX Design,Design,Beginner,4/9/2025,Completed,97,22,
+S0038,"Design, Web",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,12/6/2025,Completed,,24.2,1
+S0073,"Web, AI & Data",Advanced,C005,JavaScript,Web,Intermediate,6/29/2025,Completed,58,16.8,5
+S0006,"Web, Security",Beginner,C006,React Development,Web,Intermediate,9/14/2025,In Progress,42.9,25.2,3
+S0173,"Tools, Design",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,1/29/2026,Completed,55,14,3
+S0249,"Tools, AI & Data",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,4/1/2026,Completed,62,31.9,
+S0126,"Networking, Programming",Intermediate,C005,JavaScript,Web,Intermediate,4/13/2025,In Progress,,18.5,
+S0037,"Database, AI & Data",Advanced,C010,Deep Learning,AI & Data,Advanced,9/18/2026,Completed,85,29.8,
+S0039,"Web, Database",Advanced,C014,Network Fundamentals,Networking,Beginner,6/16/2026,In Progress,,20,5
+S0185,"Web, Database",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,8/29/2026,In Progress,26.3,31.8,3
+S0232,"Cloud, Networking",Beginner,C006,React Development,Web,Intermediate,3/4/2025,Dropped,50.3,31.5,3
+S0020,"Database, Web",Intermediate,C014,Network Fundamentals,Networking,Beginner,12/18/2025,Completed,83,21.6,
+S0121,"Design, Cloud",Advanced,C018,Git and GitHub,Tools,Beginner,1/23/2026,Completed,95,2.5,4
+S0267,"Design, Security",Advanced,C013,Cybersecurity Essentials,Security,Beginner,3/6/2025,Completed,93,7.2,3
+S0047,"Programming, Networking",Advanced,C007,Database Fundamentals,Database,Beginner,8/24/2025,Completed,64,13.9,4
+S0197,,Advanced,C008,SQL for Data Analysis,Database,Intermediate,1/26/2025,Completed,93,30.9,3
+S0025,"AI & Data, Security",Beginner,C006,React Development,Web,Intermediate,10/23/2025,Completed,85,31.6,3
+S0007,"Tools, Programming",Advanced,C018,Git and GitHub,Tools,Beginner,1/10/2026,Completed,,15.7,5
+S0174,,Beginner,C001,Python Programming,Programming,Beginner,3/2/2026,In Progress,,10.6,3
+S0076,"Programming, AI & Data",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,2/24/2026,Dropped,,27.1,3
+S0175,"Design, AI & Data",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,2/24/2025,In progress ,55,11.4,4
+S0048,"AI & Data, Web",Advanced,C005,JavaScript,Web,Intermediate,2/19/2025,Completed,63,6.5,5
+S0013,"Cloud, Web",Intermediate,C019,Software Testing,Programming,Intermediate,5/10/2025,Completed,58,18.9,3
+S0276,"Security, Tools",Beginner,C008,SQL for Data Analysis,Database,Intermediate,6/19/2026,In Progress,,5.1,3
+S0140,"Networking, Design",Advanced,C008,SQL for Data Analysis,Database,Intermediate,1/9/2025,Completed,,8.8,5
+S0263,"Programming, Database",Beginner,C010,Deep Learning,AI & Data,Advanced,4/13/2026,completed,97,18.4,
+S0097,"Database, Programming",Advanced,C003,Web Development,Web,Beginner,3/16/2026,Completed,100,13.6,4
+S0254,"Programming, Database",Intermediate,C002,data structures,Programming,Intermediate,3/23/2026,Completed,75,35.8,4
+S0146,"Tools, Web",Intermediate,C003,Web Development,Web,Beginner,8/28/2026,In Progress,,28.6,4
+S0249,"Tools, AI & Data",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,1/2/2026,In Progress,,11.5,
+S0125,"AI & Data, Programming",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,8/27/2025,Completed,73,16.2,4
+S0246,"Design, Security",,C001,Python Programming,Programming,beginner,1/20/2026,Completed,80,10.1,
+S0271,"Web, Database",Beginner,C003,Web Development,Web,Beginner,10/13/2026,Completed,70,9.9,4
+S0275,"Database, Networking",Advanced,C013,Cybersecurity Essentials,Security,Beginner,7/10/2025,Completed,79,0.8,
+S0186,"Database, Design",Advanced,C008,SQL for Data Analysis,Database,Intermediate,8/7/2025,Completed,40,22.2,
+S0045,"Networking, Web",Intermediate,C003,Web Development,Web,Beginner,8/12/2025,Completed,67,12,4
+S0283,"Web, Tools",Advanced,C015,Cloud Computing,Cloud,INTERMEDIATE,4/15/2025,Completed,93,20.7,
+S0115,"Networking, Database",Advanced,C008,SQL for Data Analysis,Database,Intermediate,3/20/2026,Dropped,25.4,33.1,5
+S0179,"Design, Tools",Intermediate,C017,Graphic Design,Design,Beginner,12/29/2025,Completed,76,9.8,4
+S0084,"Database, AI & Data",Intermediate,C015,Cloud Computing,Cloud,Intermediate,5/25/2025,In Progress,,25.8,
+S0058,"Design, AI & Data",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,2/10/2026,Completed,78,8.4,4
+S0239,"Database, Tools",Advanced,C014,Network Fundamentals,Networking,Beginner,7/30/2025,Completed,51,20.1,4
+S0086,"Cloud, Programming",Beginner,C020,Backend Development with Node.js,Programming,Advanced,7/17/2026,Completed,84,27.7,4
+S0166,"AI & Data, Programming",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,9/2/2026,Completed,73,19.5,
+S0123,"AI & Data, Programming",Intermediate,C002,Data Structures,Programming,Intermediate,2/10/2025,Completed,92,8.6,5
+S0274,"Design, Security",Beginner,C003,Web Development,Web,Beginner,4/22/2025,In Progress,67.7,24.3,
+S0102,"Security, Tools",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,1/3/2026,Completed,91,35.6,4
+S0243,"Networking, Tools",Advanced,C004,HTML and CSS,Web,Beginner,11/9/2025,In Progress,29.2,17.9,4
+S0020,"Database, Web",Intermediate,C016,UI/UX Design,Design,Beginner,3/25/2026,Dropped,,30.2,2
+S0281,"Web, Programming",Beginner,C004,HTML and CSS,Web,Beginner,2/5/2025,Completed,95,0.9,5
+S0126,"Networking, Programming",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,6/14/2025,In Progress,59.9,32.1,5
+S0043,"Programming, AI & Data",Advanced,C013,Cybersecurity Essentials,Security,Beginner,2/20/2026,Completed,80,15.1,
+S0250,"Database, Tools",Intermediate,C014,Network Fundamentals,Networking,Beginner,3/14/2026,In progress ,,,1
+S0249,"Tools, AI & Data",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,3/21/2025,Completed,66,35.3,5
+S0261,"Web, AI & Data",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,11/8/2025,Completed,69,25.1,4
+S0288,"Web, Security",Advanced,C006,React Development,Web,Intermediate,11/10/2025,Completed,100,16.2,5
+S0208,"Database, Web",Advanced,C007,Database Fundamentals,Database,Beginner,9/7/2026,Completed,67,32.4,4
+S0222,"Cloud, Networking",,C001,Python Programming,Programming,Beginner,1/24/2025,In Progress,81.4,1.5,
+S0029,"Programming, Cloud",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,3/23/2025,Completed,80,21,4
+S0003,,Advanced,C020,Backend Development with Node.js,Programming,Advanced,7/1/2026,In Progress,,21.4,
+S0140,"Networking, Design",Advanced,C014,Network Fundamentals,Networking,Beginner,11/25/2025,In Progress,37.7,15.4,4
+S0207,"Programming, Web",Intermediate,C007,Database Fundamentals,Database,Beginner,8/8/2025,Completed,54,19.1,5
+S0266,"Database, Design",Intermediate,C010,Deep Learning,AI & Data,Advanced,2/5/2026,Completed,63,21.3,
+S0132,"Networking, Design",Advanced,C014,Network Fundamentals,Networking,Beginner,9/20/2026,In Progress,,27.8,4
+S0015,"Design, Web",Intermediate,C016,UI/UX Design,Design,Beginner,10/11/2026,In Progress,,13.5,7
+S0053,"Web, Cloud",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,5/15/2026,In Progress,63.3,22.8,
+S0115,"Networking, Database",Advanced,C014,Network Fundamentals,Networking,Beginner,9/15/2025,Completed,,9.5,2
+S0045,"Networking, Web",Intermediate,C005,JavaScript,Web,Intermediate,1/6/2026,Completed,50,14.5,
+S0212,"Design, Web",Advanced,C006,React Development,Web,Intermediate,8/30/2026,Completed,58,8.1,5
+S0187,"AI & Data, Security",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,5/3/2026,In Progress,,12.9,4
+S0144,"Cloud, Networking",Advanced,C002,Data Structures,Programming,Intermediate,8/4/2026,Completed,75,,4
+S0226,"Design, AI & Data",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,4/7/2025,Completed,52,32.2,
+S0061,"Security, Design",,C005,JavaScript,,Intermediate,4/22/2025,Completed,,11.9,
+S0127,"Database, Security",Advanced,C007,Database Fundamentals,Database,Beginner,9/6/2026,Completed,,6.7,2
+S0288,"Web, Security",Advanced,C004,HTML and CSS,Web,Beginner,5/7/2025,Completed,75,19.8,3
+S0195,"Database, Networking",Intermediate,C001,Python Programming,Programming,Beginner,6/27/2026,Completed,65,,5
+S0122,"Programming, AI & Data",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,12/20/2025,Completed,83,22.7,4
+S0154,"Cloud, Security",Advanced,C016,UI/UX Design,Design,Beginner,6/24/2026,In Progress,,14.4,5
+S0040,"AI & Data, Design",Advanced,C013,Cybersecurity Essentials,Security,Beginner,7/11/2026,Completed,83,10.5,5
+S0130,"AI & Data, Database",Intermediate,C015,Cloud Computing,Cloud,Intermediate,9/12/2025,Completed,77,25.1,
+S0169,"Database, Design",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,1/30/2025,In Progress,,28.7,2
+S0281,"Web, Programming",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,8/11/2026,In Progress,40.1,25.4,3
+S0205,"Cloud, Security",Intermediate,C019,Software Testing,Programming,Intermediate,1/7/2026,completed,64,24.1,4
+S0033,"Design, AI & Data",Intermediate,C016,UI/UX Design,Design,Beginner,7/6/2025,In Progress,42.4,26.5,5
+S0214,"Security, Cloud",Beginner,C015,Cloud Computing,Cloud,Intermediate,8/7/2025,In Progress,,26,
+S0013,"Cloud, Web",Intermediate,C008,SQL for Data Analysis,Database,INTERMEDIATE,4/10/2026,In Progress,44.8,16.9,4
+S0270,"Database, Networking",Advanced,C005,JavaScript,Web,Intermediate,8/16/2025,Dropped,,,5
+S0300,"Networking, Web",Intermediate,C002,Data Structures,Programming,Intermediate,1/27/2026,In Progress,76.4,25.6,3
+S0227,"AI & Data, Networking",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,9/1/2026,Completed,eighty,35.3,
+S0058,"Design, AI & Data",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,4/14/2026,Completed,,19.3,5
+S0215,"Web, Database",Intermediate,C003,Web Development,Web,Beginner,6/14/2025,Completed,81,26.4,4
+S0252,"Database, Networking",Beginner,C008,SQL for Data Analysis,Database,Intermediate,3/8/2025,Dropped,50.8,19.6,4
+S0058,"Design, AI & Data",Intermediate,C014,Network Fundamentals,Networking,Beginner,5/23/2025,Completed,,13.5,
+S0201,"Cloud, AI & Data",Intermediate,C018,Git and GitHub,Tools,Beginner,1/28/2025,Completed,74,12.9,4
+S0300,"Networking, Web",Intermediate,C019,Software Testing,Programming,Intermediate,3/21/2026,In Progress,,11.5,4
+S0050,"Networking, AI & Data",Advanced,C010,Deep Learning,AI & Data,Advanced,12/5/2025,Completed,86,38.5,3
+S0117,"Programming, AI & Data",Advanced,C014,Network Fundamentals,Networking,Beginner,1/18/2026,Completed,71,25.5,
+S0156,"Cloud, AI & Data",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,2/1/2026,Dropped,,23.6,5
+S0157,"Security, Design",Advanced,C006,React Development, web ,Intermediate,11/7/2025,In Progress,,30,
+S0193,"Networking, Security",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,12/9/2025,In Progress,,26.6,3
+S0184,"Networking, Cloud",Advanced,C008,SQL for Data Analysis,Database,Intermediate,6/20/2026,Completed,68,12.3,3
+S0276,"Security, Tools",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,11/19/2025,Completed,75,21.9,
+S0249,,Beginner,C015,Cloud Computing,Cloud,Intermediate,7/17/2025,Completed,85,18.1,
+S0127,"Database, Security",Advanced,C008,SQL for Data Analysis,Database,Intermediate,3/12/2025,Completed,84,20,1
+S0275,"Database, Networking",Advanced,C001,Python Programming,Programming,Beginner,7/16/2025,Completed,83,6.8,5
+S0117,"Programming, AI & Data",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,5/28/2025,Completed,86,34.6,
+S0130,"AI & Data, Database",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,5/3/2026,completed,98,22.4,
+S0197,"Networking, Design",Advanced,C001,Python Programming,Programming,Beginner,10/24/2025,Dropped,21.6,,4
+S0108,"Design, Security",Advanced,C013,Cybersecurity Essentials,Security,Beginner,3/5/2026,In Progress,77.4,17,
+S0175,"Design, AI & Data",Intermediate,C002,Data Structures,Programming,Intermediate,6/9/2026,Dropped,,28.1,4
+S0247,"Security, Database",Beginner,C018,Git and GitHub,Tools,Beginner,9/9/2025,Completed,70,0,3
+S0003,"AI & Data, Web",Advanced,C005,JavaScript,Web,Intermediate,5/10/2025,Completed,78,7.4,
+S0099,"Tools, Networking",Intermediate,C018,Git and GitHub,Tools,Beginner,1/21/2025,In Progress,,2.6,5
+S0278,"Database, Design",Beginner,C016,UI/UX Design,Design,beginner,4/13/2025,In Progress,,17.8,
+S0222,"Cloud, Networking",Beginner,C005,JavaScript,Web,Intermediate,12/2/2025,Completed,96,14.3,5
+S0192,"Cloud, Tools",Beginner,C008,SQL for Data Analysis,Database,Intermediate,1/15/2026,In Progress,,10.2,3
+S0089,"Cloud, Tools",Beginner,C007,Database Fundamentals,Database,Beginner,4/26/2025,In Progress,60.5,18,5
+S0295,"Networking, Web",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,3/4/2025,Completed,73,38.2,4
+S0226,"Design, AI & Data",Intermediate,C016,UI/UX Design,Design,Beginner,6/1/2025,Completed,86,19,4
+S0190,"Programming, Security",Intermediate,C002,Data Structures,Programming,Intermediate,8/14/2025,Completed,72,32.7,5
+S0210,"Database, Programming",Advanced,C005,JavaScript,Web,Intermediate,6/1/2026,Completed,73,12.7,4
+S0026,"Design, Cloud",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,12/28/2025,Completed,eighty,8.8,1
+S0002,"Security, Database",Beginner,C016,UI/UX Design,Design,Beginner,7/13/2025,Completed,97,13.2,
+S0225,"Cloud, Networking",Advanced,C015,Cloud Computing,Cloud,Intermediate,2/15/2025,Completed,,21.6,3
+S0291,"Tools, Design",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,6/21/2026,Completed,71,30.3,3
+S0267,"Design, Security",,C008,SQL for Data Analysis,Database,Intermediate,3/15/2026,Completed,96,32.7,
+S0272,"AI & Data, Web",Beginner,C008,SQL for Data Analysis,Database,Intermediate,3/2/2026,Dropped,,15.9,4
+S0096,"Database, Design",Beginner,C010,Deep Learning,AI & Data,Advanced,5/1/2025,Completed,64,23.9,4
+S0095,"Web, AI & Data",Advanced,C016,UI/UX Design,Design,Beginner,8/16/2025,In Progress,,26.6,4
+S0225,,Advanced,C020,Backend Development with Node.js,Programming,Advanced,3/20/2026,In Progress,,35.6,5
+S0193,"Networking, Security",,C019,Software Testing,Programming,Intermediate,5/5/2026,Completed,93,37.2,
+S0049,"Security, Database",Beginner,C004,HTML and CSS,Web,Beginner,6/29/2025,Completed,100,25.3,5
+S0188,"Cloud, Design",Intermediate,C003,Web Development,Web,Beginner,7/5/2026,Completed,74,16.4,5
+S0025,"AI & Data, Security",Beginner,C004,HTML and CSS,Web,Beginner,9/20/2025,Completed,84,15.4,2
+S0109,"Tools, Programming",Advanced,C008,SQL for Data Analysis,Database,Intermediate,7/24/2025,Completed,69,18.4,5
+S0071,"AI & Data, Tools",Beginner,C017,Graphic Design,Design,Beginner,9/14/2026,In Progress,,26.2,3
+S0131,"Programming, Database",Advanced,C019,Software Testing,Programming,Intermediate,6/8/2026,Completed,74,27.5,5
+S0101,"Security, Design",Beginner,C017,Graphic Design,Design,Beginner,2/16/2025,Completed,100,9.3,
+S0071,"AI & Data, Tools",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,1/5/2026,Completed,55,38.5,
+S0192,"Cloud, Tools",Beginner,C013,Cybersecurity Essentials,Security,Beginner,4/20/2026,In Progress,,31.5,
+S0187,"AI & Data, Security",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,4/2/2025,completed,100,26.4,
+S0211,"AI & Data, Security",Beginner,C005,JavaScript,Web,Intermediate,7/30/2026,In Progress,64.5,12.4,4
+S0027,"Tools, Database",Advanced,C020,Backend Development with Node.js,Programming,Advanced,3/11/2025,Dropped,,26.9,4
+S0040,"AI & Data, Design",Advanced,C012,Statistics for Data Science,,Intermediate,12/20/2025,Completed,67,20.7,
+S0222,"Cloud, Networking",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,2/7/2026,In Progress,,17.1,4
+S0171,"Programming, AI & Data",Intermediate,C002,Data Structures,Programming,Intermediate,6/12/2025,Completed,99,25.7,3
+S0267,"Design, Security",Advanced,C002,Data Structures,Programming,Intermediate,6/21/2025,,71,,
+S0154,"Cloud, Security",Advanced,C002,Data Structures,Programming,Intermediate,7/5/2026,Completed,64,20.1,3
+S0256,"Security, AI & Data",Advanced,C008,SQL for Data Analysis,Database,INTERMEDIATE,1/7/2025,,,31.4,
+S0062,"Networking, Tools",Advanced,C001,Python Programming,Programming,Beginner,9/4/2026,Completed,82,10.2,5
+S0290,"Programming, Database",Intermediate,C019,Software Testing,Programming,Intermediate,1/11/2025,Completed,,,4
+S0215,"Web, Database",,C005,JavaScript,Web,Intermediate,2/27/2026,In Progress,,24.4,
+S0220,"Security, Web",Advanced,C020,Backend Development with Node.js,Programming,Advanced,10/8/2025,Dropped,36.6,34.5,5
+S0042,,Advanced,C001,Python Programming,Programming,Beginner,2/8/2025,Completed,77,7,5
+S0234,"Design, Database",Intermediate,C016,UI/UX Design,Design,Beginner,7/30/2026,Completed,82,23.6,3
+S0213,"Database, Tools",Advanced,C001,Python Programming,Programming,Beginner,3/23/2026,Completed,74,7.9,4
+S0211,"AI & Data, Security",Beginner,C013,Cybersecurity Essentials,Security,Beginner,11/7/2025,Completed,75,20.4,
+S0007,"Tools, Programming",Advanced,C001,Python Programming,Programming,Beginner,6/18/2025,Completed,90,8.3,
+S0296,"Networking, Design",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,4/10/2025,Completed,57,3.7,4
+S0135,"Design, Database",Beginner,C019,Software Testing,Programming,Intermediate,10/21/2025,In Progress,,21,4
+S0016,"Web, Networking",Advanced,C002,Data Structures,Programming,Intermediate,3/21/2025,Completed,66,34.9,4
+S0281,"Web, Programming",Beginner,C005,JavaScript, web ,Intermediate,5/22/2026,Completed,88,9.6,
+S0050,"Networking, AI & Data",,C011,Data Analysis with Pandas,AI & Data,Intermediate,9/12/2026,Completed,62,2.4,
+S0172,"Database, AI & Data",Advanced,C013,Cybersecurity Essentials,Security,beginner,9/3/2026,Dropped,33.7,18.6,3
+S0298,"Cloud, Programming",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,5/22/2026,In Progress,65.1,10.8,
+S0199,"Tools, Programming",Intermediate,C014,Network Fundamentals,Networking,Beginner,6/8/2026,Completed,89,4.2,5
+S0060,,,C018,Git and GitHub,Tools,Beginner,3/29/2025,In Progress,72.8,11.8,
+S0118,"Cloud, Security",Beginner,C020,Backend Development with Node.js,Programming,Advanced,11/10/2025,Completed,,40.1,5
+S0161,"Design, Database",Advanced,C016,UI/UX Design,Design,Beginner,2/22/2025,Completed,91,10.2,3
+S0292,"AI & Data, Design",Advanced,C001,Python Programming,Programming,Beginner,1/9/2026,Completed,79,0,4
+S0284,"Security, Design",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,11/30/2025,Completed,88,22.8,3
+S0173,"Tools, Design",Beginner,C017,Graphic Design,Design,Beginner,1/1/2025,In Progress,24.1,19.3,
+S0060,,Advanced,C007,Database Fundamentals,Database,Beginner,1/4/2026,Dropped,48.5,1.6,4
+S0118,"Cloud, Security",Beginner,C018,Git and GitHub,,Beginner,5/13/2026,Completed,70,7.3,3
+S0031,"Networking, Database",Advanced,C005,JavaScript,Web,Intermediate,6/15/2026,Completed,83,8.7,3
+S0201,"Cloud, AI & Data",Intermediate,C015,Cloud Computing,Cloud,Intermediate,9/8/2025,Completed,92,21.5,4
+S0209,"Programming, Web",Beginner,C020,Backend Development with Node.js,Programming,Advanced,3/29/2025,Completed,79,30.7,4
+S0075,"Cloud, Tools",Advanced,C001,Python Programming,Programming,Beginner,11/15/2025,Dropped,8.4,10.7,
+S0070,"Design, Database",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,11/3/2025,Completed,81,9.7,4
+S0023,"Networking, Database",Advanced,C003,Web Development,Web,Beginner,9/25/2026,Completed,75,24.5,4
+S0292,"AI & Data, Design",,C003,Web Development,Web,Beginner,8/20/2025,Completed,76,21.4,
+S0224,"Cloud, Tools",Beginner,C017,Graphic Design,Design,Beginner,11/28/2025,Completed,76,12.8,4
+S0272,"AI & Data, Web",Beginner,C004,HTML and CSS,Web,Beginner,6/6/2025,In Progress,,11.2,5
+S0237,"Database, Web",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,1/6/2026,In Progress,81.9,12.6,5
+S0018,"Web, Programming",Advanced,C006,React Development,Web,Intermediate,7/22/2025,Completed,81,25.3,3
+S0206,"Security, Web",Intermediate,C016,UI/UX Design,Design,Beginner,4/3/2025,In Progress,33,19,4
+S0240,"Design, Tools",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,5/8/2025,Completed,80,14.8,5
+S0192,"Cloud, Tools",Beginner,C015,Cloud Computing,Cloud,Intermediate,3/14/2025,In Progress,,22.7,
+S0272,"AI & Data, Web",Beginner,C012,Statistics for Data Science,AI & Data,INTERMEDIATE,1/20/2026,Completed,72,24.3,4
+S0085,"Design, Tools",Beginner,C015,Cloud Computing,Cloud,Intermediate,2/4/2025,Completed,,17.5,2
+S0156,"Cloud, AI & Data",Advanced,C008,SQL for Data Analysis,Database,Intermediate,6/6/2025,In Progress,,20,3
+S0139,"Security, Web",Intermediate,C001,Python Programming,Programming,Beginner,10/27/2025,Completed,85,16.8,5
+S0259,"Design, Networking",Beginner,C014,Network Fundamentals,Networking,Beginner,2/9/2025,Completed,84,29.4,2
+S0257,"Design, Web",Beginner,C003,Web Development,Web,beginner,9/23/2026,In Progress,,18.8,
+S0129,"Cloud, AI & Data",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,1/22/2026,In Progress,57.4,31.4,4
+S0285,"Tools, Design",Intermediate,C017,Graphic Design,Design,Beginner,2/8/2026,Completed,57,27.5,5
+S0031,"Networking, Database",Advanced,C019,Software Testing,Programming,Intermediate,11/4/2025,Completed,83,22.7,4
+S0084,,Intermediate,C014,Network Fundamentals,Networking,Beginner,6/20/2025,Completed,91,,5
+S0211,"AI & Data, Security",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,8/29/2026,In Progress,,27.4,4
+S0122,"Programming, AI & Data",Beginner,C002,Data Structures,Programming,Intermediate,10/15/2025,Completed,93,26.8,2
+S0263,"Programming, Database",Beginner,C015,Cloud Computing,Cloud,Intermediate,6/29/2025,Completed,82,29.6,
+S0171,"Programming, AI & Data",Intermediate,C001,Python Programming,Programming,Beginner,11/6/2025,Completed,75,8.2,5
+S0120,"Security, AI & Data",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,7/3/2025,In Progress,,15.1,
+S0130,"AI & Data, Database",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,11/20/2025,In Progress,34.3,9.6,3
+S0299,"Web, Cloud",Intermediate,C004,HTML and CSS,Web,Beginner,6/1/2025,Completed,74,-5,
+S0119,"Programming, Cloud",Beginner,C008,SQL for Data Analysis,Database,Intermediate,6/2/2025,Dropped,32.6,8.9,5
+S0290,"Programming, Database",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,1/8/2025,Completed,77,13.2,3
+S0158,"Programming, Networking",Intermediate,C019,Software Testing,Programming,Intermediate,8/25/2025,Completed,62,2.1,5
+S0014,"Networking, Security",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,6/8/2025,Completed,100,20.1,4
+S0039,"Web, Database",Advanced,C002,Data Structures,Programming,Intermediate,5/5/2026,Completed,86,-5,4
+S0188,"Cloud, Design",Intermediate,C016,UI/UX Design,Design,Beginner,8/3/2025,In Progress,22.8,16,
+S0246,,Intermediate,C010,Deep Learning,AI & Data,Advanced,7/21/2026,Completed,93,28.9,4
+S0093,"Design, AI & Data",Beginner,C008,SQL for Data Analysis,Database,Intermediate,6/27/2025,Completed,150,30.3,3
+S0279,"Tools, Database",Advanced,C020,Backend Development with Node.js,Programming,Advanced,4/3/2025,In Progress,80,21,5
+S0147,"Database, Networking",Beginner,C007,Database Fundamentals,Database,Beginner,6/16/2026,Completed,,19.5,3
+S0029,"Programming, Cloud",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,12/28/2025,Completed,84,25.7,
+S0015,"Design, Web",Intermediate,C018,Git and GitHub,Tools,Beginner,11/29/2025,Completed,77,0,4
+S0291,"Tools, Design",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,4/26/2025,Completed,74,32.6,4
+S0033,"Design, AI & Data",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,11/27/2025,In Progress,,24.3,3
+S0131,"Programming, Database",Advanced,C020,Backend Development with Node.js,Programming,Advanced,5/20/2026,Dropped,47.4,31,5
+S0274,"Design, Security",Beginner,C016,UI/UX Design,Design,beginner,3/10/2026,Completed,84,10.8,3
+S0147,"Database, Networking",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,3/14/2026,Completed,68,36.1,4
+S0036,"Cloud, Design",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,5/22/2026,completed,eighty,21.2,2
+S0075,"Cloud, Tools",Advanced,C015,Cloud Computing,Cloud,Intermediate,1/17/2026,Completed,77,24.1,2
+S0014,,Beginner,C014,Network Fundamentals,Networking,Beginner,4/9/2025,Dropped,,12.3,3
+S0131,"Programming, Database",Advanced,C002,Data Structures,Programming,Intermediate,3/22/2025,In Progress,,32,3
+S0275,"Database, Networking",Advanced,C015,Cloud Computing,Cloud,Intermediate,5/18/2025,Completed,60,32.2,4
+S0199,"Tools, Programming",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,3/14/2026,Dropped,50.4,19.8,4
+S0193,"Networking, Security",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,7/27/2026,Completed,83,17.3,3
+S0042,"Design, Security",Advanced,C013,Cybersecurity Essentials,Security,Beginner,12/10/2025,In Progress,,17.6,5
+S0034,"AI & Data, Security",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,6/22/2025,Completed,65,22.4,4
+S0010,"AI & Data, Design",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,3/31/2026,Completed,88,19.4,4
+S0230,"Database, Web",Intermediate,C014,Network Fundamentals,Networking,Beginner,4/6/2026,Completed,69,10.2,5
+S0181,"Design, Database",Intermediate,C004,HTML and CSS,Web,Beginner,2/28/2025,Completed,72,,5
+S0274,"Design, Security",Beginner,C008,SQL for Data Analysis,Database,Intermediate,3/24/2025,In Progress,45,22.1,
+S0283,"Web, Tools",Advanced,C017,Graphic Design,Design,Beginner,3/14/2026,In Progress,,13.2,4
+S0201,"Cloud, AI & Data",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,10/22/2025,Completed,76,11,5
+S0110,"Tools, Security",Advanced,C015,Cloud Computing,Cloud,Intermediate,8/22/2026,Completed,76,34,
+S0170,"Cloud, Database",Beginner,C005,javascript,Web,Intermediate,4/25/2026,Completed,85,4.7,3
+S0229,"Cloud, Security",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,11/4/2025,Completed,73,21.8,
+S0228,"Tools, Design",Intermediate,C018,Git and GitHub,Tools,Beginner,2/13/2026,Completed,62,11.5,
+S0284,"Security, Design",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,3/21/2026,In Progress,,17.7,
+S0256,"Security, AI & Data",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,3/27/2026,Completed,61,16.9,3
+S0153,"Security, Design",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,12/25/2025,In Progress,,25.3,3
+S0082,"Design, Web",Beginner,C018,Git and GitHub,Tools,Beginner,12/27/2025,In Progress,,16.3,1
+S0140,,Advanced,C016,UI/UX Design,Design,Beginner,10/16/2025,Completed,69,3.8,
+S0276,"Security, Tools",Beginner,C013,Cybersecurity Essentials,Security,Beginner,9/18/2026,,81.2,16.3,4
+S0095,"Web, AI & Data",,C012,Statistics for Data Science,AI & Data,Intermediate,2/6/2025,Dropped,18,15.2,
+S0097,"Database, Programming",Advanced,C007,Database Fundamentals,Database,Beginner,7/1/2025,,75,14.6,4
+S0272,"AI & Data, Web",Beginner,C001,Python Programming,Programming,Beginner,6/8/2025,Completed,77,2.9,4
+S0271,"Web, Database",Beginner,C004,HTML and CSS,Web,Beginner,9/8/2025,Completed,86,14.6,
+S0103,"Web, Programming",Intermediate,C001,Python Programming,Programming,Beginner,11/18/2025,Completed,95,20.2,4
+S0071,"AI & Data, Tools",Beginner,C019,Software Testing,programing,Intermediate,3/14/2025,Completed,78,25.3,5
+S0060,"Tools, Database",Advanced,C009,Machine Learning Basics,AI & Data,INTERMEDIATE,9/5/2026,In Progress,,18.4,4
+S0110,"Tools, Security",Advanced,C002,Data Structures,Programming,INTERMEDIATE,7/18/2025,In Progress,,26.2,5
+S0151,,Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,2/12/2025,Completed,88,26.9,4
+S0024,"Security, Web",Advanced,C013,Cybersecurity Essentials,Security,beginner,1/27/2026,Completed,89,16.7,5
+S0162,"Design, AI & Data",Advanced,C012,Statistics for Data Science,,Intermediate,9/8/2025,Completed,87,21.1,5
+S0300,"Networking, Web",Intermediate,C015,Cloud Computing,Cloud,Intermediate,8/14/2025,Dropped,,22.1,
+S0283,"Web, Tools",Advanced,C004,HTML and CSS,Web,Beginner,6/12/2026,Completed,84,15.8,2
+S0078 ,"Database, Security",Beginner,C013,Cybersecurity Essentials,Security,Beginner,11/3/2025,Completed,87,13.1,2
+S0092,"Networking, Programming",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,9/22/2025,In Progress,,22.4,
+S0080,"Cloud, AI & Data",Intermediate,C014,Network Fundamentals,Networking,Beginner,6/23/2026,Completed,91,9.4,3
+S0294,"Networking, Design",Intermediate,C010,Deep Learning,AI & Data,Advanced,3/16/2026,In Progress,35.4,34.4,
+S0296,"Networking, Design",Advanced,C002,Data Structures,Programming,Intermediate,9/14/2026,Completed,eighty,18,4
+S0101,"Security, Design",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,6/24/2025,Completed,71,27.1,3
+S0060,"Tools, Database",Advanced,C008,SQL for Data Analysis,Database,Intermediate,12/30/2025,Completed,eighty,23.3,3
+S0087,"Cloud, Programming",Intermediate,C019,Software Testing,Programming,Intermediate,11/12/2025,In progress ,,22.1,
+S0062,"Networking, Tools",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,3/6/2025,In Progress,,9.7,5
+S0228,"Tools, Design",Intermediate,C017,Graphic Design,Design,Beginner,6/16/2025,Completed,71,12.7,
+S0269,"Programming, AI & Data",Beginner,C017,Graphic Design,Design,Beginner,5/17/2025,In Progress,83.8,24.7,4
+S0261,"Web, AI & Data",Intermediate,C002,Data Structures,Programming,Intermediate,7/21/2026,Completed,52,29.6,3
+S0259,"Design, Networking",Beginner,C002,Data Structures,Programming,Intermediate,8/22/2025,Dropped,,17.4,5
+S0064,"Database, Web",Intermediate,C006,React Development,Web,Intermediate,7/30/2026,Completed,81,39.1,
+S0249,"Tools, AI & Data",Beginner,C013,Cybersecurity Essentials,Security,Beginner,1/21/2025,Completed,75,15.3,3
+S0127,"Database, Security",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,6/15/2026,Completed,100,17.6,
+S0273,"Programming, Design",Intermediate,C012,Statistics for Data Science,,Intermediate,3/11/2026,In Progress,,22.8,5
+S0026,"Design, Cloud",Intermediate,C010,Deep Learning,AI & Data,Advanced,5/27/2026,Completed,90,,3
+S0187,"AI & Data, Security",Beginner,C013,Cybersecurity Essentials,Security,Beginner,10/10/2026,Completed,47,6.9,5
+S0014,"Networking, Security",Beginner,C004,HTML and CSS,Web,Beginner,7/29/2026,Completed,77,11.7,4
+S0193,"Networking, Security",Intermediate,C001,Python Programming,Programming,Beginner,2/11/2025,In Progress,,6.5,7
+S0184,"Networking, Cloud",Advanced,C010,Deep Learning,AI and Data,Advanced,7/14/2025,In Progress,51.6,36.4,4
+S0260,"Programming, Networking",Intermediate,C002,Data Structures,Programming,Intermediate,5/12/2025,Completed,,22,3
+S0244 ,"Tools, Networking",Intermediate,C010,Deep Learning,AI & Data,Advanced,11/30/2025,Completed,69,27.6,4
+S0126,"Networking, Programming",Intermediate,C017,Graphic Design,Design,beginner,2/15/2026,Completed,,0,4
+S0023,"Networking, Database",Advanced,C016,UI/UX Design,Design,Beginner,6/16/2025,Completed,84,14.4,4
+S0245,"Tools, Networking",Intermediate,C014,Network Fundamentals,,Beginner,7/1/2026,In Progress,74.5,14.2,
+S0166,"AI & Data, Programming",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,11/12/2025,Completed,64,,5
+S0201,"Cloud, AI & Data",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,8/13/2026,Dropped,45.9,27.8,4
+S0154,"Cloud, Security",Advanced,C019,Software Testing,,Intermediate,9/22/2025,Completed,70,15,4
+S0183,"Security, Database",Intermediate,C002,Data Structures,,Intermediate,5/9/2026,Completed,68,3.1,1
+S0205,"Cloud, Security",Intermediate,C016,UI/UX Design,Design,Beginner,9/4/2026,Completed,100,14.2,4
+S0258,"Security, Tools",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,1/19/2026,Completed,100,4.1,
+S0245,"Tools, Networking",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,7/7/2025,Completed,96,33.7,4
+S0244,"Tools, Networking",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,2/9/2026,Completed,71,,
+S0034,"AI & Data, Security",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,9/12/2026,In Progress,,20.3,5
+S0286,"Web, Programming",Intermediate,C014,Network Fundamentals,Networking,Beginner,11/2/2025,Completed,69,7.7,3
+S0053,"Web, Cloud",Intermediate,C005,JavaScript,Web,Intermediate,10/8/2026,Dropped,,14.6,
+S0226,"Design, AI & Data",Intermediate,C002,Data Structures,Programming,Intermediate,10/18/2025,Completed,54,18.2,3
+S0182,"Design, Web",Advanced,C003,Web Development,Web,Beginner,11/28/2025,In Progress,65,21.2,5
+S0162 ,"Design, AI & Data",Advanced,C014,Network Fundamentals,Networking,Beginner,3/3/2026,In Progress,,9.6,
+S0167,"Database, Tools",,C006,React Development,Web,Intermediate,2/17/2025,In Progress,,24.8,
+S0176,"Tools, Networking",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,8/16/2026,Completed,79,38.1,5
+S0179,"Design, Tools",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,10/1/2025,Dropped,26.6,6,4
+S0133,"Database, Networking",Beginner,C008,SQL for Data Analysis,Database,Intermediate,3/8/2026,Completed,60,31.9,1
+S0037,"Database, AI & Data",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,7/18/2026,Completed,70,32.2,4
+S0229,"Cloud, Security",Intermediate,C006,React Development,Web,Intermediate,3/27/2025,Completed,72,24.7,5
+S0238,"Cloud, Tools",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,10/9/2026,In Progress,61.7,24.7,2
+S0054,"Database, Programming",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,2/20/2026,Completed,100,19,4
+S0287,"Networking, Security",Beginner,C018,Git and GitHub,Tools,Beginner,3/18/2025,In Progress,150,2.9,5
+S0298,"Cloud, Programming",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,5/13/2025,Completed,,28.3,5
+S0065,"Programming, Security",Advanced,C013,Cybersecurity Essentials,Security,Beginner,2/3/2025,In Progress,,0,4
+S0058,"Design, AI & Data",Intermediate,C004,HTML and CSS,Web,Beginner,1/5/2026,Completed,59,15.8,5
+S0100,"Database, Cloud",Beginner,C004,HTML and CSS,,Beginner,4/3/2025,Dropped,150,13,3
+S0259,"Design, Networking",Beginner,C003,Web Development,Web,Beginner,2/18/2026,Completed,73,18.7,4
+S0016,"Web, Networking",Advanced,C010,Deep Learning,AI & Data,Advanced,12/29/2025,Completed,57,30.5,
+S0065,"Programming, Security",Advanced,C002,Data Structures,Programming,Intermediate,1/11/2026,Completed,73,22.6,4
+S0283,"Web, Tools",Advanced,C003,Web Development,Web,Beginner,10/26/2025,In Progress,,8.1,5
+S0120,"Security, AI & Data",Advanced,C005,JavaScript,Web,Intermediate,5/15/2026,In Progress,,,2
+S0088,"Security, Tools",Intermediate,C016,UI/UX Design,Design,Beginner,8/30/2025,Dropped,39.4,10,5
+S0216,"Web, Programming",Intermediate,C016,UI/UX Design,Design,Beginner,5/13/2026,completed,77,13.3,
+S0210,"Database, Programming",Advanced,C002,Data Structures,Programming,Intermediate,7/26/2025,In Progress,,10.8,5
+S0081,"Design, Database",Beginner,C017,Graphic Design,Design,Beginner,9/4/2025,In Progress,,12.7,3
+S0027,"Tools, Database",Advanced,C010,Deep Learning,AI & Data,Advanced,4/14/2026,In Progress,,21.4,5
+S0200,"Programming, AI & Data",,C008,SQL for Data Analysis,Database,Intermediate,3/30/2026,Completed,69,22.9,
+S0047,,Advanced,C019,Software Testing,Programming,Intermediate,6/26/2026,Completed,70,16.5,4
+S0027,"Tools, Database",Advanced,C014,Network Fundamentals,Networking,Beginner,7/24/2025,Completed,68,20.4,3
+S0103,"Web, Programming",Intermediate,C002,Data Structures,Programming,Intermediate,9/12/2025,Completed,eighty,22.7,
+S0170,"Cloud, Database",Beginner,C015,Cloud Computing,Cloud,Intermediate,12/5/2025,In Progress,,,4
+S0261,"Web, AI & Data",Intermediate,C005,JavaScript,Web,Intermediate,9/15/2026,Completed,,17.3,5
+S0079,"Tools, Design",Beginner,C017,Graphic Design,Design,Beginner,4/18/2026,In progress ,,11,3
+S0178,"Design, AI & Data",Advanced,C017,Graphic Design,Design,Beginner,6/30/2026,Completed,92,28.6,
+S0058,"Design, AI & Data",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,3/8/2026,Completed,90,41.5,
+S0191,"Cloud, Programming",Advanced,C001,Python Programming,Programming,Beginner,4/27/2026,Completed,66,9.9,2
+S0138,"Database, Design",Intermediate,C017,Graphic Design,Design,Beginner,10/9/2026,Completed,65,11.7,5
+S0173,"Tools, Design",Beginner,C018,Git and GitHub,Tools,Beginner,5/11/2025,In Progress,59.7,4,4
+S0059,"Tools, Cloud",Beginner,C015,Cloud Computing,Cloud,Intermediate,7/24/2025,Completed,,28.5,
+S0216,"Web, Programming",Intermediate,C003,Web Development, web ,Beginner,1/30/2025,In Progress,,21.6,4
+S0263,"Programming, Database",Beginner,C019,Software Testing,Programming,Intermediate,2/14/2025,Completed,83,19.7,5
+S0225,"Cloud, Networking",Advanced,C005,JavaScript,Web,Intermediate,6/4/2025,Completed,79,32.6,
+S0279,"Tools, Database",Advanced,C018,Git and GitHub,Tools,Beginner,9/7/2025,Completed,78,1.4,4
+S0019,"Database, Networking",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,10/5/2026,In Progress,,33.7,
+S0160,,Intermediate,C012,Statistics for Data Science,,Intermediate,7/4/2025,completed,77,11.3,4
+S0057,"AI & Data, Database",Advanced,C018,Git and GitHub,Tools,Beginner,4/16/2025,Completed,79,0.6,4
+S0216,"Web, Programming",Intermediate,C001,Python Programming,Programming,Beginner,7/18/2026,Completed,63,15.9,5
+S0284,"Security, Design",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,10/10/2026,In Progress,76.2,24,4
+S0201,"Cloud, AI & Data",Intermediate,C002,Data Structures,Programming,Intermediate,5/3/2026,Completed,76,25.2,3
+S0009,"Design, Security",Beginner,C013,Cybersecurity Essentials,Security,Beginner,2/23/2026,In Progress,50.2,23,4
+S0019,"Database, Networking",Beginner,C008,SQL for Data Analysis,Database,Intermediate,4/26/2026,Completed,84,9.2,4
+S0105,"Database, Networking",Beginner,C008,SQL for Data Analysis,Database,Intermediate,4/1/2025,completed,98,18,5
+S0296,"Networking, Design",Advanced,C004,HTML and CSS,Web,Beginner,5/19/2026,Completed,91,28,3
+S0200,"Programming, AI & Data",Advanced,C020,Backend Development with Node.js,Programming,Advanced,3/11/2026,Completed,80,29.1,5
+S0016,"Web, Networking",Advanced,C002,Data Structures,Programming,Intermediate,3/21/2025,Completed,66,34.9,4
+S0102,"Security, Tools",Intermediate,C003,Web Development,,Beginner,3/2/2025,In Progress,,23.5,3
+S0073,"Web, AI & Data",Advanced,C017,Graphic Design,Design,Beginner,3/21/2026,In Progress,,10.8,3
+S0214,"Security, Cloud",Beginner,C008,SQL for Data Analysis,Database,Intermediate,9/15/2025,Completed,75,13.5,4
+S0066,"Database, Programming",Beginner,C016,UI/UX Design,Design,Beginner,4/8/2025,Completed,72,20.1,
+S0030,"Security, Web",Beginner,C008,SQL for Data Analysis,Database,Intermediate,2/3/2025,Completed,69,32.9,
+S0048,"AI & Data, Web",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,1/17/2025,In Progress,22.1,27.2,4
+S0139,"Security, Web",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,2/4/2026,In Progress,,16,3
+S0076,"Programming, AI & Data",Beginner,C004,HTML and CSS,Web,Beginner,11/11/2025,Dropped,5.1,0,
+S0182,"Design, Web",Advanced,C017,Graphic Design,Design,Beginner,7/8/2026,In Progress,,6.5,3
+S0199,"Tools, Programming",Intermediate,C001,Python Programming,Programming,Beginner,7/19/2025,Completed,85,11.2,4
+S0108,"Design, Security",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,11/27/2025,Dropped,,10.2,4
+S0145,"Networking, Design",Advanced,C013,Cybersecurity Essentials,Security,Beginner,11/26/2025,In Progress,,2.6,4
+S0153,"Security, Design",Intermediate,C016,UI/UX Design,Design,Beginner,3/10/2026,Completed,77,23.7,
+S0249,"Tools, AI & Data",Beginner,C001,Python Programming,Programming,Beginner,1/9/2025,Completed,86,12.4,
+S0217,,Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,5/4/2025,Completed,70,19.5,5
+S0182,"Design, Web",Advanced,C005,JavaScript, web ,Intermediate,9/14/2025,In Progress,,16.9,2
+S0110,"Tools, Security",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,10/13/2025,Completed,80,,
+S0222,"Cloud, Networking",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,5/14/2025,Completed,,32.5,5
+S0212,"Design, Web",Advanced,C017,Graphic Design,Design,Beginner,11/9/2025,Completed,57,15.6,5
+S0245,"Tools, Networking",Intermediate,C016,UI/UX Design,Design,Beginner,4/12/2025,In progress ,,13.9,3
+S0212,"Design, Web",Advanced,C016,UI/UX Design,Design,Beginner,7/6/2026,Completed,84,2.4,3
+S0051,,Advanced,C020,Backend Development with Node.js,Programming,Advanced,10/17/2025,In Progress,,38.3,4
+S0027,"Tools, Database",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,12/7/2025,Completed,86,5.8,5
+S0108,"Design, Security",Advanced,C014,Network Fundamentals,Networking,Beginner,12/18/2025,Dropped,,10.5,4
+S0287,"Networking, Security",Beginner,C013,Cybersecurity Essentials,,Beginner,3/14/2025,In Progress,,20.9,4
+S0275,"Database, Networking",Advanced,C014,Network Fundamentals,Networking,Beginner,3/18/2026,Completed,86,20.5,5
+S0083 ,"Tools, Programming",Beginner,C001,Python Programming,,Beginner,5/11/2025,In Progress,44.6,8.8,5
+S0167,"Database, Tools",Advanced,C016,UI/UX Design,Design,Beginner,5/27/2025,Dropped,41.6,17.5,5
+S0010,,Intermediate,C020,Backend Development with Node.js,Programming,Advanced,7/8/2026,Completed,82,38.6,
+S0242,"Cloud, Database",Intermediate,C015,Cloud Computing,Cloud,Intermediate,6/10/2026,Completed,79,15.9,4
+S0112,"Web, AI & Data",Advanced,C004,HTML and CSS,Web,Beginner,9/26/2026,In Progress,,0,3
+S0114,"Security, Database",Advanced,C018,Git and GitHub,Tools,Beginner,7/17/2025,,,0,4
+S0050,"Networking, AI & Data",Advanced,C014,Network Fundamentals,Networking,Beginner,8/19/2025,Completed,74,22.8,3
+S0213,"Database, Tools",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,5/24/2026,In Progress,26.5,19.9,3
+S0103,"Web, Programming",Intermediate,C017,Graphic Design,Design,Beginner,12/13/2025,In Progress,57.5,23.2,3
+S0261,"Web, AI & Data",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,7/2/2026,Completed,96,13.9,4
+S0030,"Security, Web",Beginner,C013,Cybersecurity Essentials,Security,Beginner,9/15/2026,In Progress,,12.3,3
+S0291,"Tools, Design",Intermediate,C015,Cloud Computing,Cloud,Intermediate,6/11/2026,,13.7,12.4,
+S0248,"Database, Cloud",Beginner,C015,Cloud Computing,Cloud,Intermediate,9/9/2025,In Progress,83.7,25.5,4
+S0022,"Networking, AI & Data",Intermediate,C019,Software Testing,Programming,Intermediate,5/11/2025,Completed,78,28.1,5
+S0258,"Security, Tools",Intermediate,C005,JavaScript,Web,Intermediate,3/28/2025,Completed,,13.5,3
+S0225,"Cloud, Networking",Advanced,C018,Git and GitHub,Tools,Beginner,9/20/2026,Completed,57,0,
+S0223,"Tools, Networking",Beginner,C004,HTML and CSS,Web,Beginner,4/10/2026,Completed,77,13.5,5
+S0083,"Tools, Programming",Beginner,C006,React Development,Web,Intermediate,8/27/2026,In Progress,,18.2,3
+S0224,"Cloud, Tools",Beginner,C019,Software Testing,Programming,Intermediate,2/23/2025,In Progress,,14.4,4
+S0111,"Web, Database",Intermediate,C014,Network Fundamentals,Networking,Beginner,6/18/2026,Completed,,11.4,
+S0031,"Networking, Database",Advanced,C008,SQL for Data Analysis,Database,Intermediate,10/20/2025,In Progress,,27,
+S0209,"Programming, Web",Beginner,C003,Web Development,Web,Beginner,4/18/2025,In Progress,31.7,17.3,4
+S0169,"Database, Design",Intermediate,C005,JavaScript,Web,Intermediate,11/23/2025,Completed,eighty,8.4,4
+S0070,"Design, Database",Advanced,C005,JavaScript,Web,Intermediate,5/17/2025,Completed,100,19.8,5
+S0255,"Programming, Web",Advanced,C002,Data Structures,Programming,Intermediate,12/10/2025,In Progress,41.5,26.5,5
+S0225,"Cloud, Networking",Advanced,C010,Deep Learning,AI and Data,Advanced,12/14/2025,Completed,87,27.3,4
+S0032,"Design, Cloud",Advanced,C018,Git and GitHub,,Beginner,1/5/2026,Completed,,0,4
+S0073,"Web, AI & Data",Advanced,C017,Graphic Design,Design,Beginner,3/21/2026,In Progress,,10.8,3
+S0280,"AI & Data, Networking",Beginner,C013,cybersecurity essentials,Security,Beginner,12/15/2025,Completed,80,15.6,3
+S0265,"Web, Design",Advanced,C014,Network Fundamentals,Networking,Beginner,5/12/2026,In Progress,150,9.6,5
+S0051,"Tools, Programming",Advanced,C004,HTML and CSS,Web,Beginner,2/28/2026,In Progress,,11,4
+S0257,"Design, Web",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,6/21/2025,In Progress,71,1.1,5
+S0191,"Cloud, Programming",Advanced,C015,Cloud Computing,Cloud,Intermediate,9/4/2025,In Progress,,19.8,4
+S0262,"Design, Web",Advanced,C017,Graphic Design,Design,Beginner,5/13/2025,Completed,79,18.2,
+S0292,"AI & Data, Design",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,2/16/2026,Completed,100,28.7,
+S0264,"Security, Web",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,6/18/2025,In Progress,,35.8,4
+S0195,"Database, Networking",Intermediate,C006,React Development,Web,Intermediate,11/10/2025,In Progress,,29.2,5
+S0006,"Web, Security",Beginner,C019,Software Testing,Programming,Intermediate,3/28/2026,In Progress,78.7,19.1,2
+S0188,"Cloud, Design",Intermediate,C004,HTML and CSS,Web,Beginner,8/30/2025,In Progress,,9.8,1
+S0150,"Cloud, Web",Advanced,C003,Web Development,Web,Beginner,1/26/2026,In Progress,39.5,21.9,5
+S0133,"Database, Networking",Beginner,C014,Network Fundamentals,Networking,Beginner,10/8/2026,Completed,91,9.5,
+S0110,"Tools, Security",Advanced,C010,Deep Learning,AI & Data,Advanced,9/4/2026,Completed,100,29.7,
+S0127,"Database, Security",Advanced,C019,Software Testing,Programming,Intermediate,9/22/2026,Completed,85,8.1,5
+S0064,"Database, Web",Intermediate,C001,Python Programming,Programming,Beginner,8/14/2025,Completed,51,6.9,5
+S0133,"Database, Networking",Beginner,C019,Software Testing,Programming,Intermediate,8/5/2026,Completed,73,0,5
+S0072,"Design, Cloud",Beginner,C015,Cloud Computing,Cloud,Intermediate,5/29/2026,Dropped,24.9,9.3,5
+S0224,"Cloud, Tools",Beginner,C006,React Development,Web,Intermediate,12/29/2025,Completed,98,27,3
+S0248,"Database, Cloud",Beginner,C001,Python Programming,Programming,Beginner,7/31/2026,Completed,,14.4,5
+S0148,"Cloud, Programming",Advanced,C002,Data Structures,Programming,Intermediate,3/30/2026,Completed,92,27.4,
+S0045,"Networking, Web",Intermediate,C004,HTML and CSS,,Beginner,6/3/2025,In Progress,,14,5
+S0003,"AI & Data, Web",Advanced,C014,Network Fundamentals,Networking,Beginner,1/16/2025,In Progress,48.6,5.8,
+S0208,"Database, Web",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,1/5/2026,Completed,78,5.9,4
+S0281,"Web, Programming",Beginner,C006,React Development,Web,Intermediate,9/9/2026,In Progress,,16.7,4
+S0138,"Database, Design",Intermediate,C007,Database Fundamentals,Database,Beginner,11/12/2025,Completed,60,10.2,3
+S0061,"Security, Design",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,4/28/2025,Completed,62,13.5,4
+S0018,"Web, Programming",Advanced,C002,Data Structures,Programming,Intermediate,3/19/2025,Completed,69,24.4,3
+S0122,"Programming, AI & Data",Beginner,C001,Python Programming,Programming,Beginner,3/27/2026,Completed,69,14.8,
+S0040,"AI & Data, Design",Advanced,C017,Graphic Design,Design,Beginner,8/19/2025,Completed,150,21.3,4
+S0025,"AI & Data, Security",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,9/16/2026,Completed,84,49.6,3
+S0014,"Networking, Security",Beginner,C006,React Development,Web,Intermediate,8/24/2026,In Progress,,16.1,4
+S0097,"Database, Programming",Advanced,C020,Backend Development with Node.js,Programming,Advanced,4/1/2025,Completed,84,28.6,3
+S0108,"Design, Security",Advanced,C006,React Development,Web,Intermediate,7/15/2026,In Progress,,29.5,
+S0175,"Design, AI & Data",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,3/23/2025,Completed,93,26.9,4
+S0299,"Web, Cloud",Intermediate,C006,React Development,Web,Intermediate,1/2/2025,In Progress,,13.6,4
+S0015,"Design, Web",Intermediate,C005,JavaScript,Web,Intermediate,3/25/2025,Completed,87,25.1,5
+S0160,"Networking, Tools",,C020,Backend Development with Node.js,Programming,Advanced,7/26/2025,Completed,100,15.3,
+S0267,"Design, Security",Advanced,C007,Database Fundamentals,Database,Beginner,10/2/2026,Completed,74,10.2,5
+S0221,"Programming, Cloud",Advanced,C019,Software Testing,Programming,Intermediate,3/9/2026,Completed,92,7.8,
+S0001,"Web, Programming",Advanced,C008,SQL for Data Analysis,Database,Intermediate,6/6/2026,Completed,85,15,5
+S0282,"Security, Networking",Intermediate,C006,React Development,Web,Intermediate,7/16/2026,Completed,82,25.6,
+S0080,"Cloud, AI & Data",Intermediate,C007,Database Fundamentals,Database,Beginner,7/12/2026,In Progress,84.3,19.8,4
+S0175,"Design, AI & Data",Intermediate,C018,Git and GitHub,Tools,Beginner,3/21/2025,Completed,77,6.1,4
+S0236,"Security, Programming",Advanced,C006,React Development,Web,Intermediate,3/2/2026,Completed,80,22.5,3
+S0223,"Tools, Networking",Beginner,C001,Python Programming,Programming,Beginner,7/13/2025,In Progress,,19.4,5
+S0197,"Networking, Design",,C009,Machine Learning Basics,AI & Data,Intermediate,3/29/2026,Dropped,,19,
+S0193,"Networking, Security",Intermediate,C018,Git and GitHub,Tools,Beginner,3/24/2025,Completed,96,6.9,5
+S0041,,Intermediate,C016,UI/UX Design,Design,Beginner,4/13/2025,Completed,,21.9,5
+S0165,"Security, Database",Beginner,C013,Cybersecurity Essentials,Security,Beginner,2/27/2025,In Progress,,27.2,
+S0185,"Web, Database",Beginner,C003,Web Development,Web,Beginner,8/14/2025,Completed,67,19.4,5
+S0016,"Web, Networking",Advanced,C006,React Development,Web,Intermediate,2/13/2025,Completed,64,26.3,
+S0252,,Beginner,C004,HTML and CSS,Web,Beginner,10/1/2026,In Progress,46.7,11.7,5
+S0226,"Design, AI & Data",Intermediate,C017,Graphic Design,Design,Beginner,7/29/2026,Dropped,7,31.4,
+S0070,"Design, Database",Advanced,C007,Database Fundamentals,Database,Beginner,1/9/2025,In Progress,,15.9,4
+S0147,,Beginner,C018,Git and GitHub,Tools,Beginner,11/8/2025,In Progress,,1.9,5
+S0246,"Design, Security",Intermediate,C002,Data Structures,Programming,Intermediate,9/4/2026,Dropped,,20,3
+S0191,"Cloud, Programming",Advanced,C005,JavaScript, web ,Intermediate,2/21/2026,Completed,72,11.1,5
+S0091,"Programming, Web",Advanced,C019,Software Testing,Programming,Intermediate,4/2/2025,In Progress,40.9,7.9,4
+S0121,,Advanced,C002,Data Structures,Programming,Intermediate,4/11/2026,Completed,89,,4
+S0066,"Database, Programming",,C005,JavaScript,Web,Intermediate,3/15/2026,In Progress,64.8,20.6,
+S0282,"Security, Networking",Intermediate,C004,HTML and CSS,Web,Beginner,2/6/2026,In Progress,,2.3,
+S0296,"Networking, Design",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,11/26/2025,In Progress,,22.2,2
+S0160,"Networking, Tools",Intermediate,C018,Git and GitHub,,Beginner,2/7/2026,In Progress,81,4,4
+S0276,"Security, Tools",Beginner,C014,Network Fundamentals,Networking,Beginner,12/5/2025,completed,84,23.9,4
+S0231,"Design, Database",Intermediate,C003,Web Development,Web,Beginner,5/8/2026,Completed,86,23.2,1
+S0198,"AI & Data, Tools",Beginner,C005,JavaScript,Web,Intermediate,4/2/2026,Completed,93,15,
+S0225,"Cloud, Networking",Advanced,C004,HTML and CSS,Web,Beginner,3/17/2026,Dropped,30,14.8,5
+S0105,"Database, Networking",Beginner,C015,Cloud Computing,Cloud,Intermediate,7/25/2026,Completed,85,24,4
+S0162,"Design, AI & Data",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,8/15/2026,Completed,,29.9,
+S0284,"Security, Design",Intermediate,C005,JavaScript,Web,Intermediate,5/5/2025,In Progress,,16.1,3
+S0003,"AI & Data, Web",Advanced,C012,Statistics for Data Science,AI and Data,Intermediate,5/15/2026,Completed,100,18.6,4
+S0164,"Networking, Web",Beginner,C018,Git and GitHub,Tools,Beginner,7/18/2025,Completed,90,1.4,4
+S0168,"Web, Tools",Intermediate,C010,Deep Learning,AI & Data,Advanced,10/11/2025,Completed,84,35.9,3
+S0057,"AI & Data, Database",Advanced,C010,Deep Learning,AI & Data,Advanced,4/6/2025,Completed,,34.3,4
+S0211,"AI & Data, Security",Beginner,C016,UI/UX Design,Design,Beginner,5/18/2026,Completed,68,12.4,3
+S0222,"Cloud, Networking",Beginner,C014,Network Fundamentals,Networking,Beginner,6/22/2025,Completed,90,27.9,5
+S0076,"Programming, AI & Data",Beginner,C007,Database Fundamentals,Database,Beginner,1/10/2025,Completed,74,27,4
+S0147,"Database, Networking",Beginner,C003,Web Development,Web,Beginner,3/1/2025,Dropped,25.8,22.1,5
+S0083,"Tools, Programming",Beginner,C019,Software Testing,Programming,Intermediate,7/30/2026,In Progress,82.4,19.3,4
+S0143,"Security, Programming",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,6/8/2025,Dropped,,15.3,5
+S0273,"Programming, Design",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,3/23/2026,Dropped,,33.4,3
+S0288,"Web, Security",Advanced,C003,Web Development,Web,Beginner,2/19/2025,In Progress,55.9,,3
+S0028,"Networking, Programming",Beginner,C017,Graphic Design,Design,Beginner,3/24/2026,In Progress,,30.7,5
+S0239,"Database, Tools",Advanced,C018,Git and GitHub,Tools,Beginner,2/4/2026,Completed,,18.4,4
+S0035,"Tools, Security",Advanced,C013,Cybersecurity Essentials,Security,Beginner,1/15/2026,In progress ,,32.1,3
+S0110,"Tools, Security",Advanced,C017,Graphic Design,Design,beginner,6/8/2025,In Progress,,8.1,5
+S0082,"Design, Web",Beginner,C006,React Development,Web,Intermediate,12/6/2025,Completed,55,11.7,4
+S0174,"Tools, Database",Beginner,C004,HTML and CSS,Web,Beginner,4/6/2026,In Progress,,6.7,4
+S0275,"Database, Networking",Advanced,C008,SQL for Data Analysis,Database,Intermediate,4/22/2025,Completed,92,13.7,
+S0245,"Tools, Networking",Intermediate,C018,Git and GitHub,,Beginner,1/24/2025,In Progress,,9.6,4
+S0133,"Database, Networking",Beginner,C007,Database Fundamentals,Database,Beginner,1/26/2026,In Progress,,7.1,4
+S0186,"Database, Design",Advanced,C016,UI/UX Design,Design,Beginner,5/21/2025,In Progress,41.1,6.4,5
+S0174,"Tools, Database",Beginner,C018,Git and GitHub,Tools,Beginner,3/11/2026,completed,80,19.8,3
+S0045,"Networking, Web",Intermediate,C010,Deep Learning,AI & Data,Advanced,4/2/2026,Completed,84,19.4,7
+S0262,"Design, Web",Advanced,C006,React Development,Web,Intermediate,3/12/2025,Completed,100,-5,7
+S0016,"Web, Networking",Advanced,C004,HTML and CSS,,Beginner,5/21/2025,Completed,100,3.3,
+S0165,"Security, Database",Beginner,C001,Python Programming,Programming,Beginner,7/4/2026,Completed,78,17.1,5
+S0053,"Web, Cloud",Intermediate,C018,Git and GitHub,Tools,Beginner,3/18/2025,Dropped,,0,
+S0142,"Web, Networking",Beginner,C014,Network Fundamentals,Networking,beginner,4/7/2025,Completed,67,32.2,4
+S0258,"Security, Tools",Intermediate,C010,Deep Learning,AI & Data,Advanced,1/22/2026,Completed,57,,4
+S0012,"Networking, Web",Beginner,C010,Deep Learning,AI & Data,Advanced,3/8/2026,In Progress,,26,2
+S0290,"Programming, Database",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,3/31/2025,Dropped,,10.2,4
+S0202,"AI & Data, Programming",Intermediate,C001,Python Programming,Programming,Beginner,12/31/2025,Completed,87,19.9,
+S0132,"Networking, Design",Advanced,C016,UI/UX Design,Design,Beginner,6/15/2026,Completed,eighty,15.1,
+S0037,"Database, AI & Data",Advanced,C016,UI/UX Design,Design,Beginner,7/30/2026,In Progress,,21.5,2
+S0182,"Design, Web",Advanced,C006,React Development,Web,Intermediate,9/22/2025,In Progress,,21.7,
+S0077,"Cloud, Networking",Beginner,C018,Git and GitHub,Tools,Beginner,5/20/2025,Completed,100,15,
+S0014,,Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,3/10/2026,Dropped,150,17.5,4
+S0117,"Programming, AI & Data",Advanced,C002,data structures,Programming,Intermediate,6/9/2026,Dropped,,36.4,3
+S0109,"Tools, Programming",Advanced,C002,Data Structures,Programming,Intermediate,1/26/2026,In Progress,72.5,,3
+S0142,"Web, Networking",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,8/12/2025,Completed,90,36.4,
+S0284,"Security, Design",Intermediate,C007,Database Fundamentals,Database,Beginner,8/10/2026,Completed,77,13.6,5
+S0256,"Security, AI & Data",Advanced,C013,Cybersecurity Essentials,Security,Beginner,1/4/2026,Completed,,22.9,5
+S0210,"Database, Programming",Advanced,C001,Python Programming,Programming,Beginner,7/8/2026,Completed,82,25.7,4
+S0218,"Database, Web",Advanced,C006,React Development,Web,Intermediate,9/10/2025,Completed,62,29.9,4
+S0035,"Tools, Security",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,11/23/2025,Completed,98,8.8,3
+S0072,"Design, Cloud",Beginner,C004,HTML and CSS,Web,Beginner,3/11/2025,In Progress,,10,1
+S0078,"Database, Security",Beginner,C003,Web Development,Web,Beginner,4/15/2025,Dropped,,22.3,3
+S0045,"Networking, Web",Intermediate,C018,Git and GitHub,Tools,Beginner,3/25/2025,In Progress,64.2,2.7,
+S0144,"Cloud, Networking",Advanced,C015,Cloud Computing,Cloud,Intermediate,1/22/2026,In Progress,,35.9,1
+S0254,"Programming, Database",Intermediate,C007,Database Fundamentals,Database,Beginner,6/15/2026,Completed,94,19.5,
+S0266,"Database, Design",Intermediate,C017,Graphic Design,Design,Beginner,4/16/2025,In Progress,61.7,0,
+S0296,"Networking, Design",Advanced,C007,Database Fundamentals,Database,Beginner,4/19/2025,Completed,66,19.3,4
+S0097,"Database, Programming",Advanced,C002,Data Structures,Programming,Intermediate,6/22/2025,Completed,82,23.8,5
+S0108,,Advanced,C004,HTML and CSS,Web,Beginner,12/20/2025,Completed,eighty,26,5
+S0255,"Programming, Web",Advanced,C005,JavaScript,Web,Intermediate,4/24/2026,In Progress,42.2,20.7,
+S0069,"Tools, Database",Intermediate,C018,Git and GitHub,Tools,Beginner,3/15/2026,Completed,87,0.1,1
+S0077,"Cloud, Networking",Beginner,C015,Cloud Computing,Cloud,Intermediate,11/19/2025,In Progress,,16.3,
+S0164,,Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,10/3/2026,Completed,59,30.8,
+S0079,"Tools, Design",Beginner,C018,Git and GitHub,Tools,Beginner,3/20/2026,Completed,82,0,
+S0016,"Web, Networking",Advanced,C003,Web Development,Web,Beginner,8/24/2025,Completed,,14.7,4
+S0295,"Networking, Web",Beginner,C020,Backend Development with Node.js,Programming,Advanced,10/8/2025,In Progress,,33.6,4
+S0188,"Cloud, Design",Intermediate,C005,JavaScript,Web,Intermediate,4/8/2025,Completed,95,13.6,
+S0300,"Networking, Web",Intermediate,C005,JavaScript,Web,Intermediate,7/5/2026,Completed,,21.7,
+S0279,"Tools, Database",Advanced,C003,Web Development, web ,Beginner,5/7/2025,In Progress,,6.8,5
+S0184,"Networking, Cloud",Advanced,C015,Cloud Computing,Cloud,Intermediate,2/13/2025,Completed,57,31.8,
+S0098,"Web, Design",Advanced,C015,Cloud Computing,Cloud,Intermediate,12/17/2025,In Progress,42,18.1,
+S0039,"Web, Database",Advanced,C003,Web Development,Web,Beginner,11/18/2025,Completed,67,35.5,1
+S0189,"Tools, Design",Intermediate,C001,Python Programming,Programming,Beginner,11/30/2025,Completed,76,13.6,3
+S0124,"Tools, AI & Data",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,5/14/2025,Dropped,,13.8,3
+S0073,"Web, AI & Data",Advanced,C003,Web Development,Web,Beginner,3/24/2026,In Progress,62.2,8.4,2
+S0014,"Networking, Security",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,12/27/2025,In Progress,,29.5,5
+S0146,"Tools, Web",Intermediate,C004,HTML and CSS,Web,Beginner,9/13/2026,Completed,62,24.6,4
+S0267,"Design, Security",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,12/1/2025,In Progress,22.9,25,3
+S0003,"AI & Data, Web",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,10/22/2025,In Progress,,10.3,
+S0090,"Database, Networking",Beginner,C019,Software Testing,Programming,Intermediate,2/17/2026,Completed,88,20.2,3
+S0053,"Web, Cloud",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,2/26/2026,completed,71,8.7,4
+S0024,"Security, Web",,C019,Software Testing,Programming,Intermediate,8/16/2025,Completed,78,7.4,
+S0098,"Web, Design",Advanced,C019,Software Testing,Programming,Intermediate,2/16/2025,Completed,,11.9,2
+S0270,"Database, Networking",Advanced,C014,Network Fundamentals,Networking,Beginner,9/5/2026,Completed,81,31,2
+S0043,"Programming, AI & Data",Advanced,C001,Python Programming,Programming,Beginner,11/28/2025,Completed,67,15.2,3
+S0008,"Database, Design",Beginner,C007,Database Fundamentals,Database,Beginner,1/13/2026,Completed,,5.4,3
+S0156,"Cloud, AI & Data",Advanced,C008,SQL for Data Analysis,Database,Intermediate,6/6/2025,In Progress,,20,3
+S0228,"Tools, Design",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,1/3/2026,In Progress,79.9,27.4,5
+S0006,"Web, Security",Beginner,C005,JavaScript,Web,Intermediate,8/24/2025,Dropped,42.3,27.2,5
+S0278,"Database, Design",Beginner,C014,Network Fundamentals,Networking,Beginner,6/17/2026,In Progress,,14.6,5
+S0157,"Security, Design",Advanced,C010,Deep Learning,AI & Data,Advanced,8/2/2026,Dropped,,18.1,5
+S0224,"Cloud, Tools",Beginner,C005,JavaScript,Web,Intermediate,4/15/2026,Completed,78,15.3,
+S0297,"Design, Security",Advanced,C002,Data Structures,Programming,Intermediate,7/26/2025,Dropped,36,22.5,5
+S0060,"Tools, Database",Advanced,C016,UI/UX Design,Design,Beginner,6/3/2026,Completed,79,21,4
+S0088,"Security, Tools",Intermediate,C003,Web Development,Web,Beginner,8/9/2026,Completed,70,23.8,
+S0216,"Web, Programming",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,3/9/2026,Completed,81,13.9,
+S0126,"Networking, Programming",Intermediate,C002,Data Structures,Programming,Intermediate,3/7/2025,In Progress,50.7,6.5,4
+S0298,,Intermediate,C013,Cybersecurity Essentials,Security,Beginner,6/22/2026,In Progress,20.6,3.4,4
+S0002,"Security, Database",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,3/1/2026,Completed,81,3.4,
+S0037,"Database, AI & Data",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,3/17/2025,Completed,86,12.1,4
+S0130,"AI & Data, Database",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,8/11/2026,Completed,150,34,3
+S0124 ,"Tools, AI & Data",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,2/14/2025,Completed,97,25.6,4
+S0171,"Programming, AI & Data",Intermediate,C018,Git and GitHub,Tools,Beginner,8/29/2026,Dropped,24.2,0,3
+S0109,"Tools, Programming",Advanced,C010,Deep Learning,AI & Data,Advanced,8/18/2025,In Progress,26.7,29.3,5
+S0149,"Tools, Database",Intermediate,C001,Python Programming,,Beginner,8/20/2026,Completed,90,8.7,4
+S0074,"Cloud, Networking",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,10/3/2025,Completed,77,13.2,4
+S0053,"Web, Cloud",Intermediate,C003,Web Development,Web,Beginner,10/9/2025,Completed,76,10.5,4
+S0158,"Programming, Networking",Intermediate,C002,Data Structures,Programming,Intermediate,4/26/2026,Completed,87,17.9,
+S0136,"Design, Networking",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,6/18/2026,In Progress,,18.2,5
+S0047,"Programming, Networking",Advanced,C008,SQL for Data Analysis,Database,Intermediate,5/2/2025,Completed,94,6,
+S0241,"Web, Networking",,C013,Cybersecurity Essentials,Security,Beginner,12/2/2025,Completed,91,,
+S0125,"AI & Data, Programming",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,1/6/2025,Dropped,9.2,31.6,3
+S0242,"Cloud, Database",Intermediate,C017,Graphic Design,Design,Beginner,10/24/2025,In Progress,,13.4,4
+S0180,"Database, Networking",Advanced,C007,Database Fundamentals,Database,Beginner,7/19/2025,In Progress,35.7,19.1,5
+S0119,"Programming, Cloud",Beginner,C007,Database Fundamentals,Database,Beginner,5/24/2025,Completed,74,1.7,4
+S0138,"Database, Design",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,7/8/2026,Completed,57,7.1,
+S0093,"Design, AI & Data",,C017,Graphic Design,Design,Beginner,1/10/2025,Completed,66,12,
+S0233,"Design, Networking",Beginner,C004,HTML and CSS,Web,Beginner,2/4/2026,In progress ,,0.2,5
+S0176,"Tools, Networking",Intermediate,C010,Deep Learning,AI & Data,Advanced,10/26/2025,Completed,,28.5,2
+S0138,"Database, Design",Intermediate,C005,JavaScript,Web,Intermediate,7/7/2026,Dropped,,26.3,
+S0273,"Programming, Design",Intermediate,C016,UI/UX Design,Design,Beginner,1/6/2026,In Progress,,15.4,
+S0151,"Networking, Cloud",Advanced,C015,Cloud Computing,Cloud,Intermediate,8/21/2025,In Progress,,42.4,
+S0092,"Networking, Programming",Beginner,C016,UI/UX Design,Design,Beginner,2/20/2025,In Progress,,25,1
+S0048,"AI & Data, Web",Advanced,C004,HTML and CSS,Web,Beginner,9/1/2026,Completed,84,16.9,2
+S0117,"Programming, AI & Data",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,7/15/2026,Completed,100,13.2,4
+S0084,"Database, AI & Data",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,2/19/2025,In Progress,,32.1,5
+S0194,"Cloud, Database",Intermediate,C007,Database Fundamentals,Database,Beginner,4/22/2025,Completed,80,25.5,
+S0038,"Design, Web",Beginner,C003,Web Development,Web,Beginner,8/16/2026,Completed,eighty,17.7,4
+S0231,"Design, Database",Intermediate,C005,JavaScript,Web,Intermediate,7/6/2026,In Progress,,19.5,
+S0020,"Database, Web",Intermediate,C006,React Development,Web,Intermediate,3/5/2025,In Progress,,30.2,4
+S0266,"Database, Design",Intermediate,C003,Web Development,Web,Beginner,7/1/2025,In Progress,,19,5
+S0134,"Web, Design",Beginner,C003,Web Development,Web,Beginner,7/6/2026,In Progress,,29.8,5
+S0182,"Design, Web",Advanced,C004,HTML and CSS, web ,Beginner,3/29/2026,In Progress,150,4.6,3
+S0054,"Database, Programming",Beginner,C006,React Development,Web,Intermediate,8/4/2026,In Progress,,10.4,
+S0135,"Design, Database",Beginner,C013,Cybersecurity Essentials,Security,Beginner,3/23/2025,Completed,81,15.8,
+S0009,"Design, Security",Beginner,C018,Git and GitHub,Tools,Beginner,2/8/2025,Completed,eighty,2.3,2
+S0044,,Advanced,C010,Deep Learning,AI & Data,Advanced,8/30/2025,,90,47.2,5
+S0041,"Web, Design",Intermediate,C017,Graphic Design,Design,Beginner,10/6/2025,Completed,71,9.7,5
+S0244,"Tools, Networking",Intermediate,C012,Statistics for Data Science,AI and Data,Intermediate,2/24/2025,In Progress,25.5,21.9,4
+S0180,"Database, Networking",Advanced,C008,SQL for Data Analysis,Database,Intermediate,1/9/2025,Completed,40,18.5,1
+S0025,"AI & Data, Security",,C009,Machine Learning Basics,AI & Data,Intermediate,9/23/2026,In Progress,29,18.7,
+S0244,"Tools, Networking",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,8/9/2026,In Progress,,21.8,5
+S0246,"Design, Security",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,4/28/2025,In Progress,52,23.7,4
+S0263,"Programming, Database",Beginner,C007,Database Fundamentals,Database,Beginner,9/25/2026,Completed,72,0,3
+S0238,"Cloud, Tools",Advanced,C020,Backend Development with Node.js,Programming,Advanced,7/21/2026,Dropped,,24.1,
+S0055,"Web, AI & Data",Advanced,C008,SQL for Data Analysis,Database,Intermediate,12/21/2025,In Progress,,27.7,4
+S0259,"Design, Networking",Beginner,C001,Python Programming,Programming,Beginner,11/3/2025,Dropped,42.6,17.8,1
+S0136,"Design, Networking",Intermediate,C016,UI/UX Design,Design,Beginner,3/23/2025,In Progress,63,12.8,5
+S0161,"Design, Database",Advanced,C006,React Development,Web,Intermediate,4/2/2026,Completed,100,27.9,4
+S0126,"Networking, Programming",Intermediate,C003,Web Development,Web,Beginner,4/4/2025,Completed,76,19.4,5
+S0170,"Cloud, Database",Beginner,C013,Cybersecurity Essentials,Security,Beginner,4/22/2026,Completed,87,18,4
+S0116,"Security, Tools",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,9/14/2026,Completed,69,20.6,5
+S0128,"Web, Cloud",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,9/25/2025,In Progress,,18.3,5
+S0284,"Security, Design",Intermediate,C004,HTML and CSS,Web,Beginner,4/7/2025,Completed,80,8.3,5
+S0059,"Tools, Cloud",Beginner,C012,Statistics for Data Science,AI and Data,Intermediate,2/7/2026,Completed,74,11.5,4
+S0260,"Programming, Networking",Intermediate,C019,Software Testing,Programming,Intermediate,8/25/2026,Completed,61,21.3,3
+S0182,"Design, Web",Advanced,C019,Software Testing,Programming,Intermediate,10/11/2025,In progress ,,8.5,
+S0154,"Cloud, Security",Advanced,C001,Python Programming,Programming,Beginner,10/18/2025,Completed,84,15.5,3
+S0077,"Cloud, Networking",Beginner,C020,Backend Development with Node.js,Programming,Advanced,3/22/2026,Completed,73,,5
+S0177,"Tools, Cloud",Advanced,C015,Cloud Computing,Cloud,Intermediate,2/27/2026,In Progress,,20.7,5
+S0092,"Networking, Programming",Beginner,C017,Graphic Design,Design,Beginner,9/1/2026,Dropped,,10,4
+S0274,"Design, Security",Beginner,C005,JavaScript,Web,Intermediate,11/6/2025,Completed,50,27.5,4
+S0056,"Design, Web",Advanced,C017,Graphic Design,Design,Beginner,1/5/2026,Completed,89,13.4,4
+S0117,"Programming, AI & Data",Advanced,C019,Software Testing,Programming,Intermediate,9/24/2026,Completed,80,11.3,3
+S0178,"Design, AI & Data",Advanced,C002,Data Structures,Programming,Intermediate,2/4/2026,Completed,98,18.6,5
+S0177,"Tools, Cloud",Advanced,C005,JavaScript,Web,Intermediate,5/29/2025,Completed,93,,3
+S0209,"Programming, Web",Beginner,C006,React Development,Web,Intermediate,12/31/2025,In Progress,69.2,17,
+S0295,"Networking, Web",Beginner,C014,Network Fundamentals,,Beginner,2/22/2026,Completed,78,9.3,2
+S0070,"Design, Database",Advanced,C001,Python Programming,Programming,Beginner,4/15/2025,Completed,86,14.6,5
+S0056,"Design, Web",Advanced,C006,React Development,,Intermediate,10/12/2026,Completed,63,36,3
+S0294,"Networking, Design",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,4/28/2025,In Progress,,26.6,3
+S0159,"Database, Design",Advanced,C016,UI/UX Design,Design,Beginner,2/12/2025,In Progress,,16.5,4
+S0191,"Cloud, Programming",Advanced,C019,Software Testing,Programming,Intermediate,1/6/2025,In Progress,,20.4,
+S0157,"Security, Design",Advanced,C020,Backend Development with Node.js,Programming,Advanced,5/22/2025,Completed,78,29.7,5
+S0035,"Tools, Security",Advanced,C018,Git and GitHub,Tools,Beginner,7/28/2025,In Progress,,12.8,4
+S0021,"Security, Tools",Advanced,C013,Cybersecurity Essentials,Security,Beginner,9/10/2026,Completed,82,17.2,
+S0256,"Security, AI & Data",Advanced,C001,Python Programming,Programming,Beginner,1/31/2025,,64,8.5,2
+S0204,"Design, Networking",Intermediate,C015,Cloud Computing,Cloud,Intermediate,5/12/2026,Completed,82,37.2,4
+S0115,"Networking, Database",Advanced,C017,Graphic Design,Design,Beginner,8/22/2025,Completed,64,11.3,5
+S0197,"Networking, Design",Advanced,C004,HTML and CSS,Web,Beginner,6/16/2025,Completed,,8.7,4
+S0257,"Design, Web",Beginner,C004,HTML and CSS,Web,Beginner,3/8/2025,In Progress,,28,
+S0273,"Programming, Design",Intermediate,C001,Python Programming,Programming,Beginner,5/31/2025,Completed,69,20.6,4
+S0209,"Programming, Web",Beginner,C019,Software Testing,Programming,Intermediate,2/18/2026,Completed,80,10.6,5
+S0229,"Cloud, Security",Intermediate,C014,Network Fundamentals,Networking,Beginner,4/21/2025,Completed,92,14.6,2
+S0191,"Cloud, Programming",Advanced,C016,UI/UX Design,Design,Beginner,4/3/2025,Dropped,11.6,18.4,3
+S0153,"Security, Design",,C008,SQL for Data Analysis,Database,Intermediate,4/26/2025,In Progress,30.1,8.3,
+S0106,"Networking, Web",Beginner,C013,Cybersecurity Essentials,Security,Beginner,1/8/2026,In Progress,41.6,23.6,5
+S0123,"AI & Data, Programming",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,8/30/2026,In Progress,,0,3
+S0189,"Tools, Design",Intermediate,C015,Cloud Computing,Cloud,Intermediate,8/22/2025,Completed,100,24.9,3
+S0068,"Programming, Cloud",Beginner,C019,Software Testing,Programming,Intermediate,8/19/2026,Completed,71,20.3,
+S0047,"Programming, Networking",Advanced,C001,Python Programming,Programming,Beginner,7/7/2026,In Progress,,14.1,3
+S0078,"Database, Security",Beginner,C004,HTML and CSS,Web,Beginner,9/10/2026,Completed,94,17,5
+S0051,"Tools, Programming",Advanced,C001,Python Programming,programing,Beginner,1/3/2026,Completed,78,,4
+S0021,"Security, Tools",Advanced,C002,Data Structures,Programming,Intermediate,12/25/2025,In Progress,41.7,29.1,5
+S0074,"Cloud, Networking",,C016,UI/UX Design,Design,Beginner,5/27/2026,In Progress,52.2,12.8,
+S0205,"Cloud, Security",Intermediate,C015,Cloud Computing,Cloud,Intermediate,3/20/2025,In Progress,,28.9,4
+S0016,"Web, Networking",Advanced,C005,JavaScript,Web,Intermediate,1/8/2025,Completed,59,23.4,5
+S0293,"Design, Web",Intermediate,C004,HTML and CSS,Web,Beginner,2/9/2026,In Progress,,14.2,2
+S0002,"Security, Database",Beginner,C018,Git and GitHub,Tools,Beginner,8/17/2026,In Progress,,0,
+S0251,"Tools, Security",Beginner,C013,Cybersecurity Essentials,Security,Beginner,4/30/2026,In Progress,,19.7,3
+S0230,"Database, Web",Intermediate,C001,Python Programming,Programming,Beginner,2/19/2026,Completed,80,14.6,
+S0123,"AI & Data, Programming",Intermediate,C016,UI/UX Design,Design,Beginner,8/1/2026,,63,4.6,4
+S0203,"Cloud, Networking",Beginner,C008,SQL for Data Analysis,Database,Intermediate,7/7/2025,Completed,65,27.4,5
+S0234,"Design, Database",Intermediate,C007,Database Fundamentals,Database,Beginner,3/17/2026,Completed,93,20.7,2
+S0037 ,"Database, AI & Data",Advanced,C015,Cloud Computing,Cloud,Intermediate,2/8/2026,Completed,79,32.7,
+S0070,"Design, Database",Advanced,C016,UI/UX Design,Design,Beginner,8/23/2025,Dropped,,27,
+S0046,"Cloud, AI & Data",Intermediate,C015,Cloud Computing,Cloud,Intermediate,3/12/2025,Completed,55,33.3,2
+S0137,"Database, Security",Beginner,C002,Data Structures,programing,Intermediate,10/18/2025,,96,29.8,3
+S0099,"Tools, Networking",Intermediate,C019,Software Testing,Programming,Intermediate,7/2/2026,Completed,98,30.9,5
+S0262,"Design, Web",Advanced,C001,Python Programming,Programming,Beginner,1/12/2025,Completed,,7.4,4
+S0022,"Networking, AI & Data",Intermediate,C010,Deep Learning,AI & Data,Advanced,6/5/2026,Completed,100,35,5
+S0039,"Web, Database",Advanced,C008,SQL for Data Analysis,Database,Intermediate,7/28/2025,Completed,64,9,4
+S0130,"AI & Data, Database",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,8/11/2026,Completed,150,34,3
+S0120,"Security, AI & Data",Advanced,C017,Graphic Design,Design,beginner,9/21/2026,Completed,,27,5
+S0232,"Cloud, Networking",Beginner,C014,Network Fundamentals,Networking,Beginner,9/19/2026,Completed,77,11.9,5
+S0032,"Design, Cloud",Advanced,C017,Graphic Design,Design,Beginner,7/19/2026,Completed,74,3.5,4
+S0251,"Tools, Security",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,11/15/2025,Dropped,,32,3
+S0095,"Web, AI & Data",Advanced,C003,Web Development,Web,Beginner,5/25/2026,In Progress,64.2,15.8,1
+S0094,"Tools, Web",Beginner,C005,JavaScript,Web,Intermediate,3/7/2025,,79,27.3,3
+S0250,"Database, Tools",Intermediate,C007,Database Fundamentals,Database,Beginner,9/10/2026,Completed,65,0,5
+S0058,"Design, AI & Data",Intermediate,C010,Deep Learning,AI & Data,Advanced,5/30/2025,Completed,66,18.9,4
+S0096,"Database, Design",Beginner,C015,Cloud Computing,Cloud,Intermediate,6/27/2026,Completed,65,30.4,5
+S0197,"Networking, Design",Advanced,C014,Network Fundamentals,Networking,Beginner,7/14/2026,droped,,18.2,1
+S0008,"Database, Design",Beginner,C017,Graphic Design,Design,Beginner,8/20/2025,Completed,73,16.2,2
+S0266,"Database, Design",Intermediate,C019,Software Testing,Programming,Intermediate,2/5/2025,In Progress,,21.8,3
+S0258,"Security, Tools",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,5/22/2026,Completed,97,7.4,4
+S0218,"Database, Web",Advanced,C007,Database Fundamentals,Database,Beginner,3/10/2026,In Progress,67.9,25.1,5
+S0228,"Tools, Design",Intermediate,C003,Web Development,Web,Beginner,3/19/2026,Completed,81,22.5,4
+S0264,"Security, Web",Beginner,C003,Web Development,Web,beginner,3/20/2025,Dropped,,24.2,
+S0127,"Database, Security",Advanced,C006,React Development,Web,Intermediate,8/24/2026,Completed,80,29.5,4
+S0080,"Cloud, AI & Data",Intermediate,C002,Data Structures,Programming,Intermediate,10/15/2025,Completed,,24.2,
+S0098,"Web, Design",Advanced,C014,Network Fundamentals,Networking,Beginner,8/26/2026,Completed,69,24.5,4
+S0064,"Database, Web",Intermediate,C007,Database Fundamentals,Database,Beginner,5/19/2026,Completed,89,12.4,4
+S0017,"Networking, Database",Advanced,C004,HTML and CSS,Web,Beginner,3/22/2025,Completed,57,12.7,4
+S0088,"Security, Tools",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,8/5/2025,Completed,,2.4,
+S0061,,Advanced,C007,Database Fundamentals,Database,Beginner,4/9/2026,Completed,56,14.5,3
+S0013,,Intermediate,C002,Data Structures,Programming,Intermediate,7/16/2026,Completed,eighty,22.5,5
+S0012,"Networking, Web",Beginner,C014,Network Fundamentals,Networking,Beginner,8/31/2026,Completed,71,19.1,4
+S0291,"Tools, Design",,C017,Graphic Design,Design,Beginner,7/7/2026,Completed,82,18.1,
+S0236,"Security, Programming",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,6/2/2026,In Progress,,12.2,4
+S0055,"Web, AI & Data",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,2/3/2026,Completed,85,21.2,3
+S0264,"Security, Web",Beginner,C016,UI/UX Design,Design,Beginner,8/11/2025,Completed,94,6.4,5
+S0139,"Security, Web",,C009,Machine Learning Basics,AI & Data,Intermediate,2/26/2026,In Progress,71.8,37.2,
+S0286,"Web, Programming",Intermediate,C019,Software Testing,Programming,Intermediate,6/16/2026,Dropped,,10.8,4
+S0085,"Design, Tools",Beginner,C018,Git and GitHub,Tools,Beginner,5/10/2026,Completed,59,0.1,
+S0072,"Design, Cloud",Beginner,C017,Graphic Design,Design,Beginner,3/3/2025,Completed,eighty,5.4,3
+S0206,"Security, Web",Intermediate,C015,Cloud Computing,Cloud,Intermediate,11/5/2025,In Progress,,,2
+S0004,"Tools, Web",Advanced,C016,UI/UX Design,Design,Beginner,1/30/2025,In Progress,48.8,21.6,4
+S0212,"Design, Web",Advanced,C014,Network Fundamentals,Networking,Beginner,9/8/2025,Completed,,-5,2
+S0120,"Security, AI & Data",Advanced,C010,Deep Learning,AI & Data,Advanced,1/8/2026,Completed,58,31.8,3
+S0201,"Cloud, AI & Data",Intermediate,C006,React Development,Web,Intermediate,8/3/2026,Dropped,8.3,18.2,5
+S0013,"Cloud, Web",Intermediate,C006,React Development,Web,Intermediate,4/28/2025,Completed,59,19.1,4
+S0199,"Tools, Programming",Intermediate,C018,Git and GitHub,Tools,Beginner,10/19/2025,Completed,100,0,4
+S0131,"Programming, Database",Advanced,C003,Web Development,Web,Beginner,5/18/2026,In Progress,77.3,24.4,
+S0054,"Database, Programming",Beginner,C016,UI/UX Design,Design,Beginner,8/20/2025,Completed,68,16.7,3
+S0176,"Tools, Networking",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,5/10/2025,In Progress,,20.5,
+S0040,"AI & Data, Design",Advanced,C015,Cloud Computing,Cloud,Intermediate,10/8/2025,Completed,67,19.9,4
+S0022,"Networking, AI & Data",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,5/21/2025,Dropped,22.1,30.1,3
+S0024,,Advanced,C014,Network Fundamentals,Networking,beginner,6/13/2026,In Progress,76.8,7.9,
+S0230,"Database, Web",Intermediate,C011,Data Analysis with Pandas,,Intermediate,11/7/2025,In Progress,82.8,21,5
+S0163,"Web, Networking",Advanced,C007,Database Fundamentals,Database,beginner,10/7/2026,In Progress,,24.6,5
+S0240,"Design, Tools",Beginner,C016,UI/UX Design,Design,Beginner,1/17/2026,In Progress,,16.5,5
+S0135,"Design, Database",Beginner,C008,SQL for Data Analysis,Database,Intermediate,8/9/2026,In Progress,,24.8,
+S0011,"Security, AI & Data",Beginner,C017,Graphic Design,Design,Beginner,5/9/2025,Dropped,7.5,16.4,3
+S0290,"Programming, Database",Intermediate,C002,Data Structures,Programming,Intermediate,4/6/2025,Completed,,16.4,5
+S0029,"Programming, Cloud",Intermediate,C018,Git and GitHub,Tools,Beginner,2/28/2025,In Progress,,0,
+S0008,"Database, Design",Beginner,C016,UI/UX Design,Design,Beginner,1/16/2026,In Progress,63.7,21.5,4
+S0267,"Design, Security",Advanced,C016,UI/UX Design,Design,beginner,1/15/2025,Dropped,,9.6,
+S0167,"Database, Tools",Advanced,C001,Python Programming,Programming,Beginner,2/15/2025,In Progress,,13.7,4
+S0171,"Programming, AI & Data",Intermediate,C010,Deep Learning,AI & Data,Advanced,4/20/2025,In Progress,,20.2,4
+S0261,"Web, AI & Data",Intermediate,C006,React Development,Web,Intermediate,1/26/2026,Completed,69,33.1,4
+S0152,"Web, Networking",Advanced,C004,HTML and CSS,Web,Beginner,5/16/2025,Completed,,5.9,4
+S0059,"Tools, Cloud",Beginner,C008,SQL for Data Analysis,Database,Intermediate,1/28/2025,In Progress,55.5,,5
+S0145,"Networking, Design",Advanced,C016,UI/UX Design,Design,Beginner,3/10/2025,Completed,82,21.7,4
+S0132,"Networking, Design",,C012,Statistics for Data Science,AI & Data,Intermediate,6/28/2025,Completed,76,19.8,
+S0266,"Database, Design",Intermediate,C007,Database Fundamentals,Database,Beginner,1/12/2025,Completed,86,5.8,5
+S0175,"Design, AI & Data",Intermediate,C001,Python Programming,Programming,Beginner,1/13/2026,Completed,100,31.5,
+S0177,"Tools, Cloud",Advanced,C004,HTML and CSS,Web,Beginner,6/21/2025,In Progress,,3.6,5
+S0104,"Web, AI & Data",Advanced,C001,Python Programming,Programming,Beginner,6/19/2025,Completed,87,20.2,4
+S0100,"Database, Cloud",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,4/2/2025,In Progress,,-5,1
+S0271,"Web, Database",Beginner,C020,Backend Development with Node.js,Programming,Advanced,2/12/2026,Completed,83,39.6,
+S0148,"Cloud, Programming",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,2/27/2026,Dropped,50.1,17.5,
+S0152,"Web, Networking",,C012,Statistics for Data Science,AI & Data,Intermediate,2/13/2026,completed,68,23,
+S0042,"Design, Security",Advanced,C015,Cloud Computing,Cloud,Intermediate,2/7/2025,,,22.4,
+S0277 ,"Database, Networking",Advanced,C011,Data Analysis with Pandas,AI and Data,Intermediate,5/2/2026,In Progress,,15.9,4
+S0290,"Programming, Database",Intermediate,C004,HTML and CSS,Web,Beginner,2/20/2026,In Progress,64,0,5
+S0071,"AI & Data, Tools",Beginner,C004,HTML and CSS,Web,Beginner,10/30/2025,Completed,71,,
+S0263,"Programming, Database",Beginner,C002,Data Structures,Programming,Intermediate,4/4/2025,Completed,89,21.5,5
+S0294,"Networking, Design",Intermediate,C017,Graphic Design,Design,Beginner,1/22/2025,Completed,100,4.5,3
+S0262,"Design, Web",Advanced,C005,JavaScript,Web,Intermediate,7/31/2025,Completed,99,19.6,
+S0055,,Advanced,C017,Graphic Design,Design,Beginner,11/3/2025,Dropped,34.4,11.5,
+S0172,"Database, AI & Data",Advanced,C008,sql for data analysis,Database,Intermediate,4/1/2026,Completed,93,13.9,4
+S0141,"Tools, Networking",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,9/14/2025,Completed,69,21,3
+S0220,"Security, Web",Advanced,C006,React Development,Web,Intermediate,6/14/2025,Completed,94,9.2,
+S0103,"Web, Programming",,C005,JavaScript,Web,Intermediate,9/20/2026,Completed,78,7.9,
+S0106,"Networking, Web",Beginner,C010,Deep Learning,AI & Data,Advanced,10/26/2025,Completed,79,24.4,5
+S0153,"Security, Design",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,3/28/2026,In Progress,,37.4,7
+S0039,"Web, Database",Advanced,C018,Git and GitHub,Tools,Beginner,6/27/2025,Completed,66,8.1,4
+S0188,"Cloud, Design",Intermediate,C015,Cloud Computing,Cloud,Intermediate,4/10/2026,Completed,99,25.1,4
+S0190,,Intermediate,C014,Network Fundamentals,Networking,Beginner,6/24/2025,In Progress,59.2,-5,
+S0064,"Database, Web",Intermediate,C002,Data Structures,Programming,Intermediate,5/16/2026,Completed,93,19.2,
+S0163,"Web, Networking",Advanced,C004,HTML and CSS,Web,Beginner,11/21/2025,droped,54.3,15.5,4
+S0178,"Design, AI & Data",Advanced,C013,Cybersecurity Essentials,Security,beginner,11/5/2025,In Progress,,12,4
+S0159,"Database, Design",Advanced,C001,Python Programming,Programming,Beginner,9/19/2026,In Progress,73.6,14.9,4
+S0142,"Web, Networking",Beginner,C005,JavaScript,Web,Intermediate,11/2/2025,Completed,78,17.6,3
+S0222,"Cloud, Networking",Beginner,C008,SQL for Data Analysis,Database,Intermediate,4/19/2026,Dropped,,12.3,
+S0247,"Security, Database",Beginner,C003,Web Development,Web,Beginner,4/21/2026,Completed,72,30.4,1
+S0205,"Cloud, Security",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,1/18/2025,Completed,56,6.6,3
+S0282,"Security, Networking",Intermediate,C014,Network Fundamentals,Networking,Beginner,6/13/2025,Completed,66,23.1,
+S0115,"Networking, Database",Advanced,C002,Data Structures,Programming,Intermediate,2/8/2025,In Progress,,6.2,5
+S0154,"Cloud, Security",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,1/4/2026,Completed,85,31,5
+S0158,"Programming, Networking",Intermediate,C014,Network Fundamentals,Networking,Beginner,5/21/2025,In Progress,,0,4
+S0001,"Web, Programming",Advanced,C006,React Development,Web,Intermediate,6/7/2025,Completed,87,18.7,3
+S0004,"Tools, Web",Advanced,C003,Web Development,Web,Beginner,9/8/2025,Completed,52,8.1,4
+S0057,"AI & Data, Database",Advanced,C004,HTML and CSS, web ,Beginner,4/5/2026,In Progress,,-5,3
+S0138,"Database, Design",Intermediate,C001,python programming,Programming,Beginner,7/1/2026,In Progress,,19.4,4
+S0056,"Design, Web",Advanced,C019,Software Testing,Programming,Intermediate,3/17/2025,Completed,59,11.3,3
+S0010,"AI & Data, Design",Intermediate,C010,Deep Learning,AI & Data,Advanced,1/7/2026,Completed,74,,3
+S0052,"Networking, Tools",Beginner,C004,HTML and CSS,Web,Beginner,7/18/2026,Completed,86,14.2,3
+S0287,,Beginner,C004,HTML and CSS,Web,Beginner,11/20/2025,Completed,eighty,18.3,
+S0147,"Database, Networking",Beginner,C008,SQL for Data Analysis,Database,Intermediate,6/29/2026,Completed,78,23.1,5
+S0156,"Cloud, AI & Data",Advanced,C013,Cybersecurity Essentials,Security,Beginner,9/20/2026,In Progress,,16.4,4
+S0184,"Networking, Cloud",Advanced,C020,Backend Development with Node.js,Programming,Advanced,1/29/2026,Completed,84,13.7,4
+S0248,,Beginner,C019,Software Testing,Programming,Intermediate,10/16/2025,Completed,86,7.4,
+S0256,"Security, AI & Data",Advanced,C019,Software Testing,Programming,Intermediate,7/22/2025,Completed,77,13.9,
+S0116,"Security, Tools",Intermediate,C016,UI/UX Design,Design,Beginner,4/19/2025,Completed,90,15.5,
+S0159,"Database, Design",Advanced,C007,Database Fundamentals,Database,Beginner,7/27/2025,Completed,70,18.1,4
+S0005,"Cloud, Programming",Beginner,C008,SQL for Data Analysis,Database,Intermediate,12/20/2025,Completed,74,6.9,
+S0194,"Cloud, Database",Intermediate,C002,Data Structures,Programming,Intermediate,6/18/2026,Completed,95,21.6,
+S0247,"Security, Database",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,7/23/2026,Completed,71,17.6,4
+S0244,"Tools, Networking",Intermediate,C014,Network Fundamentals,Networking,Beginner,3/30/2026,Completed,81,16.5,2
+S0156,"Cloud, AI & Data",Advanced,C010,Deep Learning,AI & Data,Advanced,10/14/2025,In Progress,,25.1,
+S0207,"Programming, Web",Intermediate,C010,Deep Learning,AI & Data,Advanced,1/24/2026,Completed,98,40.5,
+S0107,"Networking, Security",Beginner,C003,Web Development,Web,Beginner,3/20/2026,Completed,64,24.4,2
+S0035,"Tools, Security",Advanced,C015,Cloud Computing,Cloud,Intermediate,3/16/2025,Dropped,29.1,23.4,4
+S0294,"Networking, Design",Intermediate,C016,UI/UX Design,Design,Beginner,1/14/2025,Completed,84,7.6,4
+S0105,"Database, Networking",Beginner,C003,Web Development,Web,Beginner,9/11/2026,Completed,72,20.3,
+S0195,"Database, Networking",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,6/17/2026,Completed,70,29.1,5
+S0241,"Web, Networking",Beginner,C006,React Development,Web,Intermediate,1/5/2026,Completed,150,18.4,3
+S0152,"Web, Networking",Advanced,C003,Web Development,Web,Beginner,3/19/2026,Completed,74,20.9,
+S0033,"Design, AI & Data",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,4/23/2026,Completed,72,19.8,2
+S0069,"Tools, Database",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,5/16/2025,Completed,150,29.6,
+S0085,"Design, Tools",Beginner,C017,Graphic Design,Design,Beginner,3/21/2026,In Progress,48,2.7,3
+S0230,"Database, Web",Intermediate,C007,Database Fundamentals,Database,Beginner,2/9/2026,In Progress,,19.2,5
+S0148,"Cloud, Programming",Advanced,C007,Database Fundamentals,Database,beginner,9/4/2025,In Progress,48,12.5,4
+S0160,"Networking, Tools",Intermediate,C007,Database Fundamentals,Database,Beginner,7/3/2025,Completed,66,13.6,4
+S0285,,Intermediate,C016,UI/UX Design,Design,Beginner,8/22/2026,Completed,86,11,4
+S0161,,Advanced,C014,Network Fundamentals,Networking,Beginner,5/25/2026,Dropped,5.2,10.2,1
+S0128,"Web, Cloud",Advanced,C007,Database Fundamentals,Database,Beginner,7/27/2026,Completed,80,23.4,4
+S0054,"Database, Programming",Beginner,C002,Data Structures,Programming,Intermediate,1/24/2026,In Progress,,27.4,3
+S0245,"Tools, Networking",Intermediate,C006,React Development,Web,Intermediate,11/30/2025,Dropped,,23.2,5
+S0012,"Networking, Web",Beginner,C015,Cloud Computing,Cloud,Intermediate,9/1/2025,Completed,71,16,4
+S0023,"Networking, Database",Advanced,C014,Network Fundamentals,Networking,Beginner,10/2/2026,Completed,66,2.9,5
+S0159,"Database, Design",Advanced,C002,Data Structures,Programming,Intermediate,5/17/2026,In Progress,,10.7,
+S0099,"Tools, Networking",Intermediate,C005,JavaScript,Web,Intermediate,2/8/2025,Completed,80,6.6,4
+S0034,"AI & Data, Security",Advanced,C005,JavaScript,Web,Intermediate,2/12/2025,completed,70,19.3,
+S0024,"Security, Web",Advanced,C004,HTML and CSS,Web,Beginner,6/10/2026,In Progress,,12.5,4
+S0175,"Design, AI & Data",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,9/17/2026,Completed,70,19.7,2
+S0254,"Programming, Database",Intermediate,C017,Graphic Design,Design,Beginner,7/27/2026,In Progress,,4.6,3
+S0240,"Design, Tools",Beginner,C007,Database Fundamentals,Database,Beginner,11/8/2025,In progress ,,0,3
+S0002,"Security, Database",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,5/11/2026,Dropped,,21.3,4
+S0136,"Design, Networking",,C012,Statistics for Data Science,AI & Data,Intermediate,4/8/2025,Completed,55,18,
+S0100,"Database, Cloud",Beginner,C007,Database Fundamentals,Database,Beginner,8/1/2025,Completed,77,29.4,4
+S0045,"Networking, Web",Intermediate,C006,React Development,Web,Intermediate,8/21/2026,Completed,70,15.3,3
+S0101,"Security, Design",Beginner,C015,Cloud Computing,Cloud,Intermediate,9/29/2026,Completed,150,37.3,
+S0032,"Design, Cloud",Advanced,C016,UI/UX Design,Design,Beginner,5/23/2025,Completed,65,14.5,3
+S0073,"Web, AI & Data",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,1/12/2025,Completed,74,4.7,5
+S0237,"Database, Web",Beginner,C003,Web Development,Web,Beginner,3/8/2026,Completed,86,26.3,5
+S0226,"Design, AI & Data",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,3/20/2025,Dropped,,,4
+S0147,"Database, Networking",Beginner,C014,Network Fundamentals,Networking,Beginner,7/26/2026,Completed,,14.1,
+S0204,"Design, Networking",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,6/16/2025,Completed,75,16,
+S0292,"AI & Data, Design",Advanced,C017,Graphic Design,Design,Beginner,5/19/2026,Completed,60,2.9,3
+S0247,"Security, Database",Beginner,C002,Data Structures,Programming,Intermediate,2/21/2026,In Progress,,18.9,4
+S0254,"Programming, Database",Intermediate,C003,Web Development,Web,Beginner,12/18/2025,Completed,73,16.2,4
+S0042,"Design, Security",Advanced,C006,React Development,Web,Intermediate,5/18/2025,Completed,97,21.6,
+S0031,"Networking, Database",Advanced,C007,Database Fundamentals,Database,Beginner,3/8/2025,Dropped,45.5,9.3,5
+S0183,"Security, Database",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,3/13/2025,Completed,74,14.8,4
+S0020,"Database, Web",Intermediate,C003,Web Development,Web,beginner,7/22/2026,Completed,88,28,4
+S0285,"Tools, Design",Intermediate,C018,Git and GitHub,Tools,Beginner,6/27/2026,Completed,95,0,4
+S0130 ,"AI & Data, Database",Intermediate,C016,UI/UX Design,Design,Beginner,7/3/2026,Completed,81,9,4
+S0220,"Security, Web",Advanced,C018,Git and GitHub,Tools,Beginner,8/30/2025,Completed,88,0,3
+S0135,"Design, Database",Beginner,C007,Database Fundamentals,Database,Beginner,6/21/2025,Completed,85,21.8,
+S0124,"Tools, AI & Data",Intermediate,C018,Git and GitHub,Tools,Beginner,4/22/2025,Completed,84,,4
+S0122,"Programming, AI & Data",Beginner,C020,Backend Development with Node.js,Programming,Advanced,1/6/2026,Completed,73,32.4,3
+S0211,"AI & Data, Security",Beginner,C001,Python Programming,Programming,Beginner,7/1/2025,Completed,53,15.9,2
+S0202,"AI & Data, Programming",Intermediate,C018,Git and GitHub,Tools,Beginner,5/19/2025,Completed,87,4,
+S0110,"Tools, Security",Advanced,C018,Git and GitHub,Tools,Beginner,3/18/2025,Completed,85,11.1,3
+S0063,"Design, Web",Beginner,C006,React Development,Web,Intermediate,5/25/2025,Completed,75,-5,3
+S0069,"Tools, Database",Intermediate,C010,Deep Learning,AI & Data,Advanced,1/5/2026,In Progress,,,3
+S0105,"Database, Networking",Beginner,C007,Database Fundamentals,Database,Beginner,1/19/2025,In progress ,,17.2,
+S0295,"Networking, Web",Beginner,C008,sql for data analysis,Database,Intermediate,8/25/2025,Completed,61,17,5
+S0270,"Database, Networking",Advanced,C003,Web Development,Web,Beginner,2/25/2025,,84,25.9,3
+S0079,"Tools, Design",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,3/31/2026,Completed,,23.5,2
+S0028,"Networking, Programming",Beginner,C008,SQL for Data Analysis,Database,Intermediate,2/18/2025,Completed,78,13.5,
+S0025,"AI & Data, Security",Beginner,C008,SQL for Data Analysis,Database,Intermediate,4/29/2026,Completed,91,7.7,
+S0109,"Tools, Programming",Advanced,C018,Git and GitHub,Tools,Beginner,1/3/2026,Completed,61,19.1,4
+S0001,"Web, Programming",Advanced,C017,Graphic Design,Design,Beginner,5/12/2026,Completed,84,12.4,4
+S0143,"Security, Programming",Beginner,C004,HTML and CSS,Web,Beginner,1/10/2025,In Progress,,,5
+S0288,"Web, Security",,C019,Software Testing,Programming,Intermediate,8/16/2025,Completed,78,22,
+S0222,"Cloud, Networking",Beginner,C003,Web Development,Web,Beginner,9/7/2026,Completed,61,14,5
+S0038,"Design, Web",Beginner,C017,Graphic Design,,Beginner,11/3/2025,Completed,88,23.9,5
+S0015,"Design, Web",Intermediate,C004,HTML and CSS,Web,Beginner,5/13/2026,Completed,,22.5,5
+S0087,"Cloud, Programming",Intermediate,C015,Cloud Computing,Cloud,Intermediate,7/12/2026,In Progress,50.6,17.9,4
+S0091,"Programming, Web",Advanced,C004,HTML and CSS,Web,Beginner,3/30/2026,Dropped,16.4,1,
+S0196,"Design, Programming",Intermediate,C005,JavaScript,Web,Intermediate,6/29/2025,In Progress,30.5,16.8,4
+S0083,"Tools, Programming",Beginner,C002,Data Structures,Programming,Intermediate,11/6/2025,In Progress,63,23.9,3
+S0062,"Networking, Tools",Advanced,C007,Database Fundamentals,Database,Beginner,1/5/2025,In Progress,32.8,21.7,4
+S0238,"Cloud, Tools",Advanced,C003,Web Development,Web,Beginner,2/7/2025,Completed,65,25.4,2
+S0120,"Security, AI & Data",Advanced,C016,UI/UX Design,Design,Beginner,5/30/2025,Completed,92,14.7,7
+S0286,"Web, Programming",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,11/18/2025,In Progress,31.7,20.9,4
+S0073,"Web, AI & Data",Advanced,C019,Software Testing,Programming,Intermediate,2/26/2025,Completed,99,14.4,5
+S0203,"Cloud, Networking",Beginner,C014,Network Fundamentals,Networking,Beginner,11/20/2025,In Progress,,10.7,4
+S0053,"Web, Cloud",Intermediate,C006,React Development,Web,Intermediate,3/3/2025,Completed,90,14.6,4
+S0299,"Web, Cloud",Intermediate,C003,Web Development,Web,Beginner,7/17/2026,In Progress,,30.5,4
+S0017,"Networking, Database",Advanced,C001,Python Programming,Programming,Beginner,12/14/2025,Completed,81,21.3,4
+S0033 ,"Design, AI & Data",Intermediate,C005,JavaScript,Web,Intermediate,9/14/2025,Dropped,16.3,18.8,
+S0052,"Networking, Tools",Beginner,C006,React Development,Web,Intermediate,1/24/2026,In Progress,,12.1,4
+S0162,"Design, AI & Data",Advanced,C001,Python Programming,Programming,Beginner,8/1/2025,In progress ,38.1,25.4,4
+S0015,"Design, Web",Intermediate,C001,Python Programming,Programming,Beginner,4/10/2026,Dropped,,17.4,
+S0252,"Database, Networking",Beginner,C007,Database Fundamentals,Database,Beginner,9/18/2026,In Progress,,27.4,2
+S0061,"Security, Design",Advanced,C016,UI/UX Design,Design,Beginner,12/18/2025,Dropped,,17.1,4
+S0229,"Cloud, Security",Intermediate,C005,JavaScript,Web,Intermediate,4/21/2026,Completed,54,28.8,4
+S0290,"Programming, Database",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,10/20/2025,Completed,70,33.1,2
+S0157,"Security, Design",Advanced,C004,HTML and CSS,Web,Beginner,10/8/2025,Completed,60,9.5,
+S0126,"Networking, Programming",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,9/16/2026,,89,21.5,4
+S0163,"Web, Networking",Advanced,C006,React Development,Web,Intermediate,8/3/2025,Completed,60,14.7,4
+S0012,"Networking, Web",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,5/3/2026,Completed,89,21.4,5
+S0289,"Programming, Networking",Advanced,C016,UI/UX Design,Design,Beginner,9/13/2025,Dropped,37,20.5,5
+S0017,"Networking, Database",Advanced,C013,Cybersecurity Essentials,Security,Beginner,9/25/2026,Completed,67,12.4,5
+S0124,"Tools, AI & Data",Intermediate,C016,UI/UX Design,Design,Beginner,3/18/2026,Dropped,,11.6,
+S0021,"Security, Tools",Advanced,C017,Graphic Design,Design,Beginner,10/18/2025,Completed,67,12.9,5
+S0165,"Security, Database",Beginner,C007,Database Fundamentals,Database,beginner,12/13/2025,Dropped,,9.9,4
+S0099,"Tools, Networking",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,3/31/2026,Completed,72,21,3
+S0045,"Networking, Web",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,3/5/2025,Completed,68,20,
+S0132,"Networking, Design",Advanced,C019,Software Testing,Programming,Intermediate,4/28/2026,In Progress,,9.7,3
+S0092,"Networking, Programming",Beginner,C014,Network Fundamentals,Networking,Beginner,5/1/2026,Completed,73,16.8,
+S0183,"Security, Database",Intermediate,C005,JavaScript,Web,Intermediate,2/26/2025,Completed,,19.3,4
+S0182,"Design, Web",Advanced,C014,Network Fundamentals,Networking,Beginner,10/11/2025,Completed,87,24.8,5
+S0259,"Design, Networking",Beginner,C008,SQL for Data Analysis,Database,Intermediate,5/22/2025,Completed,84,30.6,5
+S0066,"Database, Programming",Beginner,C004,HTML and CSS,Web,Beginner,2/26/2026,Completed,100,12.7,5
+S0051,"Tools, Programming",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,4/26/2026,Completed,77,21.8,5
+S0085,"Design, Tools",Beginner,C003,Web Development,Web,Beginner,4/6/2025,Completed,68,13.9,2
+S0015,"Design, Web",Intermediate,C016,UI/UX Design,Design,Beginner,10/11/2026,In Progress,,13.5,7
+S0012,"Networking, Web",Beginner,C019,Software Testing,Programming,Intermediate,6/18/2026,Completed,68,13.9,5
+S0075,"Cloud, Tools",Advanced,C003,Web Development,Web,Beginner,2/23/2025,Completed,76,14.2,5
+S0054,"Database, Programming",Beginner,C003,Web Development,Web,Beginner,1/10/2025,,87,14.5,4
+S0091,"Programming, Web",Advanced,C015,Cloud Computing,Cloud,Intermediate,2/21/2026,completed,91,22.2,3
+S0106,"Networking, Web",Beginner,C007,Database Fundamentals,Database,Beginner,4/19/2025,Completed,93,2.8,4
+S0261,"Web, AI & Data",Intermediate,C013,Cybersecurity Essentials,,beginner,12/5/2025,Completed,73,9.8,
+S0223,"Tools, Networking",Beginner,C005,JavaScript,Web,Intermediate,5/22/2026,Dropped,45.7,,
+S0209,"Programming, Web",Beginner,C001,Python Programming,Programming,Beginner,8/19/2026,Completed,77,11.6,5
+S0271,"Web, Database",Beginner,C006,React Development,Web,Intermediate,4/24/2026,Completed,80,26.5,2
+S0139,"Security, Web",Intermediate,C006,React Development,Web,Intermediate,7/2/2026,Completed,,9.8,4
+S0239,"Database, Tools",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,7/8/2026,In Progress,,8.3,4
+S0002,"Security, Database",Beginner,C017,Graphic Design,Design,Beginner,7/11/2026,Completed,66,2.2,4
+S0276,"Security, Tools",Beginner,C007,Database Fundamentals,Database,Beginner,12/11/2025,Dropped,28.7,24.9,
+S0185,"Web, Database",Beginner,C018,Git and GitHub,Tools,Beginner,9/26/2026,In Progress,,9.1,4
+S0149,"Tools, Database",Intermediate,C019,Software Testing,Programming,Intermediate,12/31/2025,Completed,76,22.2,2
+S0043,"Programming, AI & Data",Advanced,C016,UI/UX Design,Design,Beginner,4/8/2025,In Progress,,15.8,4
+S0282,"Security, Networking",Intermediate,C019,Software Testing,Programming,Intermediate,10/17/2025,Dropped,42.9,20.9,2
+S0248,"Database, Cloud",Beginner,C008,SQL for Data Analysis,Database,Intermediate,8/4/2025,In Progress,,6.3,
+S0005,"Cloud, Programming",Beginner,C015,Cloud Computing,Cloud,Intermediate,7/14/2026,In Progress,,21.6,
+S0031,"Networking, Database",Advanced,C004,HTML and CSS,Web,Beginner,4/1/2026,Completed,,21.4,
+S0163,"Web, Networking",Advanced,C014,Network Fundamentals,Networking,Beginner,3/14/2026,Completed,79,,2
+S0098,"Web, Design",Advanced,C001,Python Programming,Programming,Beginner,11/16/2025,In Progress,36.2,10.6,
+S0278,"Database, Design",Beginner,C019,Software Testing,Programming,Intermediate,9/20/2026,Completed,65,8.8,4
+S0286,"Web, Programming",Intermediate,C003,Web Development,Web,Beginner,5/18/2026,Dropped,19.7,24.2,3
+S0046,"Cloud, AI & Data",Intermediate,C002,Data Structures,Programming,Intermediate,3/7/2025,Completed,93,,4
+S0136,"Design, Networking",Intermediate,C010,Deep Learning,AI and Data,Advanced,5/9/2025,Dropped,,24,
+S0289,"Programming, Networking",Advanced,C002,Data Structures,Programming,Intermediate,2/24/2025,,29.3,11.8,5
+S0219,"Database, Web",Advanced,C010,Deep Learning,AI & Data,Advanced,1/7/2026,Completed,81,28.9,
+S0269,"Programming, AI & Data",Beginner,C010,Deep Learning,AI & Data,Advanced,11/22/2025,Completed,86,18,5
+S0280,"AI & Data, Networking",Beginner,C010,Deep Learning,AI & Data,Advanced,4/29/2025,Dropped,,22,3
+S0165,"Security, Database",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,5/20/2025,Dropped,29,26.2,5
+S0087,"Cloud, Programming",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,1/26/2026,Completed,79,39.2,4
+S0071,"AI & Data, Tools",Beginner,C010,Deep Learning,AI & Data,Advanced,9/15/2026,Completed,67,33.8,5
+S0074,"Cloud, Networking",Intermediate,C010,Deep Learning,AI & Data,Advanced,3/16/2026,In progress ,,35.6,4
+S0014,"Networking, Security",Beginner,C010,Deep Learning,AI & Data,Advanced,8/11/2026,Completed,77,14.6,5
+S0275,"Database, Networking",Advanced,C006,React Development,Web,Intermediate,2/23/2026,Completed,60,10.3,
+S0194,"Cloud, Database",Intermediate,C019,Software Testing,Programming,Intermediate,6/29/2026,Completed,,19.1,3
+S0190,"Programming, Security",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,10/15/2025,Completed,89,9.7,5
+S0094,"Tools, Web",Beginner,C007,Database Fundamentals,Database,Beginner,1/19/2026,In Progress,20.5,3.1,
+S0090,"Database, Networking",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,9/16/2026,Completed,85,,4
+S0286,"Web, Programming",Intermediate,C002,Data Structures,Programming,Intermediate,2/5/2025,In Progress,,16.2,
+S0040,"AI & Data, Design",Advanced,C008,SQL for Data Analysis,Database,Intermediate,3/22/2025,Dropped,45.2,20.7,2
+S0275,"Database, Networking",Advanced,C010,Deep Learning,AI & Data,Advanced,3/4/2026,Completed,72,38.5,5
+S0288,"Web, Security",,C019,Software Testing,Programming,Intermediate,8/16/2025,Completed,78,22,
+S0287,"Networking, Security",Beginner,C008,SQL for Data Analysis,Database,Intermediate,8/10/2025,,,30.6,5
+S0115,"Networking, Database",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,9/26/2026,,85,29.9,
+S0226,"Design, AI & Data",Intermediate,C006,React Development,Web,Intermediate,6/5/2026,Completed,67,17.5,3
+S0066,"Database, Programming",Beginner,C018,Git and GitHub,Tools,Beginner,7/31/2025,Completed,88,0,3
+S0275,"Database, Networking",Advanced,C007,Database Fundamentals,Database,Beginner,4/23/2025,Completed,81,12,3
+S0088,"Security, Tools",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,3/22/2026,In Progress,,20.4,
+S0153,"Security, Design",Intermediate,C007,Database Fundamentals,Database,Beginner,7/24/2025,Completed,85,15.1,
+S0236,"Security, Programming",Advanced,C020,Backend Development with Node.js,Programming,Advanced,4/12/2025,Completed,76,19.9,5
+S0194,"Cloud, Database",Intermediate,C006,React Development,Web,Intermediate,4/14/2026,In Progress,,19.7,3
+S0095,"Web, AI & Data",,C009,Machine Learning Basics,AI & Data,Intermediate,1/3/2026,In Progress,,38.9,
+S0089,"Cloud, Tools",Beginner,C018,Git and GitHub,Tools,Beginner,1/13/2025,Completed,,0,
+S0217,"Cloud, Design",Advanced,C018,Git and GitHub,Tools,beginner,8/30/2025,In Progress,25.9,0,
+S0219,"Database, Web",Advanced,C018,Git and GitHub,Tools,Beginner,2/25/2025,Completed,,5.5,5
+S0066,"Database, Programming",Beginner,C001,Python Programming,Programming,Beginner,10/15/2025,In Progress,72.4,24.2,
+S0029,"Programming, Cloud",Intermediate,C007,Database Fundamentals,Database,Beginner,4/2/2026,Completed,eighty,8.7,4
+S0248,"Database, Cloud",Beginner,C018,Git and GitHub,Tools,Beginner,5/6/2025,Completed,,-5,3
+S0090,"Database, Networking",Beginner,C003,Web Development,Web,Beginner,2/16/2026,Completed,77,5.5,5
+S0168,"Web, Tools",Intermediate,C004,HTML and CSS,Web,Beginner,5/1/2025,Completed,86,,
+S0152,"Web, Networking",Advanced,C006,React Development,Web,Intermediate,9/2/2026,Completed,76,29.9,4
+S0068,"Programming, Cloud",Beginner,C001,Python Programming,Programming,Beginner,4/6/2025,Completed,82,,5
+S0232,"Cloud, Networking",Beginner,C001,Python Programming,Programming,Beginner,3/4/2026,Completed,83,7.2,4
+S0254,"Programming, Database",Intermediate,C014,Network Fundamentals,Networking,Beginner,5/30/2025,Completed,61,10.1,
+S0163,"Web, Networking",Advanced,C003,Web Development,Web,Beginner,10/9/2025,In Progress,,20.2,3
+S0244,"Tools, Networking",Intermediate,C018,Git and GitHub,Tools,Beginner,10/1/2026,Completed,60,0.9,5
+S0247,"Security, Database",Beginner,C013,Cybersecurity Essentials,Security,beginner,1/18/2026,Completed,59,-5,
+S0190,"Programming, Security",Intermediate,C009,Machine Learning Basics,AI and Data,Intermediate,4/15/2026,Completed,100,34.9,
+S0180,"Database, Networking",Advanced,C007,Database Fundamentals,Database,Beginner,7/19/2025,In Progress,35.7,19.1,5
+S0054,"Database, Programming",Beginner,C019,Software Testing,Programming,Intermediate,3/24/2025,Completed,76,14.7,
+S0069,"Tools, Database",Intermediate,C014,Network Fundamentals,Networking,beginner,4/16/2026,In Progress,,7.2,3
+S0244,"Tools, Networking",Intermediate,C017,Graphic Design,Design,Beginner,5/7/2025,In Progress,,12.4,5
+S0183,"Security, Database",Intermediate,C010,Deep Learning,AI & Data,Advanced,5/18/2026,Completed,67,41.9,
+S0281,"Web, Programming",Beginner,C019,Software Testing,Programming,Intermediate,10/31/2025,Completed,70,14.3,
+S0261,"Web, AI & Data",Intermediate,C012,Statistics for Data Science,AI & Data,INTERMEDIATE,12/3/2025,Completed,53,26.8,4
+S0132,"Networking, Design",Advanced,C004,HTML and CSS,Web,Beginner,1/13/2025,Completed,63,0,5
+S0231,"Design, Database",Intermediate,C017,Graphic Design,Design,Beginner,4/30/2025,Completed,75,22.6,4
+S0164,"Networking, Web",Beginner,C014,Network Fundamentals,Networking,Beginner,7/28/2026,Completed,74,25.6,4
+S0287,"Networking, Security",Beginner,C020,Backend Development with Node.js,Programming,Advanced,6/17/2025,Completed,81,30.2,
+S0128,"Web, Cloud",Advanced,C006,React Development,Web,Intermediate,8/20/2025,Completed,82,41.7,
+S0289,"Programming, Networking",Advanced,C005,JavaScript,Web,Intermediate,5/11/2025,In Progress,,24.5,4
+S0062,"Networking, Tools",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,5/17/2026,Completed,85,17.1,7
+S0269,"Programming, AI & Data",Beginner,C020,Backend Development with Node.js,Programming,Advanced,9/16/2026,Dropped,,34.7,4
+S0039,"Web, Database",Advanced,C007,Database Fundamentals,Database,Beginner,4/28/2026,Completed,93,21.3,5
+S0149,"Tools, Database",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,8/8/2025,Completed,100,21.9,
+S0260,"Programming, Networking",Intermediate,C001,Python Programming,Programming,Beginner,12/15/2025,In Progress,69.2,22.1,
+S0181,"Design, Database",Intermediate,C001,Python Programming,Programming,Beginner,7/17/2025,Completed,100,28.3,4
+S0145,"Networking, Design",Advanced,C014,Network Fundamentals,Networking,Beginner,3/6/2025,,43.7,8.8,3
+S0219,"Database, Web",Advanced,C006,React Development,Web,Intermediate,1/29/2026,In Progress,,24.8,3
+S0044,"Tools, Security",,C007,Database Fundamentals,Database,Beginner,11/15/2025,Completed,,32.5,
+S0123,"AI & Data, Programming",Intermediate,C004,HTML and CSS,Web,Beginner,5/27/2025,Completed,,10.9,4
+S0219,"Database, Web",Advanced,C016,UI/UX Design,Design,Beginner,9/13/2026,Completed,91,9.6,
+S0063,"Design, Web",Beginner,C016,UI/UX Design,Design,Beginner,6/27/2025,In Progress,65.1,11.5,
+S0171,"Programming, AI & Data",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,2/28/2026,Completed,70,23.5,7
+S0049,"Security, Database",Beginner,C012,Statistics for Data Science,,Intermediate,11/25/2025,Dropped,16.7,12.8,5
+S0237,"Database, Web",Beginner,C006,React Development,Web,Intermediate,2/24/2026,In Progress,,9.6,4
+S0016,"Web, Networking",Advanced,C013,Cybersecurity Essentials,Security,Beginner,3/17/2026,In Progress,,10.5,1
+S0126,"Networking, Programming",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,12/13/2025,Completed,87,26.7,4
+S0126,"Networking, Programming",Intermediate,C014,Network Fundamentals,Networking,Beginner,5/2/2025,Completed,75,14.4,3
+S0203,"Cloud, Networking",,C018,Git and GitHub,Tools,Beginner,1/7/2026,In Progress,,14,
+S0118,"Cloud, Security",Beginner,C016,UI/UX Design,Design,Beginner,9/27/2026,Dropped,,19.2,3
+S0124,"Tools, AI & Data",Intermediate,C006,React Development,Web,Intermediate,6/1/2026,Completed,61,30.5,4
+S0270,"Database, Networking",Advanced,C007,Database Fundamentals,Database,Beginner,12/6/2025,In Progress,,13.5,
+S0229,"Cloud, Security",Intermediate,C007,Database Fundamentals,Database,Beginner,7/19/2026,In Progress,,14.8,5
+S0071,"AI & Data, Tools",Beginner,C006,React Development,Web,Intermediate,3/28/2025,completed,84,24.3,4
+S0144,"Cloud, Networking",Advanced,C004,HTML and CSS,Web,Beginner,4/25/2026,Completed,64,6.1,4
+S0257,"Design, Web",Beginner,C008,SQL for Data Analysis,Database,Intermediate,8/3/2025,In Progress,75.3,29.7,
+S0024,"Security, Web",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,2/23/2025,In Progress,,21.8,
+S0200,"Programming, AI & Data",Advanced,C001,Python Programming,Programming,Beginner,6/22/2026,Completed,86,,
+S0231,"Design, Database",Intermediate,C007,Database Fundamentals,Database,Beginner,4/20/2026,Completed,,13.8,4
+S0086,"Cloud, Programming",Beginner,C006,React Development,Web,Intermediate,9/1/2025,Completed,65,43.6,4
+S0297,"Design, Security",Advanced,C017,Graphic Design,Design,Beginner,9/16/2025,Completed,eighty,-5,4
+S0297,"Design, Security",Advanced,C020,Backend Development with Node.js,Programming,Advanced,5/11/2025,Completed,82,33.6,3
+S0173,"Tools, Design",Beginner,C013,Cybersecurity Essentials,Security,Beginner,10/16/2025,In Progress,,12,3
+S0292,"AI & Data, Design",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,10/3/2025,Completed,75,19.4,3
+S0214,"Security, Cloud",Beginner,C019,Software Testing,Programming,Intermediate,6/30/2026,In Progress,,7.8,4
+S0129,"Cloud, AI & Data",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,7/5/2026,Completed,92,28.2,3
+S0173,"Tools, Design",Beginner,C016,UI/UX Design,Design,Beginner,1/26/2026,Completed,72,16.8,4
+S0094,"Tools, Web",Beginner,C004,HTML and CSS,Web,Beginner,10/17/2025,Completed,81,18.4,5
+S0042,"Design, Security",Advanced,C017,Graphic Design,Design,Beginner,8/26/2025,In Progress,,12.2,5
+S0072,"Design, Cloud",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,7/4/2026,In Progress,,25.3,7
+S0079,"Tools, Design",Beginner,C006,React Development,Web,Intermediate,3/18/2025,Completed,93,13.9,5
+S0279,"Tools, Database",Advanced,C019,Software Testing,Programming,Intermediate,9/8/2026,In Progress,,15.8,
+S0283,"Web, Tools",Advanced,C018,Git and GitHub,Tools,Beginner,5/1/2026,In Progress,,0,3
+S0061,"Security, Design",Advanced,C020,Backend Development with Node.js,Programming,Advanced,6/28/2025,In Progress,30.7,23.2,3
+S0065,"Programming, Security",Advanced,C003,Web Development,,Beginner,3/28/2026,Completed,99,21.4,5
+S0004,"Tools, Web",Advanced,C006,React Development,Web,Intermediate,10/28/2025,Completed,62,24.2,5
+S0007,"Tools, Programming",Advanced,C015,Cloud Computing,Cloud,Intermediate,6/29/2025,Completed,,17.1,5
+S0155,,Intermediate,C001,Python Programming,Programming,Beginner,4/12/2025,completed,93,13.3,4
+S0069,"Tools, Database",Intermediate,C007,Database Fundamentals,Database,Beginner,6/19/2025,Completed,100,8.8,4
+S0054,"Database, Programming",Beginner,C008,SQL for Data Analysis,Database,Intermediate,12/6/2025,In Progress,,14.1,5
+S0036,"Cloud, Design",,C019,Software Testing,Programming,Intermediate,6/2/2026,Completed,70,23.3,
+S0276,"Security, Tools",Beginner,C010,Deep Learning,AI & Data,Advanced,9/30/2025,In Progress,44.4,21.1,
+S0099,"Tools, Networking",Intermediate,C010,Deep Learning,AI & Data,Advanced,6/1/2026,In progress ,28.5,35.1,1
+S0273,"Programming, Design",Intermediate,C007,Database Fundamentals,Database,Beginner,5/16/2026,Dropped,43.6,19.6,4
+S0227,"AI & Data, Networking",Advanced,C010,Deep Learning,AI & Data,Advanced,4/9/2026,In Progress,,22.6,7
+S0243,"Networking, Tools",Advanced,C008,SQL for Data Analysis,Database,Intermediate,5/6/2025,,34,11.8,
+S0139,,Intermediate,C003,Web Development,Web,Beginner,5/4/2026,Completed,83,18.6,
+S0245,"Tools, Networking",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,11/11/2025,Completed,90,28.6,
+S0001,,Advanced,C004,HTML and CSS,Web,Beginner,9/7/2025,In Progress,,7.5,
+S0176,"Tools, Networking",Intermediate,C005,JavaScript,Web,Intermediate,10/9/2025,Completed,76,30.9,5
+S0108,"Design, Security",Advanced,C018,Git and GitHub,Tools,Beginner,9/9/2026,Dropped,,0,3
+S0209,"Programming, Web",Beginner,C005,JavaScript,Web,Intermediate,8/28/2026,Completed,78,32.3,4
+S0170,"Cloud, Database",Beginner,C016,UI/UX Design,Design,Beginner,5/28/2025,Completed,94,20.4,
+S0225,"Cloud, Networking",Advanced,C002,Data Structures,Programming,Intermediate,6/18/2025,In Progress,80.2,12.9,
+S0263,"Programming, Database",Beginner,C020,Backend Development with Node.js,Programming,Advanced,8/6/2026,In Progress,49.8,27.8,3
+S0069,"Tools, Database",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,12/18/2025,completed,,24.1,
+S0037,,Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,2/16/2026,Dropped,,17.1,5
+S0036,,Intermediate,C013,Cybersecurity Essentials,Security,Beginner,6/12/2026,Completed,81,10,3
+S0041,"Web, Design",Intermediate,C014,Network Fundamentals,Networking,Beginner,6/28/2026,Completed,59,9.3,2
+S0090,"Database, Networking",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,9/16/2026,Completed,85,,4
+S0232,"Cloud, Networking",Beginner,C006,React Development,Web,Intermediate,3/4/2025,Dropped,50.3,31.5,3
+S0121,"Design, Cloud",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,6/18/2026,In Progress,22.6,6.1,4
+S0233,"Design, Networking",Beginner,C018,Git and GitHub,Tools,Beginner,5/21/2026,Completed,87,11.6,
+S0067,"Programming, Security",Beginner,C020,Backend Development with Node.js,Programming,Advanced,9/11/2025,In Progress,36.2,28.2,4
+S0103,"Web, Programming",Intermediate,C019,Software Testing,Programming,Intermediate,1/30/2026,Completed,94,18,5
+S0077,"Cloud, Networking",Beginner,C003,Web Development,Web,Beginner,10/6/2025,Dropped,24.6,9.9,4
+S0164,"Networking, Web",Beginner,C008,SQL for Data Analysis,Database,Intermediate,3/1/2026,In Progress,,16.2,5
+S0299,"Web, Cloud",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,2/22/2025,,,39.7,4
+S0249,"Tools, AI & Data",Beginner,C018,Git and GitHub,Tools,Beginner,4/3/2025,In Progress,64.2,0,4
+S0146,"Tools, Web",Intermediate,C018,Git and GitHub,Tools,Beginner,8/8/2026,Completed,52,10.5,3
+S0080,"Cloud, AI & Data",Intermediate,C001,Python Programming,Programming,Beginner,1/28/2026,Completed,75,10.8,3
+S0083,"Tools, Programming",,C018,Git and GitHub,Tools,Beginner,3/24/2026,Completed,75,7.6,
+S0020,"Database, Web",Intermediate,C007,Database Fundamentals,Database,Beginner,8/9/2026,Dropped,,8.4,4
+S0283,"Web, Tools",Advanced,C005,JavaScript,Web,Intermediate,1/10/2025,In Progress,33.6,27.1,7
+S0040,"AI & Data, Design",Advanced,C010,Deep Learning,AI & Data,Advanced,5/16/2026,Dropped,54.1,28.8,5
+S0149,"Tools, Database",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,11/6/2025,Completed,93,19.9,3
+S0287,"Networking, Security",Beginner,C001,Python Programming,Programming,beginner,9/12/2026,In Progress,56.6,5.1,
+S0211,"AI & Data, Security",Beginner,C020,Backend Development with Node.js,Programming,Advanced,2/3/2026,In Progress,,28,3
+S0054,"Database, Programming",Beginner,C017,Graphic Design,Design,Beginner,4/8/2025,Completed,74,0,
+S0262,"Design, Web",Advanced,C011,Data Analysis with Pandas,AI & Data,INTERMEDIATE,3/19/2026,,,8.1,3
+S0160,"Networking, Tools",Intermediate,C015,Cloud Computing,Cloud,Intermediate,11/8/2025,Dropped,14.5,14.7,4
+S0279,"Tools, Database",Advanced,C001,Python Programming,Programming,Beginner,1/30/2025,completed,89,23.3,
+S0172,"Database, AI & Data",Advanced,C003,Web Development,Web,Beginner,8/18/2026,Completed,,11.7,
+S0224,"Cloud, Tools",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,6/1/2026,Dropped,,16.4,1
+S0270,"Database, Networking",Advanced,C008,SQL for Data Analysis,Database,Intermediate,1/20/2026,Completed,65,15.7,3
+S0152,"Web, Networking",Advanced,C002,Data Structures,Programming,Intermediate,2/20/2025,Completed,90,21.1,4
+S0182,"Design, Web",Advanced,C016,UI/UX Design,Design,Beginner,7/25/2025,Dropped,18.2,13.4,2
+S0276,"Security, Tools",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,11/19/2025,Completed,75,21.9,
+S0298,"Cloud, Programming",Intermediate,C010,Deep Learning,AI & Data,Advanced,8/12/2025,In Progress,,30.3,3
+S0048,"AI & Data, Web",Advanced,C015,Cloud Computing,Cloud,Intermediate,3/26/2026,Completed,94,25.2,2
+S0258,"Security, Tools",Intermediate,C016,UI/UX Design,Design,Beginner,8/29/2025,In Progress,,19.7,4
+S0176,"Tools, Networking",Intermediate,C014,Network Fundamentals,Networking,Beginner,8/1/2026,In Progress,,22.6,
+S0084,"Database, AI & Data",Intermediate,C007,Database Fundamentals,,Beginner,9/13/2025,Completed,81,22.9,
+S0100,"Database, Cloud",Beginner,C005,JavaScript, web ,Intermediate,4/19/2025,Completed,100,17.3,3
+S0164,"Networking, Web",Beginner,C016,ui/ux design,Design,Beginner,10/16/2025,In Progress,33.8,19.4,3
+S0051,"Tools, Programming",Advanced,C002,Data Structures,Programming,Intermediate,5/25/2026,Completed,60,8.9,4
+S0206,,Intermediate,C001,Python Programming,Programming,Beginner,6/10/2026,In Progress,,7.6,2
+S0144,"Cloud, Networking",Advanced,C019,Software Testing,Programming,INTERMEDIATE,2/10/2025,Completed,70,21.1,3
+S0100,"Database, Cloud",Beginner,C014,Network Fundamentals,Networking,Beginner,2/21/2025,In Progress,,24.5,4
+S0230,"Database, Web",Intermediate,C006,React Development,Web,Intermediate,3/22/2025,In Progress,,33.5,3
+S0281,"Web, Programming",Beginner,C002,Data Structures,Programming,Intermediate,10/18/2025,In Progress,,35.9,3
+S0023,"Networking, Database",Advanced,C017,Graphic Design,Design,Beginner,1/9/2026,In Progress,,9.9,2
+S0077,"Cloud, Networking",Beginner,C002,Data Structures,Programming,Intermediate,2/8/2026,Dropped,,19.8,4
+S0236,"Security, Programming",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,6/2/2026,In Progress,,12.2,4
+S0034,"AI & Data, Security",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,8/14/2026,In Progress,,23.2,
+S0252,"Database, Networking",Beginner,C003,Web Development,Web,Beginner,2/23/2025,In Progress,24.3,8.8,2
+S0075,"Cloud, Tools",Advanced,C005,JavaScript,Web,Intermediate,1/28/2026,In Progress,,9.9,4
+S0242,"Cloud, Database",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,2/3/2025,In Progress,,27.7,4
+S0018,"Web, Programming",Advanced,C003,Web Development,Web,Beginner,6/1/2025,Completed,84,21.1,
+S0239,"Database, Tools",Advanced,C017,Graphic Design,Design,Beginner,11/5/2025,In Progress,,14,5
+S0190,"Programming, Security",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,4/14/2026,Completed,92,27.2,4
+S0059,"Tools, Cloud",Beginner,C018,Git and GitHub,Tools,Beginner,2/12/2026,In Progress,,9.7,4
+S0096,"Database, Design",Beginner,C008,SQL for Data Analysis,Database,Intermediate,8/21/2026,Completed,77,,
+S0294,"Networking, Design",Intermediate,C014,Network Fundamentals,Networking,Beginner,10/16/2025,Dropped,41.9,7.7,4
+S0030,"Security, Web",Beginner,C006,React Development,Web,Intermediate,1/11/2026,In Progress,,18.7,2
+S0215,"Web, Database",Intermediate,C006,React Development,Web,Intermediate,11/4/2025,Completed,76,22.7,5
+S0173,"Tools, Design",Beginner,C008,SQL for Data Analysis,Database,Intermediate,10/3/2026,In Progress,35.3,32.6,5
+S0276,"Security, Tools",Beginner,C003,Web Development,Web,Beginner,5/23/2025,In Progress,20.2,30.3,4
+S0082,"Design, Web",Beginner,C005,JavaScript,Web,Intermediate,8/13/2025,Completed,77,21.2,3
+S0240,"Design, Tools",Beginner,C001,Python Programming,Programming,Beginner,1/6/2025,Completed,88,7.2,5
+S0205,"Cloud, Security",Intermediate,C016,UI/UX Design,Design,Beginner,9/4/2026,Completed,100,14.2,4
+S0291,"Tools, Design",Intermediate,C018,Git and GitHub,Tools,Beginner,10/28/2025,In Progress,,-5,
+S0197,"Networking, Design",Advanced,C006,React Development,Web,Intermediate,5/29/2025,Completed,90,,4
+S0198,"AI & Data, Tools",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,10/12/2025,In Progress,,24.2,
+S0043,"Programming, AI & Data",Advanced,C017,Graphic Design,,Beginner,7/17/2025,Completed,86,10.3,4
+S0193,"Networking, Security",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,1/8/2026,In Progress,,29.9,4
+S0242,"Cloud, Database",Intermediate,C003,Web Development,Web,Beginner,5/11/2025,In Progress,,14.6,3
+S0133,"Database, Networking",Beginner,C006,React Development,Web,Intermediate,6/3/2025,completed,50,17.4,5
+S0080,"Cloud, AI & Data",Intermediate,C017,Graphic Design,Design,Beginner,9/4/2026,Completed,eighty,0,1
+S0035,"Tools, Security",Advanced,C008,SQL for Data Analysis,Database,Intermediate,9/5/2025,Completed,52,17.5,3
+S0291,"Tools, Design",Intermediate,C002,Data Structures,Programming,Intermediate,11/9/2025,Completed,63,15.9,3
+S0214,"Security, Cloud",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,10/4/2026,In Progress,,30,
+S0094,"Tools, Web",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,11/29/2025,Completed,71,37.5,4
+S0006,,Beginner,C020,Backend Development with Node.js,Programming,Advanced,5/21/2025,In Progress,66.9,12.1,5
+S0257,"Design, Web",Beginner,C006,React Development,Web,Intermediate,10/14/2025,Completed,150,21.1,5
+S0260,"Programming, Networking",Intermediate,C018,Git and GitHub,Tools,Beginner,5/27/2026,Completed,100,5.5,5
+S0008,"Database, Design",Beginner,C018,Git and GitHub,Tools,Beginner,7/25/2026,In Progress,,15.3,
+S0004,"Tools, Web",Advanced,C013,Cybersecurity Essentials,Security,Beginner,7/4/2025,Completed,80,20.9,5
+S0006,"Web, Security",Beginner,C004,HTML and CSS,Web,Beginner,2/20/2025,In Progress,37.8,7.6,
+S0038,"Design, Web",Beginner,C018,Git and GitHub,Tools,Beginner,8/21/2026,Completed,eighty,,5
+S0157,"Security, Design",Advanced,C013,Cybersecurity Essentials,Security,Beginner,5/30/2025,Dropped,,0,3
+S0241,"Web, Networking",Beginner,C018,Git and GitHub,Tools,Beginner,5/14/2025,In Progress,,1.9,4
+S0036,"Cloud, Design",Intermediate,C004,HTML and CSS,Web,Beginner,11/17/2025,Dropped,50.1,16,
+S0155,"AI & Data, Security",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,6/27/2026,Dropped,,19.9,2
+S0293,"Design, Web",Intermediate,C017,Graphic Design,Design,Beginner,7/18/2026,Dropped,,18.4,
+S0050,"Networking, AI & Data",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,8/25/2026,In Progress,,24.1,5
+S0024,"Security, Web",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,3/25/2025,Completed,85,27.4,3
+S0228 ,"Tools, Design",Intermediate,C016,UI/UX Design,Design,Beginner,6/7/2025,Completed,100,3,4
+S0134,"Web, Design",Beginner,C004,HTML and CSS,Web,Beginner,9/21/2025,In Progress,,0,5
+S0055,"Web, AI & Data",Advanced,C010,Deep Learning,AI & Data,Advanced,3/19/2025,,76,22.4,4
+S0149,"Tools, Database",Intermediate,C007,Database Fundamentals,Database,Beginner,11/4/2025,Completed,60,0.3,3
+S0122,"Programming, AI & Data",Beginner,C019,Software Testing,Programming,Intermediate,9/11/2026,Completed,81,12.1,4
+S0123,"AI & Data, Programming",Intermediate,C010,Deep Learning,AI & Data,Advanced,10/18/2025,In Progress,77.1,39.3,5
+S0253,"Networking, AI & Data",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,3/11/2025,,57,12.1,1
+S0020,"Database, Web",Intermediate,C015,Cloud Computing,Cloud,Intermediate,10/17/2025,Dropped,,20.5,
+S0207,"Programming, Web",Intermediate,C017,Graphic Design,Design,Beginner,8/27/2026,Dropped,47.6,24.5,4
+S0065,"Programming, Security",Advanced,C001,Python Programming,Programming,Beginner,4/27/2025,In Progress,52.2,0,3
+S0140,"Networking, Design",Advanced,C003,Web Development, web ,Beginner,4/12/2026,Completed,79,23.1,4
+S0173,"Tools, Design",Beginner,C006,React Development,Web,Intermediate,6/27/2025,Completed,90,11.2,3
+S0078,"Database, Security",Beginner,C008,SQL for Data Analysis,Database,Intermediate,12/2/2025,,63,14.6,
+S0075,"Cloud, Tools",Advanced,C018,Git and GitHub,Tools,Beginner,11/24/2025,Completed,78,7.6,3
+S0094,"Tools, Web",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,11/2/2025,In Progress,37,37.1,
+S0202,"AI & Data, Programming",Intermediate,C004,HTML and CSS,Web,Beginner,1/5/2026,Completed,84,9.2,2
+S0254,"Programming, Database",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,1/2/2026,Completed,150,20.6,5
+S0227,"AI & Data, Networking",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,8/6/2026,Completed,45,16.5,5
+S0124,"Tools, AI & Data",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,1/26/2026,In Progress,,16,5
+S0172,"Database, AI & Data",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,3/4/2025,Completed,86,17.8,5
+S0044,"Tools, Security",Advanced,C012,Statistics for Data Science,AI & Data,INTERMEDIATE,11/11/2025,Completed,68,25.7,3
+S0137,"Database, Security",Beginner,C018,Git and GitHub,Tools,Beginner,9/25/2026,In Progress,,0,
+S0230,"Database, Web",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,7/2/2026,In Progress,59.3,1.7,3
+S0131,"Programming, Database",Advanced,C018,Git and GitHub,Tools,Beginner,7/9/2026,In Progress,63.1,0,1
+S0163,"Web, Networking",Advanced,C005,JavaScript,Web,Intermediate,10/1/2026,Completed,93,24.5,5
+S0277,"Database, Networking",Advanced,C017,Graphic Design,Design,Beginner,1/4/2025,Completed,60,10.2,7
+S0255,"Programming, Web",Advanced,C020,Backend Development with Node.js,Programming,Advanced,2/13/2025,In Progress,150,35.4,3
+S0133,"Database, Networking",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,5/14/2026,Completed,100,34.1,
+S0024,"Security, Web",Advanced,C017,Graphic Design,Design,Beginner,2/10/2026,In Progress,,16.4,4
+S0127,"Database, Security",Advanced,C014,Network Fundamentals,Networking,Beginner,2/14/2026,In Progress,,13.5,
+S0271,"Web, Database",Beginner,C015,Cloud Computing,Cloud,Intermediate,7/29/2025,Dropped,,36.9,5
+S0102,"Security, Tools",,C005,JavaScript,Web,Intermediate,8/28/2026,Dropped,,27.6,
+S0140,"Networking, Design",Advanced,C017,Graphic Design,Design,Beginner,7/2/2026,Completed,78,7.9,2
+S0113,"Tools, AI & Data",Intermediate,C014,Network Fundamentals,Networking,Beginner,11/25/2025,In Progress,,21.3,5
+S0287,"Networking, Security",Beginner,C014,Network Fundamentals,Networking,Beginner,9/18/2025,Completed,84,15.6,3
+S0196,"Design, Programming",Intermediate,C007,Database Fundamentals,Database,Beginner,11/21/2025,Completed,72,7.6,2
+S0153,"Security, Design",Intermediate,C006,React Development,Web,Intermediate,12/19/2025,Completed,84,22.3,3
+S0194,"Cloud, Database",Intermediate,C015,Cloud Computing,Cloud,Intermediate,7/3/2025,Completed,82,20.1,
+S0100,"Database, Cloud",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,10/30/2025,In Progress,,12.9,5
+S0107,"Networking, Security",Beginner,C014,Network Fundamentals,Networking,Beginner,1/5/2025,In Progress,,11,
+S0150,"Cloud, Web",Advanced,C004,HTML and CSS,Web,Beginner,4/8/2025,In Progress,64.8,0,
+S0236,"Security, Programming",Advanced,C002,Data Structures,Programming,Intermediate,5/22/2025,Completed,73,7.4,4
+S0074,"Cloud, Networking",Intermediate,C014,Network Fundamentals,Networking,Beginner,8/14/2026,Completed,100,24,2
+S0048,"AI & Data, Web",Advanced,C015,Cloud Computing,Cloud,Intermediate,3/26/2026,Completed,94,25.2,2
+S0296,"Networking, Design",Advanced,C019,Software Testing,Programming,Intermediate,1/6/2026,In Progress,,31.5,4
+S0232,"Cloud, Networking",Beginner,C002,Data Structures,Programming,INTERMEDIATE,11/20/2025,Completed,,16.3,4
+S0017,"Networking, Database",Advanced,C008,SQL for Data Analysis,Database,Intermediate,9/7/2025,Completed,80,29.2,
+S0167,"Database, Tools",Advanced,C018,Git and GitHub,Tools,Beginner,5/16/2025,In Progress,26.4,14,
+S0037,"Database, AI & Data",Advanced,C008,SQL for Data Analysis,Database,Intermediate,7/26/2026,Completed,eighty,23.1,
+S0241,"Web, Networking",,C004,HTML and CSS,Web,Beginner,1/22/2026,In Progress,73,15.3,
+S0251,"Tools, Security",Beginner,C004,HTML and CSS,Web,Beginner,8/30/2026,Completed,78,16.6,5
+S0298,,Intermediate,C001,Python Programming,Programming,Beginner,2/15/2026,Completed,89,13.1,
+S0169,"Database, Design",Intermediate,C001,Python Programming,Programming,Beginner,11/15/2025,Completed,eighty,19.7,3
+S0212,"Design, Web",Advanced,C017,Graphic Design,Design,Beginner,11/9/2025,Completed,57,15.6,5
+S0197,"Networking, Design",Advanced,C010,Deep Learning,AI & Data,Advanced,5/6/2026,Completed,82,20.6,
+S0235,"Security, Cloud",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,4/24/2025,Dropped,26.9,19.2,
+S0233,"Design, Networking",Beginner,C005,javascript,Web,Intermediate,9/13/2026,Completed,90,22.9,3
+S0047,"Programming, Networking",Advanced,C015,Cloud Computing,Cloud,Intermediate,7/12/2026,In Progress,,27.5,5
+S0229,"Cloud, Security",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,5/5/2026,Completed,73,23.7,4
+S0251,"Tools, Security",Beginner,C016,UI/UX Design,Design,Beginner,11/20/2025,In progress ,,15.2,4
+S0014,"Networking, Security",Beginner,C003,Web Development,Web,Beginner,7/24/2026,In Progress,,20.8,4
+S0151,"Networking, Cloud",Advanced,C018,Git and GitHub,Tools,Beginner,10/10/2026,In Progress,,7.5,5
+S0161,"Design, Database",Advanced,C008,SQL for Data Analysis,Database,Intermediate,6/3/2025,Completed,75,13.4,5
+S0130,"AI & Data, Database",Intermediate,C010,Deep Learning,AI and Data,Advanced,12/17/2025,Completed,82,33.4,4
+S0294,"Networking, Design",Intermediate,C018,Git and GitHub,Tools,Beginner,9/11/2025,Completed,72,5.1,
+S0258,"Security, Tools",Intermediate,C010,Deep Learning,AI & Data,Advanced,1/22/2026,Completed,57,,4
+S0213,"Database, Tools",Advanced,C008,SQL for Data Analysis,Database,Intermediate,12/14/2025,Completed,98,25.9,5
+S0166,"AI & Data, Programming",Beginner,C008,SQL for Data Analysis,Database,Intermediate,10/15/2025,Completed,84,23.1,
+S0241,"Web, Networking",Beginner,C005,JavaScript,,Intermediate,10/19/2025,In Progress,,22.6,4
+S0234,"Design, Database",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,5/31/2026,Completed,88,24.8,
+S0237,"Database, Web",Beginner,C008,SQL for Data Analysis,Database,Intermediate,6/14/2026,Dropped,,12.6,5
+S0145,"Networking, Design",Advanced,C005,JavaScript,Web,Intermediate,5/25/2026,In progress ,,20.6,3
+S0070,"Design, Database",Advanced,C017,Graphic Design,Design,Beginner,10/6/2026,In Progress,,,5
+S0179,"Design, Tools",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,2/12/2025,Completed,55,28.8,4
+S0125,"AI & Data, Programming",Intermediate,C014,Network Fundamentals,Networking,Beginner,6/17/2026,In Progress,71.3,18.1,4
+S0239,"Database, Tools",Advanced,C007,Database Fundamentals,Database,Beginner,12/20/2025,In Progress,60.6,5.1,5
+S0069,"Tools, Database",Intermediate,C016,UI/UX Design,Design,Beginner,6/11/2025,Completed,72,18,
+S0185,"Web, Database",Beginner,C004,HTML and CSS,Web,Beginner,4/27/2025,Completed,80,8.3,
+S0162,"Design, AI & Data",Advanced,C017,Graphic Design,Design,beginner,12/24/2025,Completed,98,13.8,3
+S0096,"Database, Design",Beginner,C007,Database Fundamentals,Database,Beginner,12/10/2025,Completed,71,11.6,
+S0127,"Database, Security",Advanced,C008,SQL for Data Analysis,Database,Intermediate,3/12/2025,Completed,84,20,1
+S0161,"Design, Database",Advanced,C003,Web Development,Web,Beginner,12/10/2025,Completed,57,30.5,3
+S0248,"Database, Cloud",Beginner,C010,Deep Learning,AI & Data,Advanced,12/17/2025,In Progress,,36.5,
+S0112,"Web, AI & Data",Advanced,C008,SQL for Data Analysis,Database,Intermediate,1/10/2025,completed,57,24.8,
+S0062,"Networking, Tools",Advanced,C005,JavaScript,Web,Intermediate,7/4/2026,Completed,84,30.3,5
+S0257,"Design, Web",Beginner,C016,UI/UX Design,Design,Beginner,12/2/2025,In Progress,,13.5,5
+S0213,"Database, Tools",Advanced,C002,Data Structures,Programming,Intermediate,4/11/2025,,89,18.6,4
+S0218,"Database, Web",Advanced,C003,Web Development,Web,Beginner,8/8/2025,Completed,eighty,26.5,3
+S0289,"Programming, Networking",Advanced,C019,Software Testing,Programming,Intermediate,6/9/2025,Completed,74,28.1,5
+S0104,"Web, AI & Data",Advanced,C007,Database Fundamentals,Database,Beginner,6/4/2026,Completed,80,17,4
+S0235,"Security, Cloud",Intermediate,C015,Cloud Computing,Cloud,Intermediate,2/12/2025,Dropped,,21.2,
+S0046,"Cloud, AI & Data",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,8/16/2026,In Progress,,33.4,5
+S0160,"Networking, Tools",Intermediate,C002,Data Structures,Programming,Intermediate,9/20/2026,In Progress,,32.1,4
+S0194,"Cloud, Database",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,1/12/2026,In Progress,,16.6,4
+S0250,"Database, Tools",Intermediate,C017,Graphic Design,Design,Beginner,7/20/2026,Completed,71,11.7,4
+S0042,"Design, Security",Advanced,C019,Software Testing,Programming,Intermediate,7/11/2026,Completed,67,20.7,
+S0102,"Security, Tools",Intermediate,C018,Git and GitHub,Tools,Beginner,5/5/2026,Completed,85,4.6,4
+S0251,"Tools, Security",Beginner,C015,Cloud Computing,Cloud,Intermediate,3/25/2025,Completed,85,13.1,3
+S0251,"Tools, Security",Beginner,C018,Git and GitHub,Tools,Beginner,3/10/2026,In Progress,72.5,,3
+S0168,"Web, Tools",Intermediate,C006,React Development,Web,Intermediate,8/3/2025,,,35.4,4
+S0206,"Security, Web",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,5/14/2025,Completed,75,,3
+S0098,"Web, Design",Advanced,C006,React Development,Web,Intermediate,1/5/2025,Completed,71,17.5,1
+S0083,"Tools, Programming",Beginner,C003,Web Development, web ,Beginner,1/18/2026,Dropped,43.7,24.7,
+S0206,"Security, Web",Intermediate,C005,JavaScript,Web,Intermediate,5/11/2026,droped,,28,2
+S0177,"Tools, Cloud",Advanced,C003,Web Development,Web,Beginner,2/3/2025,In Progress,,33.6,
+S0200,"Programming, AI & Data",Advanced,C019,Software Testing,Programming,Intermediate,5/28/2025,In Progress,46.9,20.4,5
+S0281,"Web, Programming",Beginner,C003,Web Development,Web,Beginner,4/17/2026,In Progress,,20.2,4
+S0119,"Programming, Cloud",Beginner,C017,Graphic Design,,Beginner,8/6/2025,completed,71,26.1,5
+S0117,"Programming, AI & Data",Advanced,C010,Deep Learning,AI & Data,Advanced,1/6/2025,Dropped,,31.6,3
+S0003,"AI & Data, Web",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,4/13/2025,Completed,70,27.1,5
+S0032,"Design, Cloud",Advanced,C015,Cloud Computing,Cloud,Intermediate,3/9/2025,Completed,99,11.1,
+S0115,"Networking, Database",Advanced,C003,Web Development,Web,Beginner,5/2/2025,Completed,86,14.2,4
+S0272,"AI & Data, Web",,C009,Machine Learning Basics,AI & Data,Intermediate,1/25/2026,Completed,86,17.5,
+S0194,"Cloud, Database",Intermediate,C010,Deep Learning,AI & Data,Advanced,7/9/2026,Dropped,6.1,13,
+S0224,"Cloud, Tools",Beginner,C001,Python Programming,Programming,Beginner,3/10/2026,Dropped,,12,5
+S0257,"Design, Web",Beginner,C005,JavaScript,Web,Intermediate,11/22/2025,In Progress,,34.9,5
+S0081,"Design, Database",Beginner,C008,SQL for Data Analysis,Database,Intermediate,2/2/2026,In Progress,81.6,18.4,
+S0248,"Database, Cloud",Beginner,C007,Database Fundamentals,Database,Beginner,10/10/2026,Completed,82,17.4,4
+S0222,"Cloud, Networking",Beginner,C015,Cloud Computing,Cloud,Intermediate,5/17/2025,In Progress,,33,4
+S0075,"Cloud, Tools",Advanced,C016,UI/UX Design,Design,Beginner,2/17/2025,Completed,70,14.7,5
+S0109,"Tools, Programming",Advanced,C006,React Development,Web,Intermediate,11/17/2025,In Progress,,25.2,
+S0271,"Web, Database",Beginner,C007,Database Fundamentals,Database,Beginner,11/7/2025,Completed,88,10.1,5
+S0261,"Web, AI & Data",Intermediate,C017,Graphic Design,Design,Beginner,9/10/2026,Completed,62,19.3,
+S0088,"Security, Tools",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,4/5/2026,In progress ,,34,
+S0258,"Security, Tools",Intermediate,C018,Git and GitHub,Tools,Beginner,8/21/2026,,74,4.1,5
+S0274,"Design, Security",Beginner,C004,HTML and CSS,Web,Beginner,1/27/2026,Completed,71,4.3,4
+S0005,"Cloud, Programming",Beginner,C002,Data Structures,programing,Intermediate,9/19/2025,In Progress,35.1,23.9,
+S0109,"Tools, Programming",Advanced,C015,Cloud Computing,Cloud,Intermediate,10/30/2025,In Progress,,-5,5
+S0209,"Programming, Web",Beginner,C007,Database Fundamentals,Database,Beginner,7/23/2025,Dropped,,10,
+S0068,"Programming, Cloud",,C015,Cloud Computing,Cloud,Intermediate,1/13/2026,Completed,66,23.1,
+S0026,"Design, Cloud",Intermediate,C002,Data Structures,Programming,Intermediate,5/28/2025,In progress ,21.1,20,5
+S0001,"Web, Programming",Advanced,C001,Python Programming,Programming,beginner,9/16/2026,completed,86,27.2,
+S0055,"Web, AI & Data",Advanced,C005,JavaScript,Web,Intermediate,5/24/2025,In Progress,,43.4,5
+S0196,"Design, Programming",Intermediate,C010,Deep Learning,AI & Data,Advanced,6/15/2025,In Progress,65,27.1,
+S0198,"AI & Data, Tools",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,9/15/2026,,80,21,4
+S0166,"AI & Data, Programming",Beginner,C018,Git and GitHub,Tools,Beginner,4/25/2025,In Progress,39.7,5.3,4
+S0200,"Programming, AI & Data",Advanced,C017,Graphic Design,Design,Beginner,2/24/2026,Dropped,8.3,16.8,3
+S0108,"Design, Security",Advanced,C016,UI/UX Design,Design,Beginner,7/25/2025,In Progress,66.3,20.2,5
+S0065,"Programming, Security",Advanced,C019,Software Testing,Programming,Intermediate,4/15/2025,completed,75,23.1,
+S0209,"Programming, Web",Beginner,C002,Data Structures,,Intermediate,5/27/2026,Completed,60,17.6,
+S0166,"AI & Data, Programming",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,6/19/2025,In progress ,,27.3,
+S0169,"Database, Design",Intermediate,C007,Database Fundamentals,Database,Beginner,10/18/2025,Completed,83,9.8,
+S0092,"Networking, Programming",Beginner,C008,SQL for Data Analysis,Database,INTERMEDIATE,1/5/2026,Completed,71,,
+S0061,"Security, Design",Advanced,C009,Machine Learning Basics,AI and Data,Intermediate,3/13/2026,Completed,91,21.6,4
+S0012,"Networking, Web",Beginner,C004,HTML and CSS,Web,Beginner,1/27/2025,Dropped,,23.1,3
+S0149,"Tools, Database",Intermediate,C017,Graphic Design,Design,Beginner,7/21/2026,In Progress,21.4,15,
+S0226,"Design, AI & Data",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,8/21/2026,In Progress,,24.9,5
+S0172,"Database, AI & Data",Advanced,C010,Deep Learning,AI & Data,Advanced,3/13/2025,Completed,76,30.1,
+S0090,"Database, Networking",Beginner,C004,HTML and CSS,Web,Beginner,12/6/2025,Completed,83,12.9,
+S0145,"Networking, Design",Advanced,C017,Graphic Design,Design,Beginner,1/20/2025,Completed,62,13.8,5
+S0292,"AI & Data, Design",Advanced,C005,JavaScript,Web,INTERMEDIATE,3/26/2026,Completed,80,42.6,4
+S0296,"Networking, Design",Advanced,C016,UI/UX Design,Design,Beginner,10/10/2025,In Progress,58.3,18.1,4
+S0100,"Database, Cloud",Beginner,C015,Cloud Computing,Cloud,Intermediate,9/20/2025,In Progress,24.9,22.4,7
+S0029,"Programming, Cloud",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,4/3/2026,In Progress,47.7,17.8,4
+S0096,"Database, Design",Beginner,C013,Cybersecurity Essentials,Security,Beginner,1/16/2026,Completed,60,7.7,
+S0166,"AI & Data, Programming",Beginner,C015,Cloud Computing,Cloud,Intermediate,4/8/2026,Completed,63,20.7,3
+S0233,"Design, Networking",Beginner,C017,Graphic Design,Design,Beginner,2/18/2025,Completed,69,17,3
+S0141,"Tools, Networking",Beginner,C001,Python Programming,Programming,Beginner,5/30/2025,Completed,68,22.2,
+S0189,"Tools, Design",Intermediate,C002,Data Structures,Programming,Intermediate,7/24/2025,Completed,68,19.1,5
+S0092,"Networking, Programming",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,3/1/2025,Completed,78,26.3,
+S0119,,Beginner,C002,Data Structures,Programming,Intermediate,8/19/2026,In Progress,78,27.7,5
+S0086,"Cloud, Programming",Beginner,C001,Python Programming,Programming,Beginner,7/8/2026,Completed,65,23.4,
+S0028,"Networking, Programming",Beginner,C006,React Development,Web,Intermediate,7/15/2025,Completed,68,24.2,2
+S0217,"Cloud, Design",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,6/22/2026,Completed,80,10.5,
+S0223,"Tools, Networking",Beginner,C019,Software Testing,Programming,Intermediate,7/15/2025,In Progress,,10,5
+S0045,"Networking, Web",Intermediate,C014,Network Fundamentals,Networking,Beginner,3/29/2026,Completed,,22.6,
+S0141,"Tools, Networking",Beginner,C006,React Development,Web,Intermediate,3/15/2025,Completed,74,,5
+S0109,"Tools, Programming",Advanced,C019,Software Testing,Programming,Intermediate,10/22/2025,In Progress,,25.4,4
+S0118,"Cloud, Security",Beginner,C005,JavaScript,Web,Intermediate,10/25/2025,Completed,71,16.2,4
+S0173,"Tools, Design",Beginner,C020,Backend Development with Node.js,Programming,Advanced,5/9/2025,In Progress,,36.4,3
+S0157,"Security, Design",Advanced,C018,Git and GitHub,Tools,Beginner,6/21/2026,Completed,93,15.1,5
+S0288,"Web, Security",Advanced,C005,JavaScript,Web,Intermediate,8/20/2025,Dropped,,12.6,
+S0047,"Programming, Networking",Advanced,C020,Backend Development with Node.js,programing,Advanced,1/4/2025,Completed,78,22.6,
+S0191,"Cloud, Programming",Advanced,C020,Backend Development with Node.js,Programming,Advanced,8/16/2025,In Progress,,33.1,4
+S0106,"Networking, Web",Beginner,C015,Cloud Computing,Cloud,Intermediate,9/18/2026,In Progress,,35,3
+S0213,"Database, Tools",Advanced,C007,Database Fundamentals,Database,Beginner,3/19/2025,Completed,50,9.2,5
+S0071,,Beginner,C013,Cybersecurity Essentials,Security,Beginner,4/26/2025,In Progress,,14,4
+S0188,"Cloud, Design",Intermediate,C007,Database Fundamentals,Database,Beginner,6/13/2025,In Progress,,7.4,4
+S0063,"Design, Web",Beginner,C014,Network Fundamentals,Networking,Beginner,9/2/2025,In Progress,,15.7,4
+S0063,"Design, Web",Beginner,C017,Graphic Design,Design,Beginner,5/22/2025,Completed,,16.2,7
+S0112,"Web, AI & Data",Advanced,C012,Statistics for Data Science,AI & Data,INTERMEDIATE,8/7/2025,Completed,53,15.1,4
+S0201,"Cloud, AI & Data",Intermediate,C005,JavaScript,Web,Intermediate,5/20/2026,Completed,49,25.5,5
+S0154,"Cloud, Security",Advanced,C015,Cloud Computing,Cloud,Intermediate,10/5/2025,Completed,52,15,5
+S0111,"Web, Database",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,7/18/2026,Completed,59,19.8,5
+S0140,"Networking, Design",Advanced,C007,Database Fundamentals,Database,Beginner,3/12/2025,In Progress,,11.6,4
+S0041,"Web, Design",Intermediate,C004,HTML and CSS,Web,Beginner,4/13/2025,Completed,75,13.7,3
+S0254,"Programming, Database",Intermediate,C019,Software Testing,Programming,Intermediate,2/15/2025,Completed,76,3.4,3
+S0033,"Design, AI & Data",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,2/26/2025,In Progress,28.4,7.3,
+S0027,"Tools, Database",Advanced,C002,Data Structures,Programming,Intermediate,10/6/2026,Completed,150,7.6,5
+S0170,"Cloud, Database",Beginner,C008,SQL for Data Analysis,Database,Intermediate,4/22/2026,Completed,81,39.6,
+S0078,"Database, Security",Beginner,C016,UI/UX Design,Design,Beginner,2/1/2025,Completed,73,20.7,
+S0042,"Design, Security",Advanced,C018,Git and GitHub,Tools,Beginner,10/24/2025,Dropped,24.8,5.2,3
+S0184,"Networking, Cloud",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,7/8/2026,Completed,eighty,30,4
+S0235,"Security, Cloud",Intermediate,C018,Git and GitHub,Tools,Beginner,5/1/2025,Completed,68,2.1,3
+S0084,"Database, AI & Data",Intermediate,C010,Deep Learning,AI & Data,Advanced,12/10/2025,Dropped,,33.8,
+S0096,"Database, Design",Beginner,C016,UI/UX Design,Design,Beginner,5/28/2026,In Progress,,27.4,
+S0253,"Networking, AI & Data",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,1/27/2025,Completed,80,20.7,5
+S0066,"Database, Programming",Beginner,C002,Data Structures,Programming,Intermediate,8/10/2026,In Progress,30.9,25.2,4
+S0247,"Security, Database",Beginner,C001,Python Programming,Programming,Beginner,5/28/2026,Completed,78,19.8,
+S0187,"AI & Data, Security",Beginner,C006,React Development,Web,Intermediate,3/24/2025,In Progress,,27.5,
+S0142,"Web, Networking",Beginner,C004,HTML and CSS,Web,Beginner,7/17/2026,Completed,,10.2,5
+S0219,"Database, Web",Advanced,C014,Network Fundamentals,Networking,Beginner,2/2/2026,Dropped,,21.5,
+S0265,,Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,4/28/2025,Completed,82,14.9,1
+S0284,"Security, Design",Intermediate,C016,UI/UX Design,Design,Beginner,6/6/2026,Completed,85,6.8,5
+S0038,"Design, Web",Beginner,C016,UI/UX Design,Design,Beginner,6/6/2026,In Progress,,,4
+S0292,"AI & Data, Design",Advanced,C016,UI/UX Design,Design,Beginner,1/8/2025,Completed,85,13,
+S0075,"Cloud, Tools",Advanced,C017,Graphic Design,Design,beginner,3/6/2026,Dropped,,34.1,4
+S0124,"Tools, AI & Data",Intermediate,C014,Network Fundamentals,Networking,Beginner,5/3/2026,In Progress,73.7,11,3
+S0269,"Programming, AI & Data",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,4/8/2025,In Progress,71.4,29.6,3
+S0291,"Tools, Design",Intermediate,C019,Software Testing,Programming,Intermediate,10/9/2026,Completed,73,11.6,1
+S0249,"Tools, AI & Data",Beginner,C019,Software Testing,Programming,Intermediate,2/7/2026,In Progress,46.9,9.3,5
+S0297,"Design, Security",Advanced,C016,UI/UX Design,Design,Beginner,3/18/2025,In Progress,,0,
+S0137,"Database, Security",Beginner,C008,SQL for Data Analysis,Database,Intermediate,2/4/2026,Completed,63,20.2,5
+S0149,"Tools, Database",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,8/9/2026,Completed,73,27.3,5
+S0194,"Cloud, Database",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,6/1/2025,Completed,64,27.9,3
+S0060,"Tools, Database",Advanced,C014,Network Fundamentals,Networking,Beginner,12/6/2025,Dropped,38.9,2,
+S0241,"Web, Networking",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,3/12/2026,Completed,77,4.6,3
+S0232,"Cloud, Networking",Beginner,C013,Cybersecurity Essentials,,Beginner,8/16/2026,In Progress,,20.2,
+S0264,"Security, Web",Beginner,C013,Cybersecurity Essentials,Security,Beginner,4/19/2026,Completed,54,17.6,4
+S0119,"Programming, Cloud",Beginner,C003,Web Development,Web,Beginner,9/14/2026,Completed,85,10.6,3
+S0207,"Programming, Web",Intermediate,C002,Data Structures,Programming,Intermediate,7/5/2026,In Progress,,17.3,
+S0125,"AI & Data, Programming",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,11/20/2025,Completed,83,27,5
+S0188,,Intermediate,C008,SQL for Data Analysis,Database,Intermediate,4/21/2026,In Progress,76.1,12.4,
+S0230,"Database, Web",Intermediate,C010,Deep Learning,AI & Data,Advanced,11/1/2025,In Progress,,22.8,3
+S0121,"Design, Cloud",Advanced,C007,Database Fundamentals,Database,Beginner,7/12/2026,In Progress,37.8,26.8,4
+S0106,"Networking, Web",Beginner,C005,JavaScript,Web,Intermediate,5/24/2025,Completed,70,21.8,3
+S0059,"Tools, Cloud",Beginner,C011,Data Analysis with Pandas,,Intermediate,9/6/2025,Dropped,,18.3,
+S0214,"Security, Cloud",Beginner,C013,Cybersecurity Essentials,Security,Beginner,1/20/2025,,49.5,16.3,
+S0061,"Security, Design",Advanced,C013,Cybersecurity Essentials,Security,Beginner,5/10/2026,Completed,66,20.1,3
+S0170,"Cloud, Database",Beginner,C002,Data Structures,Programming,Intermediate,7/1/2026,In Progress,,36.1,5
+S0114,"Security, Database",Advanced,C008,SQL for Data Analysis,Database,Intermediate,7/5/2026,Completed,eighty,19,
+S0161,"Design, Database",Advanced,C020,Backend Development with Node.js,Programming,Advanced,5/15/2025,Completed,71,43.5,3
+S0185,"Web, Database",Beginner,C015,Cloud Computing,Cloud,Intermediate,5/14/2025,Completed,92,14.4,5
+S0251,"Tools, Security",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,1/29/2025,Completed,87,,5
+S0080,"Cloud, AI & Data",Intermediate,C006,React Development,Web,Intermediate,7/11/2026,Completed,59,10,
+S0180,"Database, Networking",Advanced,C010,Deep Learning,AI & Data,Advanced,7/4/2025,Completed,71,20.6,
+S0257,"Design, Web",Beginner,C017,Graphic Design,Design,Beginner,5/14/2025,Completed,57,15,
+S0133,"Database, Networking",,C013,Cybersecurity Essentials,Security,Beginner,6/17/2025,Completed,100,3.9,
+S0050,"Networking, AI & Data",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,4/20/2026,Completed,86,29.7,
+S0116,"Security, Tools",Intermediate,C015,Cloud Computing,Cloud,Intermediate,3/25/2026,Completed,83,29.7,5
+S0082,"Design, Web",Beginner,C020,Backend Development with Node.js,Programming,Advanced,5/20/2026,Dropped,,27.2,
+S0150,,Advanced,C011,Data Analysis with Pandas,AI and Data,Intermediate,5/15/2026,Completed,84,9.9,4
+S0053,"Web, Cloud",Intermediate,C016,UI/UX Design,Design,Beginner,5/30/2026,Completed,70,5.4,4
+S0076,"Programming, AI & Data",Beginner,C001,Python Programming,Programming,Beginner,5/21/2026,In Progress,,9.3,
+S0229,"Cloud, Security",Intermediate,C010,Deep Learning,AI & Data,Advanced,5/23/2026,In Progress,62.1,32.5,3
+S0082,"Design, Web",Beginner,C004,HTML and CSS,Web,Beginner,2/8/2025,Completed,79,8.3,3
+S0119,"Programming, Cloud",Beginner,C013,Cybersecurity Essentials,Security,Beginner,5/7/2026,In Progress,28.7,18.5,4
+S0276,"Security, Tools",Beginner,C005,JavaScript,Web,Intermediate,1/8/2025,Completed,97,14.5,5
+S0169,"Database, Design",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,4/19/2025,Completed,78,28.7,5
+S0085,"Design, Tools",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,4/18/2025,Completed,78,22.9,4
+S0018,"Web, Programming",Advanced,C004,HTML and CSS,Web,Beginner,12/24/2025,Completed,61,0.7,
+S0268,"Cloud, Security",Advanced,C003,Web Development,Web,Beginner,3/9/2025,Completed,67,12.1,
+S0106,"Networking, Web",Beginner,C014,Network Fundamentals,Networking,Beginner,2/7/2026,Completed,77,10.6,3
+S0184,"Networking, Cloud",Advanced,C017,Graphic Design,Design,Beginner,8/31/2026,Completed,61,15.8,3
+S0227,"AI & Data, Networking",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,8/6/2026,Completed,45,16.5,5
+S0093,"Design, AI & Data",Beginner,C007,Database Fundamentals,Database,Beginner,11/9/2025,In progress ,,16.6,
+S0127,"Database, Security",Advanced,C002,Data Structures,Programming,Intermediate,9/2/2025,Completed,69,37.8,2
+S0088,"Security, Tools",Intermediate,C014,Network Fundamentals,Networking,Beginner,2/5/2025,Completed,100,20.7,2
+S0175,"Design, AI & Data",Intermediate,C016,UI/UX Design,Design,Beginner,10/14/2025,Completed,85,21.2,
+S0103,"Web, Programming",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,9/26/2026,Completed,67,29.2,5
+S0123,"AI & Data, Programming",Intermediate,C007,Database Fundamentals,Database,Beginner,7/4/2025,In Progress,,12.1,3
+S0218,"Database, Web",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,4/26/2025,Completed,69,-5,4
+S0292,"AI & Data, Design",Advanced,C018,Git and GitHub,Tools,beginner,6/7/2025,Completed,84,11.9,4
+S0104,"Web, AI & Data",Advanced,C018,Git and GitHub,Tools,Beginner,9/4/2025,completed,100,5,4
+S0113,"Tools, AI & Data",Intermediate,C018,Git and GitHub,Tools,Beginner,10/17/2025,Completed,77,7.5,4
+S0038,"Design, Web",Beginner,C004,HTML and CSS,Web,Beginner,10/7/2026,In Progress,150,8.8,4
+S0233,"Design, Networking",Beginner,C014,Network Fundamentals,Networking,Beginner,5/10/2026,In Progress,150,21.9,3
+S0141,"Tools, Networking",Beginner,C003,Web Development,Web,Beginner,2/2/2025,In Progress,,13.2,4
+S0210,"Database, Programming",Advanced,C008,SQL for Data Analysis,Database,Intermediate,3/20/2025,Completed,87,19.4,5
+S0003,"AI & Data, Web",Advanced,C017,Graphic Design,Design,Beginner,12/13/2025,Completed,70,11.2,
+S0290,"Programming, Database",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,6/12/2026,Dropped,,26.5,4
+S0089,"Cloud, Tools",Beginner,C015,Cloud Computing,Cloud,Intermediate,10/10/2025,Completed,77,27.5,4
+S0107,"Networking, Security",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,8/26/2026,Completed,100,7.2,
+S0087,"Cloud, Programming",Intermediate,C002,Data Structures,Programming,Intermediate,9/27/2025,Completed,76,31.7,7
+S0273,"Programming, Design",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,6/1/2025,In Progress,64,26.3,5
+S0279,"Tools, Database",Advanced,C017,Graphic Design,Design,Beginner,4/2/2025,Completed,75,6.1,5
+S0242,"Cloud, Database",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,5/2/2025,In Progress,,18.8,
+S0144,,Advanced,C003,Web Development,Web,Beginner,12/22/2025,completed,67,31.9,
+S0271,"Web, Database",Beginner,C018,Git and GitHub,Tools,Beginner,5/8/2026,Completed,83,13.7,
+S0147,"Database, Networking",Beginner,C017,Graphic Design,Design,Beginner,9/12/2025,Completed,66,14.9,3
+S0026,"Design, Cloud",Intermediate,C017,Graphic Design,Design,Beginner,3/29/2025,completed,74,9.6,4
+S0119,"Programming, Cloud",Beginner,C005,JavaScript,Web,Intermediate,11/9/2025,Completed,78,19.7,4
+S0085,"Design, Tools",Beginner,C016,UI/UX Design,Design,Beginner,1/20/2026,Completed,68,16.5,3
+S0208,"Database, Web",Advanced,C006,React Development,Web,Intermediate,5/21/2026,In Progress,,20.5,3
+S0102,"Security, Tools",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,3/25/2026,Completed,88,22.8,5
+S0287,"Networking, Security",Beginner,C002,Data Structures,Programming,Intermediate,7/17/2025,In Progress,37.5,26.4,5
+S0288,"Web, Security",Advanced,C010,Deep Learning,AI & Data,Advanced,8/9/2026,In Progress,,19,4
+S0206,"Security, Web",Intermediate,C004,HTML and CSS,Web,Beginner,7/30/2025,In Progress,,19.1,
+S0293,"Design, Web",Intermediate,C001,Python Programming,Programming,Beginner,5/6/2026,Completed,84,-5,3
+S0231,"Design, Database",Intermediate,C016,UI/UX Design,Design,Beginner,4/1/2026,completed,85,0,3
+S0002,"Security, Database",Beginner,C008,SQL for Data Analysis,Database,Intermediate,10/1/2025,Completed,55,14.3,5
+S0015,"Design, Web",Intermediate,C017,Graphic Design,Design,Beginner,6/9/2025,In Progress,,22.6,
+S0012,"Networking, Web",Beginner,C005,JavaScript,,Intermediate,9/22/2026,Completed,79,26.5,4
+S0181,"Design, Database",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,5/5/2025,droped,,22.5,
+S0143,"Security, Programming",Beginner,C001,Python Programming,Programming,Beginner,6/11/2025,Completed,76,35.6,3
+S0166,"AI & Data, Programming",Beginner,C005,JavaScript,Web,Intermediate,3/30/2025,In Progress,,,4
+S0279,"Tools, Database",Advanced,C010,Deep Learning,AI & Data,Advanced,1/28/2026,Completed,53,22.6,
+S0078,"Database, Security",Beginner,C014,Network Fundamentals,Networking,Beginner,8/16/2025,In Progress,,12.1,2
+S0262,"Design, Web",Advanced,C004,HTML and CSS,Web,Beginner,2/25/2026,Completed,72,16.7,
+S0089,"Cloud, Tools",Beginner,C020,Backend Development with Node.js,,Advanced,7/24/2026,Dropped,,24.3,3
+S0092,"Networking, Programming",Beginner,C001,Python Programming,Programming,Beginner,10/13/2026,In Progress,,11.3,4
+S0271,"Web, Database",Beginner,C007,Database Fundamentals,Database,Beginner,11/7/2025,Completed,88,10.1,5
+S0252,"Database, Networking",Beginner,C010,Deep Learning,AI & Data,Advanced,4/9/2025,Completed,58,31.3,
+S0260,"Programming, Networking",Intermediate,C015,Cloud Computing,Cloud,Intermediate,3/4/2026,In Progress,,18.9,4
+S0077,"Cloud, Networking",Beginner,C013,Cybersecurity Essentials,Security,Beginner,4/15/2026,In Progress,53.8,0,
+S0221,"Programming, Cloud",Advanced,C020,Backend Development with Node.js,Programming,Advanced,6/3/2026,In progress ,,23,5
+S0017,"Networking, Database",Advanced,C014,Network Fundamentals,Networking,Beginner,1/6/2026,Completed,88,5.2,5
+S0188,"Cloud, Design",Intermediate,C013,Cybersecurity Essentials,Security,Beginner,4/26/2025,In Progress,150,11.1,2
+S0154,"Cloud, Security",Advanced,C003,Web Development,Web,Beginner,1/9/2025,Completed,76,9.1,5
+S0060,"Tools, Database",Advanced,C015,Cloud Computing,Cloud,Intermediate,8/16/2025,Dropped,,22.9,3
+S0144,"Cloud, Networking",Advanced,C020,Backend Development with Node.js,Programming,Advanced,10/29/2025,Completed,99,23.2,4
+S0060,"Tools, Database",Advanced,C010,Deep Learning,AI & Data,Advanced,7/31/2026,Completed,68,15.6,5
+S0013,"Cloud, Web",Intermediate,C007,Database Fundamentals,Database,Beginner,3/24/2025,In Progress,,,2
+S0281,"Web, Programming",Beginner,C013,Cybersecurity Essentials,Security,Beginner,3/2/2025,Completed,88,27.3,
+S0174,"Tools, Database",Beginner,C014,Network Fundamentals,Networking,Beginner,3/12/2026,In Progress,78.1,35.5,
+S0158,"Programming, Networking",Intermediate,C001,Python Programming,Programming,Beginner,5/4/2026,,,19.3,4
+S0184,"Networking, Cloud",Advanced,C016,UI/UX Design,Design,Beginner,1/17/2025,In Progress,,14.7,
+S0263,"Programming, Database",Beginner,C004,HTML and CSS,Web,Beginner,11/1/2025,Completed,77,1.2,
+S0270,"Database, Networking",Advanced,C004,HTML and CSS,Web,Beginner,3/1/2026,In Progress,69.4,16.1,5
+S0272,"AI & Data, Web",Beginner,C013,Cybersecurity Essentials,Security,Beginner,12/8/2025,Completed,89,12.6,4
+S0250,"Database, Tools",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,10/12/2025,In Progress,20.5,24.7,4
+S0227,"AI & Data, Networking",Advanced,C010,Deep Learning,AI & Data,Advanced,4/9/2026,In Progress,,22.6,7
+S0056,"Design, Web",Advanced,C014,Network Fundamentals,Networking,Beginner,7/21/2026,Completed,,16.6,3
+S0251,"Tools, Security",Beginner,C002,Data Structures,Programming,Intermediate,2/25/2025,Completed,73,17.9,4
+S0052,"Networking, Tools",Beginner,C014,Network Fundamentals,Networking,Beginner,8/17/2026,Completed,,14.3,
+S0010,"AI & Data, Design",Intermediate,C005,JavaScript,Web,Intermediate,6/8/2025,Completed,77,31.3,
+S0210,"Database, Programming",Advanced,C013,Cybersecurity Essentials,Security,Beginner,7/3/2025,In Progress,,3.7,5
+S0214,"Security, Cloud",Beginner,C006,React Development,Web,Intermediate,11/6/2025,Completed,75,14.6,2
+S0067,"Programming, Security",Beginner,C001,Python Programming,Programming,Beginner,4/8/2026,Completed,66,21.6,4
+S0003,"AI & Data, Web",Advanced,C006,React Development,,Intermediate,3/18/2025,In Progress,46.6,25.5,
+S0092,"Networking, Programming",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,6/27/2025,Completed,86,19,5
+S0154,"Cloud, Security",Advanced,C017,Graphic Design,Design,Beginner,5/25/2025,Completed,78,17.7,5
+S0038,"Design, Web",Beginner,C002,Data Structures,Programming,Intermediate,9/24/2026,Completed,75,31.3,4
+S0298,"Cloud, Programming",Intermediate,C015,Cloud Computing,Cloud,Intermediate,6/6/2026,In Progress,,27.7,3
+S0163,"Web, Networking",Advanced,C018,Git and GitHub,Tools,Beginner,9/12/2026,Completed,69,0,3
+S0266,"Database, Design",Intermediate,C005,JavaScript,Web,Intermediate,10/13/2026,In Progress,,22.5,5
+S0153,"Security, Design",Intermediate,C013,Cybersecurity Essentials,,Beginner,8/13/2026,Completed,66,15.2,5
+S0100,"Database, Cloud",Beginner,C013,Cybersecurity Essentials,Security,Beginner,9/27/2025,Completed,67,4,5
+S0081,"Design, Database",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,2/27/2025,Completed,70,21.9,
+S0027,"Tools, Database",Advanced,C008,SQL for Data Analysis,Database,Intermediate,5/6/2026,In Progress,31.4,19.3,4
+S0230,"Database, Web",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,1/14/2025,Completed,100,27.2,4
+S0167,"Database, Tools",Advanced,C008,SQL for Data Analysis,Database,Intermediate,2/1/2026,Completed,,14.1,2
+S0086,"Cloud, Programming",Beginner,C009,Machine Learning Basics,AI & Data,Intermediate,3/31/2025,In Progress,,19.4,1
+S0195,"Database, Networking",Intermediate,C014,Network Fundamentals,Networking,Beginner,12/1/2025,In Progress,,14.8,5
+S0210,,Advanced,C020,Backend Development with Node.js,Programming,Advanced,6/6/2025,Completed,76,14.2,
+S0050,"Networking, AI & Data",Advanced,C006,React Development,Web,Intermediate,12/7/2025,In Progress,,28.2,3
+S0050,"Networking, AI & Data",Advanced,C013,Cybersecurity Essentials,Security,beginner,7/15/2025,In Progress,,0.9,3
+S0235,"Security, Cloud",Intermediate,C013,Cybersecurity Essentials,,Beginner,2/21/2025,In Progress,,14.8,
+S0191,"Cloud, Programming",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,5/6/2026,In Progress,,27,4
+S0142,"Web, Networking",Beginner,C003,Web Development,Web,Beginner,4/30/2026,Completed,62,-5,
+S0243,"Networking, Tools",Advanced,C014,Network Fundamentals,Networking,Beginner,1/29/2025,Completed,73,16.2,4
+S0001,,Advanced,C005,JavaScript,Web,Intermediate,4/27/2025,Completed,74,31.4,3
+S0258,"Security, Tools",Intermediate,C015,Cloud Computing,,Intermediate,8/24/2025,Completed,83,22.7,4
+S0282,"Security, Networking",Intermediate,C017,Graphic Design,Design,Beginner,4/30/2026,Dropped,32.4,15.7,4
+S0088,"Security, Tools",Intermediate,C002,Data Structures,Programming,Intermediate,3/5/2026,In Progress,,36.7,
+S0123,"AI & Data, Programming",Intermediate,C006,React Development,Web,Intermediate,6/24/2025,Dropped,15.8,18.8,
+S0027,"Tools, Database",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,12/13/2025,Completed,,27.5,4
+S0206,"Security, Web",Intermediate,C003,Web Development,Web,Beginner,10/12/2025,Completed,80,26.8,5
+S0096,"Database, Design",Beginner,C006,React Development,Web,Intermediate,11/11/2025,In Progress,,20.2,5
+S0063,"Design, Web",Beginner,C005,JavaScript,Web,Intermediate,5/24/2025,Completed,83,15.4,4
+S0204,"Design, Networking",Intermediate,C005,JavaScript,Web,Intermediate,8/15/2025,Completed,77,16.3,3
+S0250,"Database, Tools",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,5/12/2025,Completed,75,45.6,2
+S0176,"Tools, Networking",Intermediate,C008,SQL for Data Analysis,Database,Intermediate,10/12/2025,Completed,53,18.1,
+S0011,"Security, AI & Data",Beginner,C009,Machine Learning Basics,AI and Data,Intermediate,9/4/2026,Dropped,,24.5,5
+S0286,"Web, Programming",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,3/10/2026,Completed,67,25.7,4
+S0277,"Database, Networking",Advanced,C007,Database Fundamentals,Database,Beginner,1/4/2026,Dropped,52.9,17.1,1
+S0098,"Web, Design",Advanced,C017,Graphic Design,Design,Beginner,6/17/2026,Completed,67,17.3,4
+S0250,"Database, Tools",Intermediate,C002,Data Structures,Programming,Intermediate,6/20/2026,In Progress,28.3,28.8,
+S0080,"Cloud, AI & Data",Intermediate,C009,Machine Learning Basics,AI & Data,Intermediate,2/2/2026,In Progress,,16,4
+S0099,"Tools, Networking",Intermediate,C006,React Development,Web,Intermediate,5/1/2026,Completed,82,27.8,4
+S0129,"Cloud, AI & Data",Beginner,C004,HTML and CSS,Web,beginner,12/14/2025,Completed,63,24.3,5
+S0259,"Design, Networking",Beginner,C011,Data Analysis with Pandas,AI & Data,Intermediate,12/4/2025,Completed,75,24.5,4
+S0229,"Cloud, Security",Intermediate,C003,Web Development,Web,Beginner,4/20/2026,In Progress,26,19.5,
+S0103,"Web, Programming",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,6/22/2026,Completed,75,19.9,
+S0218,"Database, Web",Advanced,C008,SQL for Data Analysis,Database,Intermediate,2/27/2025,Dropped,27,,
+S0178,"Design, AI & Data",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,3/22/2026,Completed,,27.4,3
+S0067,"Programming, Security",Beginner,C019,Software Testing,Programming,Intermediate,10/10/2026,In Progress,,12.8,3
+S0240,"Design, Tools",,C010,Deep Learning,AI & Data,Advanced,5/7/2025,Completed,,39.9,
+S0049,"Security, Database",Beginner,C013,Cybersecurity Essentials,Security,Beginner,6/18/2026,completed,98,15.9,
+S0072,"Design, Cloud",Beginner,C016,UI/UX Design,Design,Beginner,3/27/2025,Completed,78,4.7,3
+S0134,"Web, Design",Beginner,C016,UI/UX Design,Design,Beginner,12/26/2025,Completed,91,34.5,4
+S0223,"Tools, Networking",Beginner,C014,Network Fundamentals,Networking,Beginner,7/31/2025,Completed,eighty,14.9,4
+S0069,"Tools, Database",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,8/28/2025,Completed,61,,5
+S0093,"Design, AI & Data",Beginner,C008,SQL for Data Analysis,Database,Intermediate,6/27/2025,Completed,150,30.3,3
+S0298,"Cloud, Programming",Intermediate,C019,Software Testing,Programming,Intermediate,3/4/2025,Completed,66,13.2,
+S0031,"Networking, Database",Advanced,C003,Web Development,Web,Beginner,3/17/2025,In Progress,,6.6,3
+S0076,"Programming, AI & Data",Beginner,C017,Graphic Design,Design,Beginner,9/1/2025,Completed,92,23.5,4
+S0189,"Tools, Design",Intermediate,C005,JavaScript,Web,Intermediate,8/17/2026,Completed,57,25.8,4
+S0245,"Tools, Networking",Intermediate,C001,Python Programming,Programming,Beginner,1/25/2025,Completed,70,0,3
+S0090,"Database, Networking",Beginner,C005,JavaScript,Web,Intermediate,9/28/2025,In Progress,,23.6,
+S0029,"Programming, Cloud",Intermediate,C019,Software Testing,Programming,Intermediate,7/4/2025,Completed,86,0.3,5
+S0265,"Web, Design",Advanced,C003,Web Development,Web,Beginner,7/19/2025,Completed,71,18.1,5
+S0156,"Cloud, AI & Data",Advanced,C006,React Development,Web,Intermediate,2/7/2026,Completed,74,19.4,7
+S0270,"Database, Networking",Advanced,C001,Python Programming,Programming,Beginner,11/22/2025,Dropped,,39.9,3
+S0160,"Networking, Tools",Intermediate,C014,Network Fundamentals,Networking,Beginner,10/8/2026,Completed,85,,4
+S0107,,Beginner,C015,Cloud Computing,Cloud,Intermediate,4/14/2026,Completed,49,26,
+S0158,"Programming, Networking",Intermediate,C002,Data Structures,Programming,Intermediate,4/26/2026,Completed,87,17.9,
+S0274,"Design, Security",Beginner,C016,UI/UX Design,Design,beginner,3/10/2026,Completed,84,10.8,3
+S0109,"Tools, Programming",Advanced,C012,Statistics for Data Science,AI & Data,Intermediate,10/21/2025,Completed,,16.8,5
+S0055,"Web, AI & Data",Advanced,C004,HTML and CSS,Web,Beginner,1/17/2025,Completed,95,24.4,
+S0268,"Cloud, Security",Advanced,C009,Machine Learning Basics,AI and Data,Intermediate,3/10/2025,In progress ,38.1,30.4,4
+S0162,"Design, AI & Data",Advanced,C011,Data Analysis with Pandas,AI & Data,Intermediate,9/2/2026,Dropped,13.1,34.9,5
+S0041,"Web, Design",Intermediate,C011,Data Analysis with Pandas,AI & Data,Intermediate,8/24/2026,Completed,81,7.2,5
+S0259,"Design, Networking",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,10/9/2025,Completed,61,11.1,
+S0227,"AI & Data, Networking",Advanced,C019,software testing,Programming,Intermediate,10/17/2025,Completed,92,32.2,
+S0071,"AI & Data, Tools",Beginner,C012,Statistics for Data Science,AI & Data,Intermediate,1/28/2025,Completed,100,29.5,
+S0019,"Database, Networking",Beginner,C009,Machine Learning Basics,AI & Data,INTERMEDIATE,10/9/2025,Completed,86,18.5,4
+S0219,"Database, Web",Advanced,C010,Deep Learning,AI & Data,Advanced,1/7/2026,Completed,81,28.9,
+S0227,"AI & Data, Networking",,C001,Python Programming,Programming,Beginner,5/7/2026,In Progress,,6.4,
+S0093,"Design, AI & Data",Beginner,C016,UI/UX Design,Design,Beginner,1/21/2026,In Progress,,23.3,4
+S0293,"Design, Web",Intermediate,C016,UI/UX Design,Design,Beginner,2/2/2025,Completed,73,22.4,
+S0110,"Tools, Security",Advanced,C006,React Development,Web,Intermediate,6/11/2026,Completed,86,33.1,3
+S0287,"Networking, Security",Beginner,C008,SQL for Data Analysis,Database,Intermediate,8/10/2025,,,30.6,5
+S0008 ,"Database, Design",Beginner,C019,Software Testing,Programming,Intermediate,1/15/2025,Completed,71,15,5
+S0063,"Design, Web",Beginner,C015,Cloud Computing,Cloud,Intermediate,5/14/2026,Completed,72,18.6,4
+S0001,"Web, Programming",Advanced,C019,Software Testing,Programming,Intermediate,7/20/2026,In Progress,,14.6,
+S0083,"Tools, Programming",Beginner,C015,Cloud Computing,Cloud,Intermediate,8/10/2026,Completed,80,14.7,1
+S0207,"Programming, Web",Intermediate,C004,HTML and CSS,Web,Beginner,8/11/2025,Completed,,16.7,1
+S0232,"Cloud, Networking",Beginner,C016,UI/UX Design,Design,Beginner,2/14/2026,In Progress,,16.6,2
+S0113,"Tools, AI & Data",Intermediate,C011,Data Analysis with Pandas,AI & Data,INTERMEDIATE,4/27/2025,Completed,83,11,5
+S0078,"Database, Security",Beginner,C007,Database Fundamentals,Database,Beginner,12/31/2025,Completed,84,5.2,5
+S0242,"Cloud, Database",Intermediate,C007,Database Fundamentals,Database,Beginner,5/17/2026,In Progress,,11.7,5
+S0160,"Networking, Tools",Intermediate,C003,Web Development,Web,Beginner,4/8/2026,Dropped,,17.5,4
+S0256,"Security, AI & Data",Advanced,C009,Machine Learning Basics,AI & Data,Intermediate,9/26/2025,Completed,79,19.6,3
+S0268,"Cloud, Security",Advanced,C007,Database Fundamentals,Database,Beginner,1/13/2025,Completed,eighty,15.7,5
+S0022,"Networking, AI & Data",Intermediate,C014,Network Fundamentals,Networking,Beginner,6/24/2026,In Progress,73.9,12.9,
+S0042,"Design, Security",Advanced,C010,Deep Learning,AI & Data,Advanced,12/5/2025,In Progress,,,5
+S0177,"Tools, Cloud",Advanced,C001,Python Programming,Programming,Beginner,9/25/2025,Completed,86,,5
+S0291,"Tools, Design",Intermediate,C010,Deep Learning,AI & Data,Advanced,5/23/2026,Completed,88,27.8,2
+S0015,"Design, Web",Intermediate,C015,Cloud Computing,Cloud,Intermediate,7/5/2025,In Progress,,42.2,4
+S0010,"AI & Data, Design",Intermediate,C009,Machine Learning Basics,AI & Data,INTERMEDIATE,10/14/2025,In Progress,,5.3,5
+S0119,,Beginner,C001,Python Programming,Programming,Beginner,3/20/2025,In Progress,32.8,18.2,
+S0022,"Networking, AI & Data",Intermediate,C012,Statistics for Data Science,AI & Data,Intermediate,7/4/2025,Completed,66,10.2,4
+S0019,"Database, Networking",Beginner,C019,Software Testing,Programming,Intermediate,8/2/2026,Completed,81,10.8,5
+S0233,"Design, Networking",Beginner,C016,UI/UX Design,Design,Beginner,6/15/2025,Dropped,46.7,10,5
+S0295,"Networking, Web",Beginner,C004,HTML and CSS,Web,Beginner,7/24/2025,Dropped,51.5,1.3,1
+S0216,"Web, Programming",Intermediate,C004,HTML and CSS,Web,Beginner,11/2/2025,In Progress,150,10.2,4
+S0020,"Database, Web",Intermediate,C008,SQL for Data Analysis,Database,INTERMEDIATE,9/5/2026,Completed,68,11.6,5
+S0299,"Web, Cloud",Intermediate,C002,Data Structures,Programming,Intermediate,9/19/2026,Completed,90,24.7,3
+S0196,"Design, Programming",Intermediate,C017,Graphic Design,Design,Beginner,6/20/2025,In Progress,,17.9,4
+S0211,,Beginner,C015,Cloud Computing,Cloud,INTERMEDIATE,10/19/2025,Dropped,35.8,22.7,5
+S0253,"Networking, AI & Data",Intermediate,C010,Deep Learning,AI & Data,Advanced,7/17/2025,Completed,75,41.9,4
+S0263,"Programming, Database",Beginner,C013,Cybersecurity Essentials,Security,beginner,5/18/2026,In Progress,,13.5,
+S0260,"Programming, Networking",Intermediate,C020,Backend Development with Node.js,Programming,Advanced,7/26/2026,Completed,71,28.4,4
+S0286,"Web, Programming",Intermediate,C015,Cloud Computing,Cloud,Intermediate,7/31/2025,Completed,81,20.6,3
